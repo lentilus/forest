@@ -1,0 +1,12 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Remark]
+// #title[Title]
+
+Baez and Dolan came up with a generalization for species that is well-equipped to work with higher structure.
+
+In set theory, they define a stuff type to be a (possibly higher) Groupoid $G$ together with a functor $U : G -> "core"("FinSet")$.
+
+The objects of $G$ are thought of as sets with "extra stuff", with $U$ sending each such objects to its underlying set.
+We translate this definition to HoTT.

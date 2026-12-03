@@ -1,0 +1,15 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Lemma]
+// #title[Title]
+
+#local("00M0")[lemma 00M0] lifts to dirichlet species
+
+$
+  ("Field", Gamma_"add") = "colim"_n ("Field"_(p < n) , Gamma_"add")
+$
+
+#proof[
+  TODO
+]

@@ -3,22 +3,22 @@
 
 // #taxon[]
 #title[References on Species]
-- #local("00DU")[]
-- #local("00G5")[]
-- #local("00G8")[]
-- #local("00GF")[]
-- #local("00GG")[]
-- #local("00B3")[]
-- #local("00B4")[]
-- #local("00B5")[]
-- #local("00B6")[]
-- #local("00B7")[]
-- #local("00B8")[]
-- #local("00D6")[]
-- #local("00HF")[]
-- #local("00I2")[]
+- #local("00DU")[Dirichlet Species and Arithmetic Zeta Functions]
+- #local("00G5")[From Finite Sets to Feynman Diagrams]
+- #local("00G8")[Homotopy Cardinality via Extrapolation of Morava-Euler Characteristics]
+- #local("00GF")[On the arithmetic product of combinatorial species]
+- #local("00GG")[TRANSITIVE SIMPLE SUBGROUPS OF WREATH PRODUCTS IN  PRODUCT ACTION]
+- #local("00B3")[Une theorie combinatoire des series formelles]
+- #local("00B4")[Introduction to the Theory of Species of Structures]
+- #local("00B5")[combinatorics groupoid cardinality and species]
+- #local("00B6")[Species and their generating functions]
+- #local("00B7")[A course on combinatorial species]
+- #local("00B8")[species in agda-unimath]
+- #local("00D6")[Symmetry Book]
+- #local("00HF")[HoTT Book]
+- #local("00I2")[agda-unimath library]
 - Thesis of Brent Abraham Yorgey
 - https://math.ucr.edu/home/baez/counting/
-- #local("00G9")[]
+- #local("00G9")[This Week's Finds in Mathematical Physics (Week 147)]
 
-
+- https://inbox.vuxu.org/hott/CAAwvomnDbFQZYXtoysPNR46g4QsKrHmrppQo9CRSXHKgsC4hHw@mail.gmail.com/

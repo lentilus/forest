@@ -1,0 +1,12 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Remark]
+#title[Functoriality on paths]
+
+On groupoidness of FinSet and functoriality of species of sets.
+Joyal defines a species to be a functor, ... (TODO)
+But since any function in HoTT automatically acts on paths there is nothing we need to require here.
+
+
+

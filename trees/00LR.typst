@@ -1,0 +1,35 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Lemma]
+#title[Dirichlet type of sequential colimit]
+
+$
+  D ("colim"_i (F_i, Gamma_i)) (S) ~= "colim"_i ( D ((F_i, Gamma_i),S), f_i)
+$
+
+TODO work out the transition maps $f_i$.
+
+#proof[
+  TODO: Rewrite this proof more clearly.
+
+  For $A : "FinSet"$ and $y : F_oo (A)$ define $P_A :-= (S -> B Gamma_oo (A,y))$ 
+  Apply #local("00LQ")[00LQ] to $X_i -= F_i (A)$ and $P := P(A)$, then
+  $
+    sum_(y : F_oo (A)) P_A (y) ~= "colim"_i sum_(y : F_i (A)) P_A ( f_(i,A) (y_i)
+  $
+  and
+  $
+    P_A (f_(i,A) (y_i)) &= (S -> B Gamma_oo (A, f_(i,A) (y_i)))\
+                        &~=_"transport along rho_i" (S -> B Gamma_i (A,y_i))
+  $
+  Now we do the same thing for the other $sum_"FinSet" ...$
+  In summary
+  $
+  D(F_oo, Gamma_oo, S) &-= sum_(A : "FinSet") sum_(y : F_oo (A)) (S -> B Gamma_oo (A,y))\
+                       &~= sum_(A : "FinSet") "colim"_i sum_(y : F_i (A)) (S -> B Gamma_i (A,y_i))\
+                       &~= "colim"_i sum_(A : "FinSet") sum_(y ; F_i (A)) (S ->  B Gamma_i (A, y_i))\
+                       &-= "colim"_i D(F_i, Gamma_i, S)
+  $
+  The transition maps are the ones induced by the $f_(i,A)$ with transport along the $rho_i$ on the $B Gamma$'s
+]

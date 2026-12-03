@@ -1,0 +1,12 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Observation]
+#title[Stuff type of groups]
+
+Another structure that is quite natural as a stuff type is the stuff type  of groups, which is simply given by
+$
+  ("Group", U ) : "Stuff",
+$
+
+where group is the type of groups and $U$ is the underlying type of the group.

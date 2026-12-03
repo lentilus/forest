@@ -6,23 +6,28 @@
 
 #context if target() != "html" {outline()}
 
-#embed("00B9", open: false)[Literature]
+// #local("00IZ")[Thesis Draft]
+#embed("00B9")[]
 // #embed("00BB", open: false)[]
-#embed("00DS", open: true)[]
-#embed("00IB")[]
-#embed("00FX")[]
-#embed("00I4")[]
+// #embed("00DS", open: true)[]
+// #embed("00KE")[] // Overview
+// #embed("00IB")[] // Homotopy Type Theory
+// #embed("00FX")[] // Univalent Group Theory
+// #embed("00I4")[] // Univalent combinatorics
 #embed("00D9")[]
 #embed("00EN")[]
-#embed("00GI")[]
-#embed("00E5")[]
-#embed("00DV")[]
-#embed("00DO")[]
-#embed("00FD")[]
+#embed("00K6")[]
+#embed("00K7")[]
 #embed("00EA")[]
-#embed("00HB")[]
+#embed("00DV")[]
+#embed("00J5")[]
+#embed("00KB")[]
+#embed("00FD")[]
+#embed("00KC")[]
+#embed("00KD")[]
+// #embed("00K8")[] // Appendix
 
-
+/*
 Whenever I tell people about HoTT there are reocurring points of confusion. The
 below trees collect some explainations that I find clarify things and make them
 less confusing.
@@ -32,3 +37,4 @@ less confusing.
 #embed("00D4")[]
 #embed("00D2")[]
 #embed("00D5")[]
+*/

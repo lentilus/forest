@@ -1,0 +1,15 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Lemma]
+// #title[Title]
+
+From the paper: Sequential colimit commutes with Sigma types.
+$
+  "colim"(sum_(x_i : X_i) P(iota_i (x_i))) -->^~ sum_(x  : "colim"_i (X_i) P(x)
+$
+
+#proof[
+  See paper.
+]
+

@@ -1,0 +1,10 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Definition]
+#title[Species of Types]
+
+From now on we call maps from $"FinSet"$ into the universe _species of types_.
+$
+  "Species"_Uu :-= ("FinSet" -> Uu).
+$

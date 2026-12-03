@@ -4,4 +4,11 @@
 #taxon[Remark]
 #title[Orbit Stabilizer (Cardinalities)]
 
+#local("00ID")[TODO].
+Using the orbit stabilizer theorem in its above form, using
+Corollary 5.4.27 and 5.4.28 (from the symmetry book),  we recover the classical
+orbit stabilizer theorem
+$
+  |(tilde(G))_(h G_x)| = | G * x| = (|G|)/(|G_x|)
+$
 

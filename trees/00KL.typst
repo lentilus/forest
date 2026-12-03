@@ -1,0 +1,18 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+// #taxon[Taxon]
+#title[Generating function]
+
+In set theory, the generating type of a species $F : "core"("FinSet") -> "Set"$ is
+$
+  |F|(x) := sum_(n = 0)^oo (|F({1,...,n})|)/(n!) x^n.
+$
+
+In #local("00G5.typst")[from finite sets to feynmann diagrams] the authors propose to categorify this formal series for any set $X$ as the groupoid
+$
+  F(X) := sum_(n=0)^oo (F({1,...,n}) xx X^n) slash.double Sigma_n,
+$
+A coproduct of weak action groupoids, where the action equips $F({1,...,n}) xx X^n$ with a number $n!$-times its original automorphisms, coming from permuting the finite set ${1, ..., n}$ with a $Sigma_n$-action.
+
+Working in Homotopy Type theory simplifies things.

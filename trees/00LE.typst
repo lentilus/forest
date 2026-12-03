@@ -1,0 +1,10 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Lemma]
+#title[Dirichlet Type of symmetrisized dririchlet powers]
+
+
+$
+  D( (F,Gamma)_D^n ) = sum_(I : B S_n) (I ->  D(F, Gamma, S))
+$

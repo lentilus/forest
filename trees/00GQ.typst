@@ -9,4 +9,4 @@ $
   "cart-dec"(S) :-= sum_(A,B : "FinSet")(A xx_"FinSet" B  ~= S).
 $
 Where $xx_"FinSet"$ is the #local("00DZ")[cartesian product in FinSet].
-In #local("00I2")[agda unimath] this type is called `binary-product-Decomposition`.
+// In #local("00I2")[agda unimath] this type is called `binary-product-Decomposition`.

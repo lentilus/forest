@@ -1,0 +1,11 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Definition]
+#title[Homotopy Cardinality]
+
+Let $X$ be a $pi_(**)$-finite type, truncated at level $n$. We define the
+_homotopy cardinality_ of $X$ as the rational number
+$
+  |X|_"htpy" :-= plus.big_(|x|_0 : ||X||_0) times.circle.big_(k : {1, ..., n})  |pi_k (X,x)|^(-1)^k.
+$

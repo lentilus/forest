@@ -1,0 +1,14 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Definition]
+#title[homotopy finite]
+
+A type $X$ is called $pi_(**)$ finite if it is $n$-truncated for some $n$ and
+all homotopy groups $pi_0 (X), pi_1 (X, x), ...$ are finite.
+
+Anel calls such types _bounded coherent types_. He argues that these are in a precise sense the higher analogue of finite sets. See
+
+http://mathieu.anel.free.fr/mat/doc/Anel-2021-Elementary.pdf
+
+He shows, that these are closed under dependent sums and products?

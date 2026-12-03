@@ -1,0 +1,7 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Remark]
+#title[Homotopy Cardinality of BG]
+
+#local("00ID")[TODO]

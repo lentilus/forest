@@ -30,18 +30,38 @@ $
     ~=& sum_(g : U G) (g * x = x) xx ||g* x = x||_(-1)\
     ~=& sum_((g,!) : sum_(g : U G) ||g * x = x||_(-1) ) (g * x = x) \
   $
-]
-#local("00ID")[TODO] : therefor
-$
-  |U "Aut"_X_(h G)("sh"_G, x)| = | sum_(g : U G) ||g * x = x||_(-1)| * | U "Aut"_X("sh"_G) (x)|
-$
 
-We now apply the orbit stabilizer thorem to 
-#local("00ID")[TODO]
+  If $(g * x = x)$ is inhabited, we have $(g * x = x) ~= (x = x)$ and $ (x = x)
+  -= "Aut"_X("sh"_G)(x)$, therefor by #local("00EU")[Lemma 00EU] (the lemma is a little overkill becaue these are just set cardinalities) we have (TODO)
+  $
+    |U "Aut"_X_(h G)("sh"_G, x)| =
+      |U "Aut"_overline(X)_(h G) ("sh"_G, |x|)| * | U "Aut"_X("sh"_G) (x)|
+  $
+
+  #local("00ID")[TODO] : Detail in the below paragraph.
+
+  Now let $x_O$ be a point in the orbit $O$. Then
+  #local("00ID")[TODO] $|G * x_O| = |[O]^(-1) |$
+  Applying the #local("00HH.typst")[orbit stabilizer theorem], we have that 
+  $
+    |[O]^(-1)| &= |G| slash |G_x_O|\
+    &= |G| slash |"Aut"_(overline(X)_(h G)) ("sh"_G, x_O)|.
+  $
+
+  Putting it all together we have that
+  $
+    | X_(h G) | &-= plus.big_(|x| : ||X_(h G)||_0) 1/ (|"Aut"_X_(h G) ("sh"_G, x)|)\
+    &= plus.big_(O : overline(X) slash G) 1/ (|"Aut"_X_(h G) ("sh"_G, x_O)|)\
+    &= plus.big_(O : overline(X) slash G) 1/ (|U "Aut"_overline(X)_(h G) ("sh"_G, |x_O|)| * | U "Aut"_X("sh"_G) (x_O)|)\
+    &= 1 /(|U G|) plus.big_(O : overline(X) slash G) ([O]^(-1)) / (| U "Aut"_X("sh"_G) (x_O)|)\
+    &= 1 /(|U G|) plus.big_(O : overline(X) slash G) plus.big_(x : [O]^(-1)) 1 / (| U "Aut"_X("sh"_G) (x)|)\
+    &= 1 /(|U G|) plus.big_(x : overline(X)("sh"_G)) 1 / (| U "Aut"_X("sh"_G) (x)|)\
+    &-= 1 /(|U G|) |X("sh"_G)|
+  $
+
+
+]
 
 See also
 - https://ncatlab.org/nlab/show/class+equation
 - https://ncatlab.org/nlab/show/groupoid+cardinality
-
-
-

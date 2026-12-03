@@ -1,0 +1,13 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Lemma]
+// #title[Title]
+
+$
+  D( product_(p : PP)^D (A_p, Gamma_p), S ) ~= product_(p : PP)^D D((A_p, Gamma_p),S)
+$
+
+#proof[
+  TODO
+]

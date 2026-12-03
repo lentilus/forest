@@ -1,0 +1,31 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Definition]
+#title[Sequential colimit of species]
+
+Let $F_\- : NN -> "Species"$ be a sequence of species, equipped with morphisms of species $f_\- : product_(n : NN) (F_n -> F_(n+1))$.
+
+Then for any finite set $A : "FinSet"$, we get a sequence of types $F_(-,A) : NN -> Uu$, by evaluating each species in the sequence at the finite set $A$. I.e
+
+$
+  F_(n,A) :-= F_n (A).
+$
+
+Similarly the family of morphisms gives a family of pointwise maps
+$
+  f_(-,A) : product_(n : NN) (F_(n,A) -> F_(n+1, A)).
+$
+
+Now we define a new species $F_oo$ by
+$
+  F_oo (A) :-= "colim"(F_(-,A), f_(-,A)).
+$
+
+By the definition of the sequential colimit, we get for each $A : "FinSet"$ the follwing diagram, where each triangle commutes.
+
+#figure(diagram($
+   & & F_oo (A)\
+   F_0 (A) edge( "r", f_(0,A), ->) edge("rru", iota_(0,A), ->) & F_1 (A) edge( "r", f_(1,A), ->) edge("ru", iota_(1,A), ->) & F_2 (A) edge( "r", f_(2,A), ->) edge("u", iota_(2,A), ->) & F_3 (A) edge( "r", f_(3,A), ->) edge("lu", iota_(3,A), ->) & ...
+
+$))

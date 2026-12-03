@@ -1,0 +1,8 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+// #taxon[Taxon]
+// #title[Title]
+
+Usually, to multiply two formal dirichlet series one employs a dirichlet convolution,
+wo we might wonder how our dirichlet types behave with our the categorified dirichlet convolution, the dirichlet product.

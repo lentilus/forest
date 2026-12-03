@@ -1,0 +1,14 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Index]
+#title[Euler Product]
+
+*Euler Product of Species*
+  - Definition A[k]
+  - Construction A[k] to A[k+1]
+  - Definition Euler Product
+  - Def p-local
+  - Lemma TODO: all p-local and tame means euler product is tame
+  - Theorem Zeta species is euler product of exp\_D(F\_p)
+  - Corollary: Cardinality works out to be zeta function

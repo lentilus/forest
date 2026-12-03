@@ -1,0 +1,13 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Definition]
+#title[Species of Fields of Characteristic p]
+
+For a prime number $p$ define
+$
+  F_p (S) :-= sum_(FF : "FiniteField") ("carrier"(FF) ~= S) xx ("char"(FF) = p)
+$
+
+See also
+https://unimath.github.io/agda-unimath/finite-algebra.finite-fields.html

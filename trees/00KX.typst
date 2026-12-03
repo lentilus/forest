@@ -1,0 +1,15 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Definition]
+// #title[Title]
+
+Define
+$
+  D(F, Gamma, S)_n :-= sum_((A,y,f) : D(F,Gamma, S)) || A = "Fin"(n)||_(-1).
+$
+
+Note that
+$
+  D(F, Gamma, S)_n ~= sum_(A : B Sigma_n) sum_(y : F(A)) (S -> B Gamma_A (y))
+$

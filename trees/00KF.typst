@@ -1,0 +1,10 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+// #taxon[Taxon]
+#title[Species (Joyal)]
+
+In set theory, a species is a functor from the groupoid-core of the category of finite sets
+to the category of sets. The $"Species"$ is the functor category
+$["core"("FinSet"), "Set"]$, where a morphism of species is a natural
+transormation between them.

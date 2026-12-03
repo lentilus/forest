@@ -1,0 +1,15 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Theorem]
+// #title[Title]
+
+This is Baez's Theorem 3.15
+$
+  Z -= product_(p : PP)^(D)  "exp"_D ("Field"_p) ~ "FSSCR"
+$
+
+#proof[
+  TODO
+]
+

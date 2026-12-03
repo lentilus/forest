@@ -1,0 +1,7 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Remark]
+// #title[Title]
+
+We can think of the dirichlet product of species $F$ and $G$ as a categorification of the dirichlet convolution of two arithmetic (arithmetic implies codomain complex numbers, so maybe no arithmetic) functions $f$ and $g$

@@ -1,0 +1,26 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Theorem]
+// #title[Title]
+
+On finite sets groupoid cardinality agrees with set-cardinality. Justifying to use the same notatoin for both.
+
+Let $A$ and $B$ be groupoid-finite types. then
+$
+|A+B| = |A| + |B| .. "and" .. |A xx B| = |A| times |B|
+$
+
+If $(B,b)$ is pointed connected, and homotopy finite then
+$
+  |B| = 1/(|"Aut"(b)|).
+$
+
+Let $(B,b)$ be a pointed, connected, homotopy-finite type, and $P$ a type-family $P : B -> Uu$ of homotopy-finite types, then
+$
+ |sum_(x : B) P(x)| = |P(b)| * |B|
+$
+
+#proof[
+  We will not give a proof, since all of these are just special cases of theorems about homotopy cardinality and not hard to work out.
+]

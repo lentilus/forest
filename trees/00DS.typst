@@ -3,36 +3,19 @@
 
 #taxon[Index]
 #title[Overview]
-This note attempts to state a HoTTification of the key results from the paper
-#local("00DU")[Dirichlet Species and Arithmetic Zeta Functions]. Some things I say here may
-simply be wrong because I have not proved a lot of what I am claiming here. 
-I hope that this tree will help with writing an introduction.
 
-- #local("00ID")[]
+// #local("00DU")[Dirichlet Species and Arithmetic Zeta Functions]
 
 #embed("00DT")[]
-
-// #embed("00EB")[]
-#embed("00EY")[]
-#embed("00FT", open: false)[]
 #embed("00ER")[]
-#embed("00F1")[]
-#embed("00DQ")[]
-#embed("00GV")[]
+#embed("00EY")[]
+#embed("00JV")[]
+#embed("00JW")[]
 #embed("00DP")[]
-#embed("00GT")[]
-#embed("00FE")[]
-#embed("00FG")[]
+#embed("00JZ")[]
 #embed("00FI")[]
-#embed("00FJ")[]
-
-#embed("00EC")[]
-
-// #embed("00ED")[]
-// #embed("00EE")[]
-
-#embed("00FQ")[]
-#embed("00FR")[]
-#embed("00FS")[]
-#embed("00EF")[]
+#embed("00K4")[]
+#embed("00K1")[]
+#embed("00K2")[]
+#embed("00K3")[]
 

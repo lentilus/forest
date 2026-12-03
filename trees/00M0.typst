@@ -1,0 +1,13 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Lemma]
+// #title[Title]
+
+$
+  "Field" = "colim"_n ("Field"_(p < n))
+$
+
+#proof[
+  TODO
+]

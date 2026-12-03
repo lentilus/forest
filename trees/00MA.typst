@@ -1,0 +1,7 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Decategorification of the generating Type]
+// #title[Title]
+
+TODO: split into components, compute cardinality, finiteness conditions on species!

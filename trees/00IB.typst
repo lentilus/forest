@@ -3,3 +3,25 @@
 
 // #taxon[Taxon]
 #title[Homotopy Type Theory]
+
+- Sigma Types
+- Pi Types
+- Identity Types
+- Path indcuction
+- action on paths
+- transport
+- equivalences
+- contractibility
+- truncation levels
+  - contractible
+  - propositions
+  - sets
+  - 1-types ....
+- truncations
+- connectedness
+- axiom of univalence
+  Univalence gives types symmetry
+- groups as pointed connected 1-types
+- higher inductive types
+- group actions
+

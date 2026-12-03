@@ -2,17 +2,12 @@
 #show: template
 
 // #taxon[Taxon]
-#title[Rational Numbers]
+#title[Type of Rational Numbers]
 
-We assume some construction of a type of rational numbers. We assume that this
-type is a set with decidable equality, equipped with the usual addition and
-multiplication making it a field. We denote the field of rational numbers with
-$QQ$. For a sketched construction see the #local("00ET")[HoTT book, section 11.1].
+We assume a field $QQ$ of rational numbers, that is a set with decidable
+equality and comes with an embedding $NN -> QQ$. For a finite set $I$ and $r :
+I -> QQ$, we write $plus.big_(i:I) r(i)$ for the finite sum and
+$times.big.circle_(i : I) r(i)$ for the finite product. This is to not confuse
+sums and products with Sigma-types and Pi-types.
 
-Furthermore we assume that the $NN$ is a subtype of $QQ$.
-
-Let $I$ be a finite set. Let $r : I -> QQ$ be a family of rational numbers. 
-To not confuse sums of rational numbers with Sigma-types, we denote the sum of all $r(i)$ with
-$plus.big_(i : I) r(i)$.
-
-#local("00ID")[TODO] : Make very clear what for what properties we need witnesses and find a construction we can borrow.
+For a sketched construction of a type of rational numbers see the #local("00ET")[HoTT book, section 11.1].

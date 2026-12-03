@@ -1,0 +1,9 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Lemma]
+#title[exponential Law for dirichlet exponential]
+
+$
+  "exp"_D (F + G) = "exp"_D (F) *_D "exp"_D (G)
+$

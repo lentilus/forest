@@ -2,14 +2,15 @@
 #show: template
 
 #taxon[Definition]
-#title[Groupoid of finite sets FinSet]
+#title[Type of finite Sets]
 
-We define the groupoid of finite sets as
+The type of finite sets is
 $
-  "FinSet" :-= Sigma (S:"Set"),"isFinSet"(S).
+  "FinSet" :-= sum_(A:Uu) "isFinSet"(A),
 $
-and the groupoid of sets with cardinality $n$ by
+
+and the type of sets with cardinality $n$ is
 $
-  "FinSet"_n :-= Sigma (S: "Set"),||"Fin"(n) = S||.
+  "FinSet"_n :-= sum_(A: Uu) ||A = "Fin"(n)||_(-1).
 $
 

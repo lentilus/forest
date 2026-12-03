@@ -1,0 +1,8 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Index]
+#title[Ideas for further research]
+
+- dirichlet L-function
+- euler characteristic

@@ -1,0 +1,25 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+// #taxon[Taxon]
+// #title[Title]
+
+In this chapter we will define the concept of a species (Joyal) in HoTT.
+We begin by defining the Type of finite sets.
+
+For any natural number $n : NN$, we denote with $"Fin"(n)$ the standard finite
+set with $n$ elements. Then the right definition for the type of finite sets
+turns out to be the type of all sets that are merely equal to a standard finite
+set $"Fin"(n)$ for some $n$.
+
+The axiom of univalence automatically will automatically equip the type of
+finite sets with the correct symmetries. It turns the type of paths between two
+finite sets into the type of equivalences (i.e. bijections between them). This
+means that any construction we do based on this Type will automatically respect
+these symmetries.
+
+Will will show that the type of finite sets splits into connected components,
+one for each natural number. And we can point the n-th component at $"Fin"(n)$.
+In a later chapter we will make precise that the nth component of the type of
+finite sets can be though of as the classifying type of the symmetric group in
+$n$ letters.

@@ -4,9 +4,12 @@
 #taxon[Definition]
 #title[isFinSet]
 
+A finite set is a type $A : Uu$ that is merely equal to a standard finite set $n$ for some $n$.
 $
-  "isFinSet"(X) :-= EE (n:NN),(X="Fin"(n)).
+  "isFinSet"(A) :-= EE_(n:NN)(A="Fin"(n)).
 $
 
-See #link("00D6")[symmetry book] definition 2.24.1
+Note that $"isFinSet(A)"$ is a proposition.
+See #link("00D6")[symmetry book] definition 2.24.1 and lemma 2.24.4
+
 

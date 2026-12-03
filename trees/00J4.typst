@@ -1,0 +1,12 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Index]
+#title[Homotopy Cardinality]
+
+*Species of Types and Homotopy Cardinality*
+  - Idea: With our notion of dirichlet type, we can work with more general notion of species: "Species of Types", for some of these species, we can still decategorify using a more general notion of cardinality.
+  - Remark: This immediately turns The Dirichlet Type and Generating type themselves itself into species.
+  - Ida: Homotopy Cardinality
+  - Definition Homotopy Cardinality
+  - Thm Homotopy Cardinality Calculus

@@ -4,7 +4,17 @@
 #taxon[Idea]
 // #title[Title]
 
-- Introduced by Baez and Dolan.
-- coincides with set cardinality for discrete groupoids
-- Serves the purpos of decategorifying
-- groupoidification / categorifying rational numbers with homotopy finite groupoids
+In the previous section we have seen, that a species is not merely a function on finite sets, but a function on finite sets with their symmetries.
+
+- FinSet is not a set, but a 1-type
+- pathspace between two finite sets is groupoid of bijections between them.
+- Univalence makes this explicit: paths in FinSet are bijections
+- loop space at the standard n-element set is the symmetric group $Sigma_n$
+- species therefore assigns to each finite set $A$ a set $F(A)$ on which automorphisms of $A$ act naturally.
+
+- This is where ordinary cardinality begins to fails us.
+- "counting" elements of a species by taking the sum $sum_(A: "FinSet") |F(A)|$ overcounts with multiplicity of the size of the automorphism group.
+- We could decategorify by taking set truncation, and then cardinality, however this looses all the structure that we made sure to keep track of
+- Instead of going via $NN$, Baez and dolan suggest a different cardinality equipped for working with groupoids.
+- Here how groupoid cardinality works
+- We translate groupoid cardinality into the setting of homotopy type theory.

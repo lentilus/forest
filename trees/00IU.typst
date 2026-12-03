@@ -1,0 +1,7 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Lemma]
+#title[Class Formula for Homotopy Cardinality]
+
+#local("00ID")[TODO]

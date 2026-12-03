@@ -10,5 +10,11 @@ $
 $
 
 #proof[
-  #local("00ID")[TODO]
+  The type $B G$ is by definition a connected 1-type, pointed at $"sh"_G$.
+  So the #local("00ER.typst")[groupoid cardinality] of $B G$ is the reciprocal
+  of the cardinality of the #local("00H6.typst")[automorphism group] of $B G$
+  at $"sh"_G$,
+  which is by definition $underline(Omega) B G$.
+  Since $underline(Omega)$ is inverse to $B$, this is exactly $G$.
+  The cardinality of $G$ is by definition the set-cardinality of $|U G|$.
 ]

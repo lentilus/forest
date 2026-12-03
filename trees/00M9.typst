@@ -1,0 +1,19 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Remark]
+#title[on the well-definedness of groupoid cardinality]
+
+It is not immediately clear that the groupoid cardinality is well-defined.
+
+Let's begin with the cardinality $|"Aut"_X (x)| : NN$.
+Since $X$ is groupoid-finite its automorphism group is finite at avery $x : X$, allowing us to take its cardinality.
+Now we show that this cardinality depends only on the component $|x|_0 : ||X||_0$ in the truncation.
+
+Since $NN$ is a set, by the universal property of the set truncation, the map $|"Aut"(\-)| : X -> NN$ factors uniquely through $||X||_0$. In other words there is a unique map $f$ such that the following diagram commutes.
+ #figure(diagram($
+	X edge("d", |\_|_(0) , ->) edge("r", |"Aut"(\_)|, ->)  & NN\
+        ||X||_0  edge("ur", f, "-->") &
+$))
+
+Lastly we are computing the reciprocal of the cardinality by using the embedding $NN -> QQ$.

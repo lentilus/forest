@@ -1,0 +1,26 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Remark]
+#title[Cardinality of dirichlet type]
+
+$
+  |D(F,Gamma,S)_n| = (|F([n])|)/n! n^(-|S|).
+$
+
+#proof[
+  Recall that
+  $
+  D(F,Gamma,S)_n ~= sum_(A : B Sigma_n) sum_(y : F(A)) (S -> B Gamma (A,y))\
+  $
+
+  so by the #local("00FY.typst")[class formula]
+  $
+    |sum_(A : B S_n) sum_(y : F(A)) (S -> B Gamma (A,y))| &=
+      1/(n!) |sum_(y : F([n])) (S -> B Gamma (A,y))|\
+    &= 1/(n!) plus.big_(y : F([n])) |S -> B Gamma (A,y)|\
+    &= 1/(n!) plus.big_(y : F([n])) |B Gamma (A,y)|^(|S|)\
+    &= 1/(n!) plus.big_(y : F([n])) n^(-|S|)\
+    &= F([n])/(n!) n^(-|S|)\
+  $
+]

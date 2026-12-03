@@ -1,0 +1,25 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Lemma]
+// #title[Title]
+
+Let $X$ and $Y$ be $pi_(**)$ types, then
+$
+  |X xx Y| = |X| * |Y|
+$
+
+#proof[
+  Let $X xx Y$ be truncated at level $n$.
+  For connected $X$ and $Y$, $X xx Y$ is connected and we have
+  $
+    pi_k (X xx Y) ~= pi_k (X) xx pi_k (Y).
+  $
+  So 
+  $
+    | X xx Y| = (times.big.circle_(k: {1, ..., n}) |pi_k (X)|^(-1)^k) * (times.big.circle_(k: {1, ..., n}) |pi_k (Y)|^(-1)^k)
+  $
+
+  For general $X$ and $Y$, sum over connected components.
+  
+]

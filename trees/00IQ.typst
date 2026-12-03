@@ -1,0 +1,7 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Definition]
+#title[n-th homotopy group]
+
+#local("00ID")[TODO]

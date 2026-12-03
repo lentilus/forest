@@ -1,0 +1,12 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Definition]
+#title[Dirichlet Powers]
+
+For a species $F$ and a finite set $I$, define the $I$-indexed dirichlet power by
+$
+  F_D^I (S) :-= sum_((A,e) : "cart-dec"(I,S)) product_(i : I) F(A(i)).
+$
+
+In a precise sense this is the $|I|$-fold dirichlet product of $F$ with itself.

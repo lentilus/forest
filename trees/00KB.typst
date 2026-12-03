@@ -1,0 +1,22 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Index]
+#title[Sequential Colimit of Species]
+
+#embed("00LM")[]
+#embed("00LN")[]
+#embed("00LQ")[]
+#embed("00LO")[]
+
+#embed("00LY")[]
+
+#embed("00LZ")[]
+#embed("00M0")[]
+
+#embed("00LP")[]
+#embed("00LR")[]
+
+#embed("00M1")[]
+
+

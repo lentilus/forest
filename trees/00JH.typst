@@ -1,0 +1,10 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Lemma]
+#title[Dirichlet Type of Dirichlet Powers]
+
+TODO
+$
+  D( (F, Gamma)_D^I) = (I -> D(F, Gamma))
+$

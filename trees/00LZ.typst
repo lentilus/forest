@@ -1,0 +1,9 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Definition]
+// #title[Title]
+
+$
+  "Field"_(p < n) (S) :-= sum_(k : "Fin"(n)) "Field"_(p_k) (S)
+$

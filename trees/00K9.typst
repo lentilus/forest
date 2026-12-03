@@ -1,0 +1,23 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Index]
+#title[Surjective Cartesian decompositions]
+
+// species of rectangles
+#embed("00GL")[]
+#embed("00GO")[] //TODO
+#embed("00IC")[] //TODO
+#embed("00I8")[]
+#embed("00GR")[]
+#embed("00GV")[]
+
+// surjective cartesian decomposition
+#embed("00DQ")[]
+#embed("00I7")[]
+
+// #embed("00EL")[]
+// #embed("00GJ")[]
+#embed("00GP")[]
+#embed("00GM")[]
+#embed("00GX")[]

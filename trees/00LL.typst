@@ -1,0 +1,10 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Lemma]
+// #title[Title]
+
+The above Lemma lifts to dirichlet species!
+$
+  ("FSSCR", Gamma_"FSSCR") = "exp"_D ("FinField", Gamma_"add")
+$

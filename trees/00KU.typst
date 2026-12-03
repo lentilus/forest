@@ -1,0 +1,9 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Definition]
+#title[Dirichlet Species]
+
+A _dirichlet species_ is species $F$ together with a morphism $Gamma : F -> "Grp"$ to the species of groups. We denote such dirichlet species by $(F, Gamma)$.
+
+TODO : look at slice categories

@@ -1,0 +1,12 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Corollary]
+#title[Euler Product Formula]
+$
+  D( Z, Gamma_Z )(S) &~= product_(p : PP)^D D( "exp"_D ("Field"_p, Gamma_"add"))(S)\
+                     &~= product_(p : PP)^D sum_(A : "FinSet") (A -> D("Field"_p, Gamma_"add")(S))\
+                     &~= ...
+$
+
+TODO: Work out why Dirichlet type to species of fields of characterisitc p looks like a logarithm.

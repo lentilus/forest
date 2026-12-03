@@ -1,0 +1,10 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Definition]
+#title[Symmetrisized Dirichlet Power]
+
+For a species $F$ and $n : NN$, define the $n$-th symmetrisized dirichlet power of $F$ by.
+$
+  F_D^n (S) :-= sum_(I : B S_n) F_D^I (S)
+$

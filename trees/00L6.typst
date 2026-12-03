@@ -1,0 +1,19 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Lemma]
+#title[Dirichlet product of dirichlet species is unital]
+
+The dirichlet product of dirichlet species has a unit.
+
+#proof[
+  There is a unique morphism from the species $I_D$ to $"Grp"$. Recall that $I_D (S) -= "is-contr"(S)$, so the unique morphism $epsilon$ is the one equipping the type $bb(1)$ with the trivial group, i.e
+  $
+    epsilon_A (y) :-= underline(Omega) (bb(1)).
+  $
+  
+  We already know that $F *_D I_D = F$ and multiplying $Gamma(A,y)$ with the trivial group does not change it. Therfore
+  $
+    (F, Gamma) *_D (I_D, epsilon_A) -= (F *_D I_D, Gamma *_D epsilon) ~= (F, Gamma)
+  $
+]

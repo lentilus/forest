@@ -1,0 +1,10 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Definition]
+#title[Riemann dirichlet species]
+
+The riemann species comes as a dirichlet species too.
+$
+  (Z, Gamma_Z) :-= product_(p : PP)^D "exp"_D ("Field"_p, Gamma_"add")
+$

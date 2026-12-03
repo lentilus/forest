@@ -1,0 +1,12 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Remark]
+// #title[Title]
+
+Compare our dirichlet exponent to Baez's :
+$
+  "exp"_D (F) (S) -= sum_(A : "FinSet") F_D^A (S) ~= sum_(n : NN) sum_(I : B S_n) F_D^I (S) -= sum_(n : NN) F_D^n (S)
+$
+
+Again we see how our definition came automatically with the desired symmetries.

@@ -1,0 +1,17 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Remark]
+// #title[Title]
+
+If $X$ is a finite set, then all higher homotopy groups vanish, so
+$
+  |X|_"htpy" = |pi_0 (X)|l
+$
+which is the ordinary set cardinality. For a groupoid-finite type, all homotopy groupd $pi_k (X)$ vanish for $k > 1$, therefore the homotopy cardinality is just its groupoid-cardinality
+$
+  |X|_"htpy" = plus.big_(|x|: pi_0 (X) ) 1/(|"Aut"(x)|).
+$
+
+So homotopy cardinality extends both set and groupoid cardinality.
+From now on we will therefore drop the "htpy" decoration.

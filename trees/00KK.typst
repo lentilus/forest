@@ -1,0 +1,10 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Lemma]
+// #title[Title]
+Species can be thought of as a family of group actions, since
+
+$
+  "Species" -= ("FinSet" -> "Set") ~= (sum_(n : NN) B Sigma_n -> "Set") ~= product_(n : NN) (B Sigma_n -> "Set")
+$

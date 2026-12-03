@@ -1,0 +1,23 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Lemma]
+// #title[Title]
+
+Let $X$ and $Y$ be $pi_(**)$-finite types, then
+$
+  |X + Y| = |X| + |Y|
+$
+
+#proof[
+  Choose $n$ so that $X$ and $Y$ are both $n$-truncated. Then $X + Y$ is n-truncated. For the connected components
+  $
+    pi_0 (X + Y) ~= pi_0 (X) + pi_0 (Y)
+  $
+  Moreover if $|x| : ||X||_0$ is a connected component of $X$, then for every $k$
+  $
+    pi_k (X + Y, "inl"(x)) ~= pi_k (X, x)
+  $
+  Similarly $pi_k(X + Y, "inr"(y)) ~= pi_k (Y, y)$. And thefore
+  $|X + Y| = |X| + |Y|$
+]

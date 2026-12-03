@@ -1,0 +1,12 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Theorem]
+#title[Class Formula for Homotopy Cardinality]
+
+Let $f : (X,x_0) -> (Y, y_0)$ be a pointed map between pointed spaces.
+Define $F :-= "fib"_f (y_0)$ 
+
+then long exact sequence busyness ...
+
+

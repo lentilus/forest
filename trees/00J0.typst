@@ -1,0 +1,36 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Index]
+#title[Species of Sets]
+
+WRONG FILE!
+
+what we need before this chapter
+- propostional truncation
+- beeing a set
+- univalence
+- path induction
+- sets
+
+// #embed("00JO")[]
+// #embed("00JP")[]
+// #embed("00KF")[]
+// #embed("00DA")[]
+// #embed("00DD")[]
+// #embed("00DE")[]
+// #embed("00DT")[]
+// #embed("00JS")[]
+// #embed("00JR")[]
+// #embed("00KG")[]
+// #embed("00JT")[]
+
+
+- definition
+- examples (species of groups, linear orderings, ...)
+- important example Zeta species: species of finite semisimple commutative rings
+- (maybe number of trees proof)
+- name cauchy product and generating function
+- Idea: generating type (categorifies generating function)
+- transition to groupoid cardinality
+- properties of groupoid cardinality axiomatic

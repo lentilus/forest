@@ -1,0 +1,35 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+// #taxon[Taxon]
+// #title[Title]
+
+*Species of sets*
+In this section we define the concept of a species in homotopy type theory
+- categorify generating function
+
+*Groupoid cardinality*
+Baez and Dolan came up with a notion of cardinality for groupoids that makes use of their symmetries.
+
+*Dirichlet Type of Species*
+
+*Species of Types*
+We have seen several structures on Finite sets that cannot be expressed as a
+species of sets: (dirichlet type, cartesian decompositions) HoTT is very well
+equipped to work with higher strucutres. And all of our work so far translates
+nicely to a slightly more general concecpt: Species of Types
+
+*Homotopy Cardinality*
+We can still de-categorify constructions involving species of types as long as
+everything that takes place in so-called truncated coherent types using a more
+general notion of cardinality: homotopy cardinality.
+Connection to euler characteristic.
+
+*Dirichlet Product of Species*
+Turns category of species into symmetric monoidal category.
+dirichlet type of species becomes monoidal functor
+$("Species", *_D) -> ("Species", xx)$, that is unital and preserves sequential colimits
+
+- for later: preserves colimits
+
+

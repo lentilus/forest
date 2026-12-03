@@ -11,6 +11,8 @@ $
 $
 
 #proof[
+  Use that A is merely equal to Fin(n) by induction functions out of f: Fin(n) -> B( ) are equivalent to B(1) xx B(2) xx ... xx B(n).
+
   #local("00ID")[TODO]
 ]
 

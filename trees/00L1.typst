@@ -1,0 +1,30 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Lemma]
+// #title[Title]
+
+For any finite exact sequence of finite groups
+$
+  1 -->^(f_k) G_(k) -->^(f_(k-1)) G_(k-1) -->^(f_(k-2)) ... -->^(f_1) G_1 --> 1
+$
+
+the alternating product of cardinalities is 1. In symbols
+
+$
+  times.big.circle_(i : {1,...,k}) |G_i|^(-1)^k = 1
+$
+
+#proof[
+By the first isomorphism theorem if $f : G -> H$ is a group homomorphism
+then
+$
+  |G| = |"ker"(f)| * |"im" (f)|
+$
+
+therefore
+$
+  times.big.circle_(i : {1,...,k}) |G_i|^(-1)^k = (|G_2| |G_4| ...)/(|G_1| |G_3| ...) =
+  (|"ker"f_2| |"im"f_2| |"ker"f_4| |"im"f_4| ...)/(|"ker"f_1| |"im"f_1| |"ker"f_3| |"im"f_3| ...) =_"exactness" 1.
+$
+]

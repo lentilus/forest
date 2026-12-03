@@ -1,0 +1,23 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Index]
+#title[Dirichlet Product]
+
+*The Dirichlet Product of species*
+  - Idea Dirichlet Product
+    Should be to dirichlet type what cauchy product is to generating functions,
+    Informal definition dirichlet product
+  - We will first translate the definition that Baez uses, which was originally proposed by maia and mendez, however we will see that a small modification of this definition is better behaved with our notion of dirichlet type
+  - Definition species of rectangles
+  - surjective cartesian decomposition
+  - Thm Rect(S) ~= surj-cart-dec(S)
+  - Definition Cartesian decomposition
+  - Definition Dirichlet Product
+  - Thm is symmetric monoidal
+    - has unit
+    - commutative
+    - associative
+  - Dirichlet Type for F \*D G
+  - Thm "is equivalent to product of dirichlet types"
+  - Remark: This is categorified version of ...., but not expressing this as equality of cardinalities, we did not need tameness not that the species vanish on the empty set.

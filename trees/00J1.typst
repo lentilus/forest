@@ -1,0 +1,16 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Index]
+#title[Dirichlet Types]
+
+*Dirichlet Type*
+  - Idea: Baez defines dirichlet series for a species
+   -> we work with categorified concept
+  - Inspiration: Baez worked out how to do this for Zeta species
+  - Idea: We generalize this 
+  - Definition Dirichlet Type
+  - Lemma: Check that dirichlet Type has correct cardinality
+    when species is tame)
+  - Remark: Only need tameness to compute cardinality, however dirichlet type
+    is perfectly well defined for any species of sets

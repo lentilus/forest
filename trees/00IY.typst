@@ -1,0 +1,51 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+// #taxon[Taxon]
+// #title[Title]
+
+= Hallo
+== Hallo
+
+- apple
+- bana
+- tree
+
+1. hello
+
+```agda
+
+hello : Tree
+```
+
+#{
+  let  foo="bar"
+
+  [ #foo  ]
+}
+
+#let var = "thing"
+
+var is #var
+
+$E = m c^2$
+
+$
+A times B
+$
+
+$
+
+&1 slash 2\
+
+(((1+1))/2)&
+$
+
+
+
+// #import "@preview/fletcher:0.5.8": diagram, edge
+
+#diagram($
+ A edge("hook-->", "r", f) & & B\
+ C
+$)

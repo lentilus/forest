@@ -1,0 +1,19 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Observation]
+// #title[Title]
+
+Given a stuff type $(A,f) : "Stuff"$ we obtain a map
+$
+  "fib"_f : "FinSet" -> Uu.
+$
+
+Conversely given a map
+$
+  F : "FinSet" -> Uu,
+$
+we obtain a stuff type
+$
+  (sum_(S : "FinSet") F(S) " " , "pr"_1) : "Stuff"
+$

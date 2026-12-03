@@ -1,0 +1,89 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+// #taxon[Taxon]
+#title[Writing Plan]
+
+*Species of sets*
+  - definition
+  - examples (species of groups, linear orderings, ...)
+  - important example Zeta species: species of finite semisimple commutative rings
+  - (maybe number of trees proof)
+  - name cauchy product and generating function
+  - Idea: generating type (categorifies generating function)
+  - transition to groupoid cardinality
+  - properties of groupoid cardinality axiomatic
+
+*Dirichlet Type*
+  - Idea: Baez defines dirichlet series for a species
+   -> we work with categorified concept
+  - Inspiration: Baez worked out how to do this for Zeta species
+  - Idea: We generalize this 
+  - Definition Dirichlet Type
+  - Lemma: Check that dirichlet Type has correct cardinality
+    when species is tame)
+  - Remark: Only need tameness to compute cardinality, however dirichlet type
+    is perfectly well defined for any species of sets
+
+*The Dirichlet Product of species*
+  - Idea Dirichlet Product
+    Should be to dirichlet type what cauchy product is to generating functions,
+    Informal definition dirichlet product
+  - We will first translate the definition that Baez uses, which was originally proposed by maia and mendez, however we will see that a small modification of this definition is better behaved with our notion of dirichlet type
+  - Definition species of rectangles
+  - surjective cartesian decomposition
+  - Thm Rect(S) ~= surj-cart-dec(S)
+  - Definition Cartesian decomposition
+  - Definition Dirichlet Product
+  - Thm is symmetric monoidal
+    - has unit
+    - commutative
+    - associative
+  - Dirichlet Type for F \*D G
+  - Thm "is equivalent to product of dirichlet types"
+  - Remark: This is categorified version of ...., but not expressing this as equality of cardinalities, we did not need tameness not that the species vanish on the empty set.
+
+*Species of Types and Homotopy Cardinality*
+  - Idea: With our notion of dirichlet type, we can work with more general notion of species: "Species of Types", for some of these species, we can still decategorify using a more general notion of cardinality.
+  - Remark: This immediately turns The Dirichlet Type and Generating type themselves itself into species.
+  - Ida: Homotopy Cardinality
+  - Definition Homotopy Cardinality
+  - Thm Homotopy Cardinality Calculus
+
+*Dirichlet Exponentiation*
+  - Idea: TODO
+  - Definition labelled dirichlet power
+  - Definition symmetrizied dirichlet power
+  - Definition dirichlet expoent of species 
+  - Lemmas ....
+  - Construction: Dirichlet type of exp\_D(F)
+  - TLemma: Dirichlet Type of exp is Generating function of ... at ... .
+  - Remark: Compare again with cardinality version
+  - Example species of fields of characterisitc p.
+    TODO: does this example belong here?
+
+*Sequential colimits of Species*
+  - Motivation: For euler product
+  - Definition: Sequence
+  - Definition Colim
+  - Definition Colim of family of species
+  - Construction Dirichlet type for colim of species
+  - Corollary: Dirichlet Type of colim is colim of dirichlet types.
+  - Remark: Compare with cardinality versions and all its assumptions
+
+*Euler Product of Species*
+  - Definition A[k]
+  - Construction A[k] to A[k+1]
+  - Definition Euler Product
+  - Def p-local
+  - Lemma TODO: all p-local and tame means euler product is tame
+  - Theorem Zeta species is euler product of exp\_D(F\_p)
+  - Corollary: Cardinality works out to be zeta function
+
+*Zeta Species* 
+
+TODO
+
+*Dirichlet L-functions*
+
+

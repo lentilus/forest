@@ -1,5 +1,5 @@
 #import "@preview/scribe:0.2.0": *
-#import "@preview/fletcher:0.5.8": diagram, edge
+#import "@preview/fletcher:0.5.8": diagram, node, edge
 #import "kodama.typ"
 
 #let next-frame-id = state("next-frame-id", 1)
@@ -71,9 +71,18 @@
   if is-html() { kodama.local(slug, text) } else { underline(text) }
 }
 #let external(dest, content) = link(dest, underline(content))
-#let proof(it) = context {
-  if text.lang == "de" { [*Beweis*. #it] } else { [*Proof*. #it] }
-}
+
+#let proof(body) = context block(width: 100%, {
+  if text.lang == "de" { [*Beweis.*] } else { [*_Proof._*] }
+  body
+  box(width: 0pt)
+  h(1fr)
+  sym.wj
+  sym.space.nobreak
+  $qed$
+})
+
+
 #let legendre(a, b) = $(#a/#b)$
 #let jacobi(a, b) = legendre(a, b)
 #let gcd(..args) = ($"gcd"(#args.pos().join(","))$)

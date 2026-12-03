@@ -1,0 +1,8 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Remark]
+
+We would like $"cart-dec"$ itself to be a species, but with our current definition of a species of sets, it isn't. That is because $"cart-dec"(emptyset)$ has higher structure. We will later see that the loop space at some point $(A, emptyset, e) : "cart-dec"(emptyset)$ is equivalent to the type $A ~= A$ which is in general a set.
+For the details see #local("00I6")[remark 00I6] in a later section.
+

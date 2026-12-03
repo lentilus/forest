@@ -1,0 +1,9 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Theorem]
+// #title[Title]
+
+$
+  (Z, Gamma_Z) -= product_(p : PP)^D "exp"_D ("Field"_p, Gamma_"add") ~ ("FSSCR", Gamma_"add")
+$

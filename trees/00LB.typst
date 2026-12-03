@@ -1,0 +1,12 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Construction]
+#title[Dirichlet Powers lift to dirichlet species]
+
+Let $(F, Gamma)$ be a dirichlet species, with $Gamma_A (y) -= (G_(A,y), alpha_(A,y))$
+Define
+$
+Gamma_(D,S)^I (A,e,f) :-= (product_(i : I) G_(A(i), f(i)) " " , e @ product_(i : I) alpha_(A(i), f(i))).
+$
+Note that $Gamma_D^I$ is a morphism of species from $F_D^I$ to $"Grp"$, so $(F_D^I, Gamma_D^I)$ is a dirichlet species that we denote by $(F, Gamma)_D^I$.

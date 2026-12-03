@@ -2,6 +2,12 @@
 #show: template
 
 #taxon[Definition]
-#title[Species on FinSet]
+#title[Species of sets]
 
-A _species_ is a function $F : "FinSet" -> "Set"$, where $"FinSet"$ is the #link("00DD")[groupoid of finite sets and bijections].
+In homotopy type theory a _species_ is a function $F : "FinSet" -> "Set"$,
+where $"FinSet"$ is the #local("00DD")[type of finte sets]. 
+The type of species of sets is
+$
+  "Species" :-= ("FinSet" -> "Set").
+$
+

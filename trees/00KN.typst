@@ -1,0 +1,10 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Definition]
+#title[Generating Type of a Species]
+
+For a species of sets $F : "FinSet" ->  "Set"$ we define the generating type at the finite set $X$ by
+$
+  "G"_F (X) :-= sum_(A : "FinSet") F(A) xx (A -> X).
+$

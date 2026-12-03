@@ -1,0 +1,12 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Remark]
+// #title[Title]
+
+The above Lemma is the categoryfied version of Baez's remark that
+$
+  hat(F *_D G) = hat(F) hat(G).
+$
+
+This was originally shown by Maia and Mendez.

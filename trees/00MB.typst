@@ -1,0 +1,14 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Idea]
+// #title[Title]
+
+- Species of sets assigns to each finite set a set, but some objects we care about (notably cartesian decompositions) are not sets
+- they carry higher structure (higher automorphisms)
+- they cannot be a species of sets
+- we generalize: a species of types assign to each finite set and arbitrary type.
+- the type of species of types is $"Species"_Uu :-= ("FinSet" -> Uu)$ 
+- Classically this is exactly what Baez, Dolan call stuff type: a groupoid with a functor to the groupoid of finite sets. Its objects are finite sets "with extra stuff"
+- In HoTT this is simpler: A Stuff type is just some type equipped with a map into $"FinSet"$. By the "Fibration-Lemma" every map is equivalent to a fibration, so a stuff type is the same as a family of types indexed by $"FinSet"$. -- I.e a species of types.
+- We get equivalence $"Stuff" ~= "Sepcies"_Uu$

@@ -1,0 +1,15 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Lemma]
+#title[Dirichlet Type of Dirichlet Exponential]
+
+TODO
+
+$
+  D("exp"_D (F), Gamma_"exp", S) &-= sum_(A : "FinSet") sum_(y : "exp"_D (F)(A)) (S -> B Gamma_"exp" (A,y))\
+  &~= sum_(I : "FinSet") sum_(A : I -> "FinSet") product_(i : I) sum_(x : F(A(i))) (S -> B Gamma (A(i), x))\
+  &~= sum_(I : "FinSet") product_(i : I) D(F, Gamma, S)\
+  &~= sum_(A : "FinSet") (A -> D(F, Gamma, S))
+$
+

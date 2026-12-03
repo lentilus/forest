@@ -1,0 +1,16 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Definition]
+#title[Category of Dirichlet Species]
+
+TODO:
+
+A morphism of dirichlet species $(F, Gamma)$  and $(G, Delta)$ is a morphism $phi : F -> G$ making the following diagram commute
+
+ #figure(diagram($
+	F edge("rr", phi, ->) edge("dr", Gamma,->) &  & G edge("dl", Delta ,->) \
+        & "Grp" &
+$))
+
+In other words a morphism from $(F, Gamma) -> (G, Delta)$ is a term of type $sum_(phi : F -> G) Delta @ phi = Gamma$.

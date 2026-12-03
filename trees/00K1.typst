@@ -1,0 +1,10 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Theorem]
+#title[Riemann Species is Species of FinSemSimComm-Rings]
+The Riemann Species is the species of Finite Semisimple commutative rings.
+
+$
+  Z = product^D_(p : PP) "exp"_D (F_p)
+$

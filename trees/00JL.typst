@@ -1,0 +1,14 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Remark]
+// #title[Title]
+
+Notice that
+$
+  D("exp"_D (F), Gamma_"exp", S) ~= G("const"_bb(1), D(F, Gamma, S))
+$
+
+(If !!!!) we allow the generating type to be evaluated at any type, but why not?
+
+This is the categorified version of *Lemma 3.9* in Baez

@@ -1,0 +1,11 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Remark]
+#title[Stuff Type of cartesian decompositions]
+
+We could model the type of cartesian decompositions by 
+$
+  &U : "FinSet" xx "FinSet" -> "FinSet"\
+  &U (A,B) :-= A xx B
+$

@@ -1,0 +1,29 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+// #taxon[Taxon]
+// #title[Title]
+
+There is another way to think about species, that is sometimes usefull. We will make precise in the following paragraphs, that a species can equivalently be thought of as a type-family of sets each equipped with an action of the symmetric group.
+
+It is easy to see that $"FinSet" ~= sum_(n:NN)"FinSet"_n$.
+
+TODO : Show that FinSet is a 1-type.
+
+Each $"FinSet"_n$ is pointed by $("Fin"(n), |"refl"|_(-1)) : "FinSet"_n$, and since every term in $"FinSet"_n$ is merely equal to $"Fin"(n)$, the type
+$("FinSet"_n, ("Fin"(n), |"refl"|_(-1)))$ is a pointed connected $1$-type. We will usually just write $("FinSet"_n, "Fin"(n))$.
+
+The group arising from its loop space is called the symmetric group and denoted by
+$
+  Sigma_n :-= underline(Omega) ("FinSet"_n, "Fin"(n))
+$
+
+Going the other way, the delooping of $Sigma_n$ is
+$
+  B Sigma_n ~= ("FinSet"_n, "Fin"(n)).
+$
+
+Therefore
+$
+  "FinSet" ~= sum_(n : NN) "FinSet"_n ~= sum_(n : NN) B Sigma_n
+$

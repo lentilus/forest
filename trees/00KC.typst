@@ -1,0 +1,12 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Index]
+#title[Zeta Species]
+
+#embed("00M2")[]
+#embed("00M4")[]
+
+#embed("00M3")[]
+#embed("00M5")[]
+#embed("00M6")[]

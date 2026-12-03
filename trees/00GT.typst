@@ -1,37 +1,32 @@
 #import "/_lib/0.1.1.typ": *
 #show: template
 
-#taxon[Idea]
-#title[Convolution of dirichlet types]
+#taxon[Lemma]
+#title[Dirichlet Convolution]
 
-Given species $F$ and $G$ with dirichlet types $D_F^Gamma$ and $D_G^Delta$
+The dirichlet type of a dirichlet product is the hadamard product of the factors dirichlet types.
+Given dirichlet species $(F, Gamma)$ and $(G, Delta)$ we have that
 $
-  D_F^Gamma (S) xx D_G^Delta (S)  &~= (sum_(A : "FinSet") sum_(x: F(A)) (S -> B Gamma_(A,x))) xx (sum_(B : "FinSet") sum_(y: G(B)) (S -> B Delta_(B,y)))\
-  & ~= sum_(A,B : "FinSet") sum_(x: F(A)) sum_(y : G(B)) (S -> B (Gamma_(A,x) xx Delta_(B,y)))
-$
-
-We can regroup by cardinalities. Since $sum_(C : "FinSet") (A xx B ~= C)$ is contractible, we have
-$
-  D_F^Gamma (S) xx D_G^Delta (S) &~= sum_(C : "FinSet") sum_(A,B : "FinSet") sum_(x : F(A)) sum_(y : G(B)) (A xx B ~= S) xx (S -> B (Gamma_(A,x) xx Delta_(B,y)))\
-                                 &~= sum_(C, : "FinSet") sum_((A,B,e): "general-cart-dec"(C)) sum_(x : F(A)) sum_(y : G(B)) (S -> B (Gamma_(A,x) xx Delta_(B,y)))
+  D((F, Gamma) *_D (G, Delta)) = D(F, Gamma) xx D(F, Delta)
 $
 
-Compare this to the $Tau$-dirichlet type of $F *_D G$
-$
-  D_(F *_D G)^Tau (S) &~= sum_(C : "FinSet") sum_(w : (F *_D G) (C)) (S -> B Tau_(C,w))\
-  & sum_(C : "FinSet") sum_((A,B,e):"cart-dec(C)") sum_(x : F(A)) sum_(y: G(B)) (S -> B Tau_(C, (A,B,e,x,y)))
-$
+where "$xx$" is the Hadamard-product of species.
 
-In the case where the choice of torsors is compatible with the dirichlet product of species in the following sense
-$
-  Tau_(C,(A,B,e,x,y)) ~= Gamma_(A,x) xx Delta_(B,y)
-$
-and $F$ and $G$ vanish on the empty set, we have that
-$
-  D_(F *_D G)^Tau (S) ~= D_F^Gamma (S) xx D_G^Delta (S).
-$
+#proof[
+  We show there there is a homotopy between the lhs and rhs. Then #local("008T.typst")[function extensionality] lifts this to an equality.
 
-There is always a choice of $Tau$ that is compatible with the dirichlet product: Just define $Tau$ to be the rhs of the required equivalence.
-So maybe the pointwise cartesian product is a good notion of dirichlet convolution.
-
-This has similaity with the $H$-dirichlet series in agda unimath. The difference is that the $H$-dirichlet series does not allow us to depend on the $F$-structure on the finite $A$ set to choose our group.
+  Let $S : "FinSet"$ then
+  $
+    D((F, Gamma) *_D D(G, Delta), S) &-= sum_(A : "FinSet") sum_(y : (F *_D G) (A)) (S -> B (Gamma *_D Delta)_A (y))\
+                                     &-= sum_(A : "FinSet") sum_((T,U,e,x,y) : (F *_D G) (A)) (S -> B (Gamma_T (x) xx Delta_U (y)))\
+                                     &~= sum_(A, T, U : "FinSet") sum_(x : F(T)) sum_(y : G(U)) (T xx U ~= A) xx (S -> B (Gamma_T (x) xx Delta_U (y)))\
+                                     &~= sum_(A, T, U : "FinSet") sum_(x : F(T)) sum_(y : G(U)) (T xx U ~= A) xx (S -> B (Gamma_T (x) xx Delta_U (y))).
+  $
+  Since the type $sum_(A : "Finset") (T xx U ~= A)$ we can simplify the expression and get that
+  $
+   & sum_(A, T, U : "FinSet") sum_(x : F(T)) sum_(y : G(U)) (T xx U ~= A) xx (S -> B (Gamma_T (x) xx Delta_U (y)))\
+   ~=& sum_(T : "FinSet", U : "FinSet") sum_(x : F(T)) sum_(y : G(U)) (S -> B (Gamma_T (x) xx Delta_U (y)))\
+   ~=& (sum_(T : "FinSet") sum_(x : F(T)) (S -> B Gamma_T (x)) )xx (sum_(U : "FinSet") sum_(y : G(U)) (S -> B Delta_U (y)))\
+   ~=& D(F, Gamma)(S) xx D(G, Delta)(S).
+  $
+]
