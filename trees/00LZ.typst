@@ -5,5 +5,5 @@
 // #title[Title]
 
 $
-  "Field"_(p < n) (S) :-= sum_(k : "Fin"(n)) "Field"_(p_k) (S)
+  "FinField"_(< p_n) (S) :-= sum_(k : "Fin"(n)) "FinField"_(p_k) (S)
 $

@@ -5,5 +5,52 @@
 // #title[Title]
 
 $
-  "FSSCR" = "exp"_D ("FinField")
+  "FSSCR" ~ "exp"_D ("FinField")
 $
+
+#proof[
+  We show for each $S : "FinSet"$
+  $
+    "FSSCR"(S) ~= "exp"_D ("FinField")(S)
+  $
+
+  First note that
+  $
+   "FSSCR"(S) ~= sum_(I : "FinSet") sum _(F : I ->  FF)  (product_(i : I) "carrier"(F(i)) ~= S)
+  $
+
+  Recall that
+  $
+    "exp"_D ("FinField")(S) -= sum_(A : "FinSet") "FinField"_D^A (S),\
+     "FinField"_D^A (S) -= sum_((B,e) : "cart-dec"(A,S)) product_(i : A) "FinField" (B (i))
+  $
+
+  since
+  $
+    "cart-dec"(A,S) -= sum_(B : A -> "FinSet") (product_(i :A) B(i) ~= S ),
+  $
+  we have that
+  $
+    "exp"_D ("FinField")(S) ~= sum_(A : "FinSet") sum_(B : A -> "FinSet") (product_(i:A) B(i) ~= S ) xx product_(i : A) "FinField" (B (i)).
+  $
+
+  And because $"FinField"( B(i)) -= sum_(K : FF) ("carrier"(K) ~= B(i))$,
+
+  we get
+  $
+    product_(i : A) "FinField" (B(i)) ~= sum_(F : A -> FF) (product_(i:A)  B(i) ~= S) xx product_(i : A) ("carrier"(F(i)) ~= B(i)).
+  $
+
+  If we fix $A$ and $F : A -> FF$, then
+  $
+    sum_(B : A -> "FinSet") product_(i : A) ("carrier"(F(i)) ~= B(i))
+  $
+  is contractible, so the above $Sigma$-type becomes
+  $
+    sum_(A : "FinSet") sum_(F : A -> FF) (product_(i : A) "carrier"(F(i)) ~= S)
+  $
+  which is exactly $"FSSCR"(S)$, therfore
+  $
+    "FSSCR"(S) ~= "exp"_D ("FinField")(S)
+  $
+]

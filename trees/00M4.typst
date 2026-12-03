@@ -4,12 +4,46 @@
 #taxon[Theorem]
 // #title[Title]
 
-This is Baez's Theorem 3.15
+This is Baez's Theorem 3.15 (the categorfied euler product formula)
 $
-  Z -= product_(p : PP)^(D)  "exp"_D ("Field"_p) ~ "FSSCR"
+  Z -= product_(p : PP)^(D)  "exp"_D ("FinField"_p) ~ "FSSCR"
 $
 
 #proof[
-  TODO
-]
+  $
+    Z -= product_(p : PP)^(D)  "exp"_D ("FinField"_p)
+  $
 
+  $
+    product_(p : PP)^(D)  "exp"_D ("FinField"_p) -= "colim"_n (E_n)
+  $
+  such that
+  $
+    E_n -= I_D *_D "exp"_D ("FinField"_p_0) *_D ... *_D "exp"_D ("FinField"_p^(n-1))
+  $
+
+  using the expoential law #local("00LU")[00LU]
+  $
+    E_n &~= "exp"_D ("FinField"_p_0 + ... + "FinField"_p_(n-1))\
+         &~= "exp"_D (sum_(i : "Fin"(n)) "FinField"_p_i)\
+         &-= "exp"_D ("FinField"_(<p_n))
+  $
+
+  so 
+  $
+    "colim"_n (E_n) ~= "colim"_n "exp"_D ("FinField"_(<p_n))
+  $
+  by #local("00MR")[00MR]
+  $
+    "colim"_n "exp"_D ("FinField"_(<p_n)) ~= "exp"_D ("colim"_n ("FinField"_(< p_n)))
+  $
+  by #local("00M0")[00M0]
+  $
+    "exp"_D ("colim"_n ("FinField"_(< p_n))) ~= "exp"_D ("FinField")
+  $
+
+  by #local("00LK")[00LK]
+  $
+    "exp"_D ("FinField") ~= "FSSCR"
+  $
+]

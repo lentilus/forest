@@ -10,7 +10,7 @@
 #embed("00B9")[]
 // #embed("00BB", open: false)[]
 // #embed("00DS", open: true)[]
-// #embed("00KE")[] // Overview
+#embed("00KE")[] // Overview
 // #embed("00IB")[] // Homotopy Type Theory
 // #embed("00FX")[] // Univalent Group Theory
 // #embed("00I4")[] // Univalent combinatorics
@@ -24,7 +24,7 @@
 #embed("00KB")[]
 #embed("00FD")[]
 #embed("00KC")[]
-#embed("00KD")[]
+// #embed("00KD")[]
 // #embed("00K8")[] // Appendix
 
 /*

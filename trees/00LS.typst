@@ -1,11 +1,30 @@
 #import "/_lib/0.1.1.typ": *
 #show: template
 
-#taxon[Definition]
+#taxon[Construction]
 #title[Eulerproduct of Species]
 
-The euler product of species is a certain sequential colimit of species.
+Fix an enumberation of primes $p_\- : NN -> PP$.
+Define $P_n :-= {p_0, ..., p_(n-1)}$.
 
-morphism from F to $F *_D G$
-...
+Let $F_\- : PP -> "Species"_Uu$ be a family of normalized species.
 
+Define a family of species $E : NN -> "Species"$
+Defie $E_0 :-= I_D, D_(n+1) :-= E_n *_D F_p_n$
+
+Define for any n the map
+$
+  eta_n : &I_D(S) -> F_p_n(S)\
+  &** |-> **,
+$
+mapping the unique $I$-structure on the unit type to the unique $F_p_n$-structure on the unit type.
+
+The transition maps $alpha_n$ are given as the composition of
+$
+  E_n (S) ->^~ (E_n *_D I)(S) -->^("id" *_D eta_n) (E_n F_p_n)(S) -= E_(n+1) (S)
+$
+
+Then the eulerproduct of species $F$ is defined as the sequential colimit
+$
+  product_(p : PP)^D F_p :-= E_oo
+$

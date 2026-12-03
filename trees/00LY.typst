@@ -5,5 +5,5 @@
 #title[Species of Field of characteristic p]
 
 $
-  "Field"_p :-= ...
+  "FinField"_p (S) :-= sum_(K : "FinField") ("char"(K) = p) xx "carrier"(K) ~= S
 $

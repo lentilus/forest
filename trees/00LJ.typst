@@ -4,4 +4,16 @@
 #taxon[Definition]
 #title[Species of finite semisimple commutative rings]
 
-TODO
+$
+  "is-FinSSCRing" (R) :-= sum_(I : "FinSet") sum_(F : I -> FF) (R ~= (product_(i : "Fin"(n)) F(i)))
+$
+
+The type of semi simple commutative rings is
+$
+  "FinSSCRing" ~= sum_(R : "Ring") "is-FinSSCRing"(R)
+$
+
+the species of semisimple commutative rings is
+$
+  "FSSCR"(S) :-= sum_(F : "FinSSCRing") ("carrier"(F) ~= S).
+$

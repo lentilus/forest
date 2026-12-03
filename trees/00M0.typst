@@ -2,12 +2,80 @@
 #show: template
 
 #taxon[Lemma]
-// #title[Title]
+#title[Finite fields as sequential colimit]
 
+Let $p_\- : NN -> PP$ be the increasing enumeration of primes.
+Define maps
 $
-  "Field" = "colim"_n ("Field"_(p < n))
+  f_n (S) : "FinField"_(< p_n) (S) -> "FinField"_(<p_(n+1)) (S),\
+  f_n (S) (k,K,e) :-= (i_n (k), K, e),
 $
+
+where $i_n : "Fin"(n) -> "Fin"(n + 1)$ is the canonical inclusion.
+
+If we consider $"FinField"_(< p_n) (S)$ as
+$
+  "FinField"_(< p_n) (S) ~= sum_(k : "FinField") ("char"(K) < p_n) xx ("carrier"(K) ~= S),
+$
+
+then all that $f_n (S)$ does is weaken $"char"(K) < p_n$ to $"char"(K) < p_(n +1)$
+
+We show that
+$
+  "FinField" ~ "colim"_n ("FinField"_(<p_n), f_n)
+$
+
+TODO: There is a notational clash with FinField!
 
 #proof[
-  TODO
+  write $FF$ for the type of finite fields.
+  Let $S : "FinSet"$.
+  Define the constant sequence $A_n := FF$, with identity transition maps. Define
+  $
+    B_n (K) :-= sum_(k : "Fin"(n)) ("char"(K) = p_k) xx ("carrier"(K) ~= S),
+  $
+  with transition maps $b_n : B_n (K) -> B_(n+1) (K)$ (given by inclusion of summands). Then
+  $
+    sum_(K : FF) B_n (K) ~= sum_(k : "Fin"(n)) sum_(K : FF) ("char"(K) = p_k) xx ("carrier"(K) ~= S) ~= "FinField"_(<p_n) (S).
+  $
+  Under this equivalence the composition of the transition maps is precisely $f_n (S)$, so
+  $
+    "colim"_n "FinField"_(< p_n) (S) ~= "colim"_n sum_(K : FF) B_n (K).
+  $
+
+  Since sequential colimits commute with $Sigma$-types (see paper),
+  $
+    "colim"_n sum_(K : FF) B_n (K) ~= sum_(K : FF) "colim"_n B_n (K).
+  $
+  
+  Now we compute $"colim"_n B_n$ for some $K : FF$. Let $p -= "char"(K)$. Since $K$ is a finite field, $p$ is prime. Since $p: NN -> PP$ is an enumeration of the primes (i.e an equivalence), there is a unique $k_0 : NN$ with
+  $p_(k_0) = p$. In type theory:
+  $
+    "is-contr" sum_(k : "Fin"(n)) (p = p_k),
+  $
+
+  with center $(k_0, "refl")$. Therefor for all $n > k_0$
+  $
+    B_n (K) ~= ( "carrier" (K) ~= S),
+  $
+
+  and the transition maps are all equivalences. Therefore
+  $
+    "colim"_n B_n (K) ~= ("carrier"(K)~= S)
+  $
+
+  so
+  $
+    sum_(K : FF) "colim"_n B_n (K) ~= sum_(K : FF) ("carrier"(K)~= S) -= "FinField"(S)
+  $
+  by composing the equivalences
+  $
+    "colim"_n "FinField"_(< p_n) (S) ~= "FinField" (S).
+  $
+
+  So there is a homotopy
+  $
+    "FinField" ~ "colim"_n ("FinField"_(< p_n) , f_n)
+  $
 ]
+
