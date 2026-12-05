@@ -1,0 +1,10 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Index]
+#title[Operations and Applications]
+
+#embed("00DV")[]
+#embed("00J5")[]
+#embed("00FD")[]
+#embed("00KC")[]

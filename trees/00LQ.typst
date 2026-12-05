@@ -2,14 +2,16 @@
 #show: template
 
 #taxon[Lemma]
-// #title[Title]
+#title[Sequential colimits commute with sigma-types]
 
-From the paper: Sequential colimit commutes with Sigma types.
+Let $(A,a)$ be a sequence, let $B : sum_(n : NN) A(n) -> Uu$ be a fibered sequence with maps $b (n,x) : B(n,x) -> B(n+1, a(n,x))$, and let $B_oo : "colim"(A,a) -> Uu$ be the induced family. Then there is an equivalence
+
 $
-  "colim"(sum_(x_i : X_i) P(iota_i (x_i))) -->^~ sum_(x  : "colim"_i (X_i) P(x)
+  "colim"_n (sum_(x : A(n)) ) ~= sum_(x : "colim"(A,a)) B_oo (x),
 $
+commuting with the canonical projections to $"colim"(A,a)$.
 
 #proof[
-  See paper.
+  theorem 5.1 in #local("00NQ.typst")[Colimits in HoTT].
 ]
 

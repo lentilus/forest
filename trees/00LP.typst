@@ -10,23 +10,34 @@ $
 $
 together with a family of morphisms of dirichlet species
 $
-  (f_\-, rho_-) : product_(n : NN ) ((F_n, Gamma_n) -> (F_(n+1), Gamma_(n+1)))
+  (f_\-, rho_-) : product_(n : NN ) "Hom"((F_n, Gamma_n),(F_(n+1), Gamma_(n+1))))
 $
 
-Unpacking this for some $n : NN$, $f_n : F_n -> F_(n+1)$ is a morphism of species and
-$rho : Gamma_n ~ Gamma_(n+1) @ f_n$  is coherence data.
-
-Using the univeral property of the sequential colimit, i.e the recursor to the higher inductive type we obtain a term
-
-TODO: This is a little hand-wavy because we are not taking care of the equivalence that goes into a structure $"Grp"(A)$ properly.
-
+For $A : "FinSet"$ and $x : F_n (A)$,
 $
-  Gamma_oo :-= "rec"(Gamma_(-,A), rho_(-,A)) : F_oo (A) -> "Grp"(A)
+  rho_(n,A) : Gamma_n (A,x) = Gamma_(n+1) (A, f_(n,A) (x)) 
 $
 
-This defines a dirichlet species $(F_oo, Gamma_oo)$ that we denote by $"colim"_i (F_i, Gamma_i)$.
+Fix $A : "FinSet"$. Applying the recsor of the sequential colim with the constant type $"Grp"(A)$ to
+$
+  e(n,x) :-= Gamma_n (A,x), .. p(n,x) :-= rho_(n,A) (x)^(-1),
+$
+we get
+$
+  Gamma_oo (A) :-= "rec"("Grp"(A),Gamma_(-,A), rho_(-,A)^(-1) ) : F_oo (A) -> "Grp"(A)
+$
+with computation rule
+$
+  Gamma_oo (A,iota_(n,A) (x))= Gamma_n (A,x).
+$
 
-For $Gamma_oo$ we have the following commuting diagram.
+We get a dependent function $product_(A : "FinSet") (F_oo (A) -> "Grp"(A))$, is a morphism of species $Gamma_oo : "Hom"(F_oo, "Grp")$. We denote the resulting dirichlet species by
+$
+  "colim"_i (F_i, Gamma_i) :-= (F_oo, Gamma_oo).
+$
+
+The computation rule says precisely that the following diagram commutes.
+
 // https://pgbiel.github.io/quiver-typst-fork/#q=WzAsNyxbMSwzLCIkIEZfMSAoQSkkIl0sWzAsMywiJCBGXzAgKEEpICQiXSxbMiwzLCIkIEZfMiAoQSkgJCJdLFszLDMsIiQgRl8zIChBKSAkIl0sWzIsMCwiJCBcIkdycFwiKEEpICQiXSxbMiwxLCIkIEZfb28gKEEpICQiXSxbNCwzLCIkIC4uLiAkIl0sWzEsMCwiJGZfKDAsQSkkIiwyXSxbMCwyLCIkZl8oMSxBKSQiLDJdLFsyLDMsIiRmXygyLEEpJCIsMl0sWzEsNCwiJEdhbW1hXygwLEEpJCIsMSx7ImN1cnZlIjotMX1dLFswLDQsIiRHYW1tYV8oMSxBKSQiLDEseyJjdXJ2ZSI6LTF9XSxbMyw0LCIkR2FtbWFfKDMsQSkkIiwxLHsiY3VydmUiOjF9XSxbMiw1LCIkaW90YV8yJCIsMV0sWzAsNSwiJGlvdGFfMSQiLDFdLFszLDUsIiRpb3RhXzMkIiwxXSxbMSw1LCIkaW90YV8wJCIsMV0sWzIsNCwiJEdhbW1hXygyLEEpJCIsMSx7ImN1cnZlIjoxfV0sWzUsNCwiJEdhbW1hX29vJCIsMV0sWzMsNl1d
 #figure(diagram({
    node((-2, 3), [$ F_1 (A)$])

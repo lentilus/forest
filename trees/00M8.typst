@@ -4,8 +4,8 @@
 #taxon[Definition]
 #title[morphism of species]
 
-A morphism of species of sets $F, G : "Species"$ is just a pointwise map
+A morphism of species of sets $F, G : "Species"$ is just a pointwise map.
 $
-  f : product_(A : "FinSet") (F(A) -> G(A)).
+  "Hom"(F,G) :-= product_(A : "FinSet") (F(A) -> G(A)).
 $
 

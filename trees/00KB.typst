@@ -2,22 +2,15 @@
 #show: template
 
 #taxon[Index]
-#title[Sequential Colimit of Species]
+#title[Sequential Colimits and their lifting]
 
+#embed("00NP")[]
 #embed("00LM")[]
 #embed("00LN")[]
 #embed("00LQ")[]
+#embed("00NR")[]
+#embed("00NS")[]
 #embed("00LO")[]
-
-#embed("00MQ")[]
-#embed("00LY")[]
-#embed("00LZ")[]
-#embed("00M0")[]
-
-
 #embed("00LP")[]
 #embed("00LR")[]
-
-#embed("00M1")[]
-
 

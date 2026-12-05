@@ -10,4 +10,4 @@ $
   "and" &kappa : product_(n : NN) product_(a : A(n)) iota (n + 1, a (n,a) ) = iota (n,a).
 $
 
-TODO : Refernce the paper
+See #local("00NQ.typst")[colimits in HoTT, Rijke, Sojakova, van Doorn], Definition 3.2.

@@ -1,0 +1,19 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Definition]
+#title[finite polynomial species operation]
+
+A finite polynomial operation $T$ of arity $r$ consists of the following data:
+- a species of shapes $W : "FinSet" -> Uu$
+- for each $S : "FinSet"$ and $w : W(S)$, a finite set $J_w$ 
+- a map $v_w : J_w -> {1, ..., r}$
+- for each $j : J_w$, a fintie set  $A_(w,j)$;
+- an equivalence $e_w : product_(j : J_w) A_(w,j) ~= S$
+
+For species $F_1, ..., F_r$, define
+$
+  T(F_1, ..., F_r)(S) :-= sum_(w : W(S)) product_(j : J_w) F_(v_w (j))  (A_(w,j)).
+$
+
+The equivalence $e_w$ is not used to define $T$, but it is needed later to equip the liftet operations iwth a group structure on $S$.

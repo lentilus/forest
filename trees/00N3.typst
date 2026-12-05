@@ -1,0 +1,51 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Theorem]
+#title[Lifting Lemma]
+
+Let $T$ be a finite polynomial operation on species. For dirichlet species
+$(F_1, Gamma_1), ..., (F_r, Gamma_r)$ and $S : "FinSet"$, there is an equivalence
+$
+  D(T(F_1, ..., F_r), T(Gamma_1, ..., Gamma_r), S) ~= T^D (D(F_1, Gamma_1,S), ..., D(F_r, Gamma_r, S)),
+$
+
+where
+$
+T^D (X_1, ..., X_r) &:-= sum_(A : "FinSet") T(X_1, ..., X_r)(A)\
+&~= sum_((A,w) : sum_(A : "FinSet") W(A)) product_(j : J_w) X_(v_w (j)) (A_(w,j)).
+$
+In other words, $T^D$ is the total space of the polynomial operation $T$ applied to the families $X_i$
+
+#proof[
+  Unfolding the left hand side give
+  $
+    D(T(F), T(Gamma), S) -= sum_(A : "FinSet") sum_(w : W(A)) sum_(x : product_(j : J_w) F_(v_w (J)) (A_(w,j))) (S -> B (T(Gamma)_A (w,x))).
+  $
+
+  By #local("00N2")[00N2]
+  $
+    B(T(Gamma)_A (w,x)) ~= product_(j : J_w) B Gamma_(v_w (j), A_(w,j) ) (x_j).
+  $
+
+  Therefore
+  $
+    (S -> B (T (Gamma)_A (w,x))) ~= product_(j : J_w) (S -> B Gamma_(v_w (j), A_(w,j) (x_j)))
+  $
+
+  Using distributivity of $Sigma$ over $Pi$,  we can exchange the sum over $x = (x_j)$ and the product over $j$:
+  $
+    &sum_(x : product_(j) F_(v(j)) (A_(w,j))) product_j (S -> B Gamma_( v (j), A_(w,j) (x_j)))
+    
+    ~=& product_j sum_(x_j : F_(v(j)) (A_(w,j))) (S -> B Gamma_(v(j), A_(w,j)) (x_j))
+    ~=& product_j D(F_v(j), Gamma_(v(j)), S)) (A_(w,j)).
+  $
+
+  When we substitute back we get that
+  $
+  D(T(F), T(Gamma), S) ~= sum_(A : "FinSet") sum_(w : W(A)) product_(j : J_w) D(F_(v_w (j)), Gamma_(v_w (j)), S) (A_(w,j)),
+
+  $
+  which is exactly $T^D (D(F_1, Gamma_1, S), ..., D(F_r, Gamma_r, S)).
+  $
+]

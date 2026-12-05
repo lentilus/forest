@@ -6,7 +6,7 @@
 
 For a finte set $I, S : "FinSet"$ define the type of higher cartesian decompositions by
 $
-  "cart-dec"(I,S) :-= sum_(A : I -> "Set") ( (product_(i : I) A(i)) ~= S ).
+  "cart-dec"(I,S) :-= sum_(A : I -> "FinSet") ( (product_(i : I) A(i)) ~= S ).
 $
 
 Higher cartesian decompositions can be viewed as a species in both $S$ and $I$.

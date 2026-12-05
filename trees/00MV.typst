@@ -1,0 +1,10 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Definition]
+#title[Morphism of species of types]
+
+Just like for species of sets, the type of morphisms between species $F, G : "Species"_Uu$ is
+$
+  "Hom"(F,G) :-= product_(A : "FinSet") (F(A) -> G(A))
+$

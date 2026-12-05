@@ -1,0 +1,45 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Lemma]
+#title[Characterization of identity type of dirichlet species]
+
+The canonical map 
+$
+  "idtoiso" : ((F, Gamma), (G, Delta)) -> "Iso" ((F,Gamma), (G, Delta))
+$
+is an equivalence.
+
+#proof[
+  By the identity type of sigma types
+  $
+    ((F,Gamma) = (G, Delta)) ~= sum_(p : F=G) "tr"_"Hom"(-,"Grp") (p, Gamma) = Delta
+  $
+
+  By function extensionality, a path $p : F = G$ is a family of paths
+  $
+    p_A : F(A) = G(A)
+  $
+
+  By univalence, each $p_A$ corresponds to an equivalence
+  $
+    e_A : F(A) ~= G(A).
+  $
+
+  We compute the transport of $Gamma$ along $p$ pointwise for $y : G(A)$
+  $
+    "tr"_"Hom"(-,"Grp") (p, Gamma)_A (y) = Gamma_A (e_A^(-1) (y))
+  $
+
+  Therefore the condition that $"tr"_(p,Gamma) = Delta$ is equivalent to
+  $
+    product_(A : "FinSet") product_(y : G(A)) (Gamma_A (e_A^(-1)(y)) = Delta_A (y)).
+  $
+
+  Substitute $y = e_A (x)$:
+  $
+    product_(A : "FinSet") product_(x : F(A)) (Gamma_A (x) = Delta_A (e_A (e_A (x)))
+  $
+
+]
+

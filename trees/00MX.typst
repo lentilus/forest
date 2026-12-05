@@ -1,0 +1,21 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Theorem]
+#title[Symmetric monoidal structure of Grp]
+
+Define
+$
+  \_ times.circle \_ &: product_(A, B : "FinSet") "Grp" (A) -> "Grp"(B) -> "Grp"(A xx B)\
+  (G,e) times.circle (H,f) &:-= (G xx_"Group" H, e xx f)
+$
+
+1. There is a unit $1 : "Grp"(bb(1))$, the trivial group. This gives
+   $
+     eta : "Hom"(I_D,"Grp") 
+   $
+   by $eta(A)(**) :-= "tr"_("Grp")(e)(1)$, where $e : bb(1) ~= S$
+
+2. The operation is associative: TODO
+3. The operation is commuative: TODO
+

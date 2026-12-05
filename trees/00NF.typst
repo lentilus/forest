@@ -1,0 +1,14 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Index]
+#title[polynomial operations and liting lemma]
+
+#embed("00NN")[]
+#embed("00N6")[]
+#embed("00N7")[]
+#embed("00N8")[]
+#embed("00NJ")[]
+#embed("00N3")[]
+#embed("00N9")[]
+// #embed("00NA")[]

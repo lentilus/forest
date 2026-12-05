@@ -5,7 +5,7 @@
 #title[Dirichlet Type of Dirichlet Species]
 
 
-For dirichlet species $(F, Gamma)$, we define the _dirichlet type_ of $(F, Gamma)$ at a finite set $S$ by
+For dirichlet species $(F, Gamma) : "Species"_Uu slash"Grp"$, we define the _dirichlet type_ of $(F, Gamma)$ at a finite set $S$ by
 $
   D(F, Gamma)(S) :-= sum_(A: "FinSet") sum_(y : F(A)) (S -> B Gamma_A (y)).
 $

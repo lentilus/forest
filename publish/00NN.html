@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en-US"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width"><title></title><link rel="stylesheet" href="/main.css">
+<link rel="stylesheet" href="/typst.css"><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap" rel="stylesheet">
+
+<style>
+  body {
+    font-family: "Inria Sans", sans-serif;
+  }
+
+  pre,
+  code {
+    font-family: monospace;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Inria Sans", sans-serif;
+  }
+
+  nav {
+    font-family: "Inria Sans", sans-serif;
+  }
+
+  thead {
+    font-family: "Inria Sans", sans-serif;
+  }
+</style><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/katex.min.css"
+  integrity="sha384-zh0CIslj+VczCZtlzBcjt5ppRcsAmDnRem7ESsYwWwg3m/OaJ2l4x7YBZl9Kxxib" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/katex.min.js"
+  integrity="sha384-Rma6DA2IPUwhNxmrB/7S3Tno0YY7sFu9WSYMCuulLhIqYSGZ2gKCJWIqhBWqMQfh" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/contrib/auto-render.min.js"
+  integrity="sha384-hCXGrW6PitJEwbkoStFjeJxv+fSOOQKOPbJxSfM6G5sWZjAyWhXiTIIAmQqnlLlh" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/contrib/copy-tex.min.js"
+  integrity="sha384-HORx6nWi8j5/mYA+y57/9/CZc5z8HnEw4WUZWy5yOn9ToKBv1l58vJaufFAn9Zzi" crossorigin="anonymous"></script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    renderMathInElement(document.body, {
+      delimiters: [
+        { left: '$$', right: '$$', display: true },
+        { left: '$', right: '$', display: false },
+        { left: '\\(', right: '\\)', display: false },
+        { left: '\\[', right: '\\]', display: true }
+      ],
+      strict: false,
+      throwOnError: false,
+      minRuleThickness: 0.05,
+    });
+  });
+</script></head><body><header class="header"><nav class="nav"><div class="logo"><span onclick="window.location.href='/00NF.html'" title="polynomial operations and liting lemma">« polynomial operations and liting lemma</span></div></nav></header><div id="grid-wrapper"><article><section class="block" data-taxon="Idea"><details open><summary id="00NN"><header><h1><span class="taxon">Idea. </span> <a class="slug" href="/00NN.html">[00NN]</a></h1><div class="metadata"><ul></ul></div></header></summary>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  </head>
+  <body>
+    
+    <p>In this section we prove an important technical result: the lifting lemma. It says that the dirichlet-type construction <span role="math"><svg style="overflow: visible;" class="typst-doc" viewBox="0 0 38.562333333333335 7.513000000000001" width="38.562333333333335pt" height="7.513000000000001pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:h5="http://www.w3.org/1999/xhtml">
+    <g>
+        <g transform="translate(0 7.513000000000001)">
+            <g class="typst-text" transform="scale(1, -1)">
+                <use xlink:href="#g329697D947ADC727179C29FD380ABC75" x="0" fill="#000000" fill-rule="nonzero"/>
+            </g>
+        </g>
+        <g transform="translate(9.152 7.513000000000001)">
+            <g class="typst-text" transform="scale(1, -1)">
+                <use xlink:href="#gA07DCA7843013BD5F928C339BE4B0A10" x="0" fill="#000000" fill-rule="nonzero"/>
+            </g>
+        </g>
+        <g transform="translate(13.431 7.513000000000001)">
+            <g class="typst-text" transform="scale(1, -1)">
+                <use xlink:href="#gAAC0ACFFFBCC7CBB36DF3E0E143D3EC7" x="0" fill="#000000" fill-rule="nonzero"/>
+            </g>
+        </g>
+        <g transform="translate(21.989 7.513000000000001)">
+            <g class="typst-text" transform="scale(1, -1)">
+                <use xlink:href="#g1AE458996AE830397F86ED426FFC2256" x="0" fill="#000000" fill-rule="nonzero"/>
+            </g>
+        </g>
+        <g transform="translate(26.880333333333336 7.513000000000001)">
+            <g class="typst-text" transform="scale(1, -1)">
+                <use xlink:href="#g486D629B814D4A948FDE0F4C7854645F" x="0" fill="#000000" fill-rule="nonzero"/>
+            </g>
+        </g>
+        <g transform="translate(34.28333333333334 7.513000000000001)">
+            <g class="typst-text" transform="scale(1, -1)">
+                <use xlink:href="#g937D4A212D21091D3FA2D0C7B6242644" x="0" fill="#000000" fill-rule="nonzero"/>
+            </g>
+        </g>
+    </g>
+    <defs id="glyph">
+        <symbol id="g329697D947ADC727179C29FD380ABC75" overflow="visible">
+            <path d="M 6.237 7.513 L 2.585 7.513 C 2.332 7.513 2.211 7.502 2.211 7.2599998 C 2.211 7.139 2.332 7.084 2.574 7.084 C 2.794 7.084 3.234 7.117 3.234 6.941 C 3.234 6.919 3.223 6.853 3.19 6.743 L 1.738 0.902 C 1.683 0.65999997 1.573 0.517 1.408 0.462 C 1.331 0.44 1.133 0.429 0.792 0.429 C 0.55 0.429 0.44 0.407 0.44 0.176 C 0.44 0.055 0.561 0 0.792 0 L 4.389 0 C 5.137 0 5.8519998 0.22 6.545 0.671 C 7.722 1.43 8.844 2.915 8.844 4.719 C 8.844 6.347 7.843 7.513 6.237 7.513 Z M 7.81 5.126 C 7.81 3.883 7.249 2.376 6.677 1.6389999 C 6.05 0.83599997 5.225 0.429 4.191 0.429 L 2.97 0.429 C 2.849 0.429 2.772 0.429 2.728 0.44 C 2.662 0.44 2.629 0.462 2.629 0.495 C 2.629 0.517 2.651 0.594 2.684 0.737 L 4.169 6.71 C 4.268 7.073 4.257 7.084 4.719 7.084 L 5.8849998 7.084 C 7.117 7.084 7.81 6.358 7.81 5.126 Z "/>
+        </symbol>
+        <symbol id="gA07DCA7843013BD5F928C339BE4B0A10" overflow="visible">
+            <path d="M 3.498 -2.728 C 3.597 -2.728 3.652 -2.673 3.652 -2.574 C 3.652 -2.541 3.6299999 -2.497 3.597 -2.453 C 3.025 -2.013 2.563 -1.287 2.222 -0.286 C 1.925 0.583 1.771 1.441 1.771 2.288 L 1.771 3.212 C 1.771 4.059 1.925 4.917 2.222 5.786 C 2.563 6.787 3.025 7.513 3.597 7.953 C 3.6299999 7.986 3.652 8.03 3.652 8.074 C 3.652 8.173 3.597 8.228 3.498 8.228 C 3.487 8.228 3.454 8.217 3.421 8.195 C 2.761 7.689 2.211 6.941 1.76 5.94 C 1.331 4.983 1.111 4.081 1.111 3.212 L 1.111 2.288 C 1.111 1.419 1.331 0.517 1.76 -0.44 C 2.211 -1.441 2.761 -2.189 3.421 -2.695 C 3.454 -2.717 3.487 -2.728 3.498 -2.728 Z "/>
+        </symbol>
+        <symbol id="gAAC0ACFFFBCC7CBB36DF3E0E143D3EC7" overflow="visible">
+            <path d="M 7.678 2.97 L 0.88 2.97 C 0.704 2.97 0.616 2.893 0.616 2.75 C 0.616 2.6069999 0.704 2.53 0.88 2.53 L 7.678 2.53 C 7.854 2.53 7.942 2.6069999 7.942 2.75 C 7.942 2.882 7.81 2.97 7.678 2.97 Z "/>
+        </symbol>
+        <symbol id="g1AE458996AE830397F86ED426FFC2256" overflow="visible">
+            <path d="M 1.529 1.166 C 1.177 1.166 0.946 0.902 0.946 0.55 C 0.946 0.22 1.199 -0.055 1.529 -0.055 C 1.683 -0.055 1.8149999 -0.011 1.914 0.088 L 1.925 0 C 1.925 -0.693 1.694 -1.287 1.232 -1.76 C 1.155 -1.848 1.111 -1.914 1.111 -1.958 C 1.111 -2.068 1.155 -2.123 1.254 -2.123 C 1.353 -2.123 1.485 -1.9909999 1.6719999 -1.738 C 2.046 -1.21 2.233 -0.627 2.233 0 C 2.233 0.583 2.035 1.166 1.529 1.166 Z "/>
+        </symbol>
+        <symbol id="g486D629B814D4A948FDE0F4C7854645F" overflow="visible">
+            <path d="M 1.4629999 1.727 C 1.4629999 1.9909999 1.496 2.211 1.551 2.387 C 1.551 2.497 1.496 2.552 1.375 2.552 C 1.3199999 2.552 1.276 2.53 1.254 2.508 C 1.199 2.453 0.572 0.088 0.572 -0.088 C 0.572 -0.187 0.627 -0.242 0.737 -0.242 C 0.792 -0.242 0.869 -0.187 0.968 -0.066 L 1.4629999 0.517 C 1.848 0.011 2.464 -0.242 3.3 -0.242 C 4.026 -0.242 4.664 0.055 5.236 0.638 C 5.808 1.221 6.094 1.87 6.094 2.596 C 6.094 3.113 5.9179997 3.553 5.555 3.905 C 5.39 4.048 5.17 4.169 4.895 4.268 C 4.642 4.323 4.4 4.389 4.158 4.455 L 3.432 4.653 C 3.069 4.752 2.794 5.159 2.794 5.599 C 2.794 6.072 2.981 6.479 3.366 6.831 C 3.751 7.183 4.18 7.3589997 4.653 7.3589997 C 5.665 7.3589997 6.171 6.809 6.171 5.72 C 6.171 5.522 6.127 5.302 6.127 5.115 L 6.127 5.082 C 6.16 5.005 6.215 4.961 6.303 4.961 C 6.402 4.961 6.468 5.049 6.512 5.2139997 L 7.095 7.601 C 7.095 7.7 7.04 7.755 6.93 7.755 C 6.875 7.755 6.798 7.7 6.699 7.579 L 6.226 7.007 C 5.9179997 7.502 5.401 7.755 4.664 7.755 C 3.971 7.755 3.3439999 7.491 2.794 6.974 C 2.222 6.446 1.936 5.841 1.936 5.148 C 1.936 4.356 2.453 3.729 3.102 3.553 L 4.257 3.256 C 4.851 3.091 5.225 2.882 5.225 2.145 C 5.225 1.6389999 5.027 1.188 4.642 0.792 C 4.257 0.396 3.817 0.187 3.322 0.187 C 2.244 0.187 1.4629999 0.65999997 1.4629999 1.727 Z "/>
+        </symbol>
+        <symbol id="g937D4A212D21091D3FA2D0C7B6242644" overflow="visible">
+            <path d="M 0.858 -2.695 C 1.518 -2.189 2.068 -1.441 2.519 -0.44 C 2.948 0.517 3.168 1.419 3.168 2.288 L 3.168 3.212 C 3.168 4.081 2.948 4.983 2.519 5.94 C 2.068 6.941 1.518 7.689 0.858 8.195 C 0.825 8.217 0.792 8.228 0.781 8.228 C 0.682 8.228 0.627 8.173 0.627 8.074 C 0.627 8.03 0.649 7.986 0.682 7.953 C 1.254 7.513 1.716 6.787 2.057 5.786 C 2.354 4.917 2.508 4.059 2.508 3.212 L 2.508 2.288 C 2.508 1.441 2.354 0.583 2.057 -0.286 C 1.716 -1.287 1.254 -2.013 0.682 -2.453 C 0.649 -2.497 0.627 -2.541 0.627 -2.574 C 0.627 -2.673 0.682 -2.728 0.781 -2.728 C 0.792 -2.728 0.825 -2.717 0.858 -2.695 Z "/>
+        </symbol>
+    </defs>
+</svg>
+</span> commutes in a certain way, with finite polynomial operations on speices, Consequently any identity between species that is built using polynomial operations (associativity, commutativity, unitality of the dirichlet product, exponential law, … etc) is automatically reflected at the level of dirichlet types. As a first example of the lifting lemma in action we show that the dirichlet product of dirichlet species categorifies dirichlet convolution of dirichlet series.</p>
+    <p>The lifting lemma is the tool that we use to categorify dirichlet-series identities without ever passing to cardinalities.</p>
+  </body>
+</details></section><footer></footer></article>
+
+</div></body></html>

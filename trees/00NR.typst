@@ -1,0 +1,15 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Corollary]
+#title[Colimits commute with sums over a constant type]
+
+If $X$ is a type and $Y_n : X -> Uu$  is a sequence of type families, then
+$
+  "colim"_n sum_(x : X) Y_n (x) ~= sum_(x : X) "colim"_n Y_n (x).
+$
+
+#proof[
+  This is just #local("00LQ")[00LQ] applies to the constant sequence at $X$.
+]
+

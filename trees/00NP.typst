@@ -1,0 +1,10 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Idea]
+// #title[Title]
+
+TODO
+some things in arithmetic, like the euler-product are actually sequential colimits. To categorify we also need a sequential colimit of species.
+
+In the spirit of categorifying dirichlet series, we should also show how these constructions lift to sequential colimits of dirichlet species.

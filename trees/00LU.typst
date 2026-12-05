@@ -4,6 +4,40 @@
 #taxon[Lemma]
 #title[exponential Law for dirichlet exponential]
 
+Let $F, G$ be species, then
+
 $
   "exp"_D (F + G) = "exp"_D (F) *_D "exp"_D (G)
 $
+
+#proof[
+  Fix a finite set $S$. Unfolding the definition of the dirichlet product and applying Lemma XXX from HoTT Book gives
+  $
+    "exp"_D (F + G) (S) &~= sum_(A : "FinSet") sum_(B : A -> "FinSet") (product_(i : A) B(i) ~= S) xx product_(i : A) (F (B (i)) + G(B(i))) \
+    &~= sum_(A : "FinSet") sum_(B :"FinSet") (product_(i : A) B(i) ~= S) xx sum_(K : A -> bb(2) product_(i : A) Z_K(i) (i)),
+  $
+
+  where $Z_0 -= F @ B$ and $Z_1 -= G @ B$. Reassociating gives
+  $
+    ~= sum_(A: "FinSet") sum_(B : "FinSet") sum_(K : A -> bb(2)) (product_(i : A) B(i) ~= S ) xx product_(i : A) Z_(K(i)) (i).
+  $
+
+  Applying the splitting lemma
+  $
+    ~= sum_(A_0, B_0, A_1, B_1) ( (product_(j : A_0) B_0 (j) ) xx (product_(j : A_1) B_1 (j)) ~= S) xx ( product_(j : A_0) F(B_0 (j))) xx (product_(j : A_1) G (B_1 (j)) ).
+  $
+
+
+  Define $T :-= product_(j : A_0) B_0 (j)$ and $U :-= product_(j : A_1) B_1 (j)$. Since choices of $T, U$ (TODO) are contractible, the above is equivalent to
+  $
+    & sum_(T, U) (T xx U ~= S) xx (sum_(A_0, B_0) (product_(j : A_0) B_0 (j) ~= T) xx product_(j : A_0) F(B_0 (j)) ) xx (sum_(A_1, B_1) (product_(j : A_1) B_1 (j) ~= U) xx product_(j : A_1) G(B_1 (j))).\
+
+    ~= & sum_(T, U) (T xx U ~= S) xx "exp"_D (F) (T) xx "exp"_D (G) (U)
+  $
+
+  that is
+  $
+    "exp"_D (F + G) (S) ~= ("exp"_D (F) *_D "exp"_D (G)) (S)
+  $
+]
+

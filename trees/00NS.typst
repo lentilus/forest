@@ -1,0 +1,12 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Corollary]
+#title[Colimits commute with finite products]
+
+For $A : "FinSet"$ and a sequence of types $X_n (i)$ indexed by $i  :A$ we have
+$
+  "colim"_n product_(i : A) X_n (i) ~= product_(i : A) "colim"_n X_n (i).
+$
+
+For $A = emptyset$ both side are contractible. For $A = A' + bb(1)$ this follows from the binary case #local("00NR")[00NR].

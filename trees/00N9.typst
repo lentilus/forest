@@ -1,0 +1,22 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Example]
+#title[Dirichlet convolution from lifting lemma]
+
+We can apply the #local("00N3")[lifting lemma] to the #local("00N7")[dirichlet product as a polynomial operation]. For families $X,Y$
+$
+  T^D (X,Y) -= sum_(A : "FinSet") sum_((T,U,e):"cart-dec"(A)) X(T) xx Y(U).
+$
+
+Because $sum_(A : "FinSet") (T xx U ~= A)$ is contractible (with centre $A -= T xx U$ we get
+$
+  T^D (X,Y) ~= sum_(T : "FinSet") X(T) xx sum_(U : "FinSet") Y(U).
+$
+
+Taking $X -= D(F,Gamma,S)$ and $Y = D(G, Delta, S)$ and using $D(F,Gamma, S) ~= sum_(T : "FinSet") D(F, Gamma,S)(T)$, we get
+$
+  D((F,Gamma) *_D (G,Delta), S) ~= D(F, Gamma, S) xx D(G, Delta, S),
+$
+
+This means that the dirichlet product of dirichlet species interacts with dirichlet types the same way that dirichlet convolution interacts with products of dirichlet series.

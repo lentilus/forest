@@ -3,32 +3,9 @@
 
 #taxon[Index]
 #title[Dirichlet Species and Dirichlet Types]
-  - Idea: Baez defines dirichlet series for a species
-   -> we work with categorified concept
-  - Inspiration: Baez worked out how to do this for Zeta species
-  - Idea: We generalize this 
-  - Definition Dirichlet Type
-  - Lemma: Check that dirichlet Type has correct cardinality
-    when species is tame)
-  - Remark: Only need tameness to compute cardinality, however dirichlet type
-    is perfectly well defined for any species of sets
 
-- dirichlet species are slice category
-- morphisms in this category
-
-
-
-#embed("00HM")[]
-#embed("00G7")[]
-#embed("00KU")[]
-#embed("00EY")[]
-#embed("00KW")[]
-#embed("00HE")[]
-#embed("00G6")[]
-#embed("00KZ")[]
-#embed("00KX")[]
-#embed("00IW")[]
-
+#embed("00NG")[]
+#embed("00NH")[]
 
 // #embed("00F6")[]
 // #embed("00F0")[]

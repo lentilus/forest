@@ -1,0 +1,56 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Index]
+#title[Introduction]
+
+A species of structures in its set theory formulation due to Joyal [Joyal] is a functor from the groupoid core of finite sets to sets. In other words, a species $F$, is a rule that assigns to every finite set $A$ a set $F(A)$ of $F$-structures on $A$, in a way that is functorial in bijections. The exponential generating function
+$
+|F|(x) := sum_(n=0)^oo (|F({1,...,n})|)/(n!) x^n
+$
+decategorifies the richer object. The factor of $1 slash n!$ is to record that $F({1,...,n})$ carries an action of the symmetric group $Sigma_n$, and that structures are counted up to relabelling, with automorphisms weighted by their size. In that spirit species provide the categorical foundation of labelled combinatorial enumeration and sums, products, substitutions, ... of power series all have natural species-theoretic coutnerparts. A detailed account of this correspondance is given in [Bergeron] .
+
+In homotopy type theory the definition of a species simplifies. Briefly, HoTT is an extision of Martin-Loef's dependent type theory in which types are though of a spaces $X$ and terms as points $x : X$ in that space. A species role comes to the identity type $x = y$, in which terms $p : x = y$ are thought of as paths between $x : X$ and $y : X$. The two characterisitic features of HoTT are the axiom of univalence making paths between types coincide with equivalences and higher inductive types, which allow the free generation of types by points and paths between them. We will give a more description of HoTT in section XXX. For a full account see [HoTT Book],[Rijke],[Symmetry Book]
+
+For the motivation HoTT as a framework for studying species, all we need for now is the following. The univalence axiom automatically equips the type $"FinSet"$ with the paths: By univalence paths between finite sets are bijections, and the loop-space of the standard n-element set is the symmetric group $Sigma_n$. Therefore a map $F : "FinSet" -> "Set"$ automatically comes with an action of the symmetric groups by transport along paths, and the functoriality of $F$ comes as a theorem. This is our starting point. A _species of sets_ is a map $"FinSet" -> "Set"$, and a _species of types_ is a map $"FinSet" -> Uu$.
+
+The latter are exactly stuff types [Baez-Dolan], a type equipped with with a map to $"FinSet"$. Due to the fibration lemma stuff types and species of types are the same thing.
+
+The univalent view point on species has been first explored in [Yorgey Thesis]
+Our concern is to use it to develop a categorification of dirichlet series.
+
+Moving from species of sets to species of types lets us work with higher structures that are not sets.
+
+Classically species are teid to power series through the cauchy product. However Maia and Mendez [Maia-Mendez] obeserved that species admit another product, the dirichlet product, which interacts with the dirichlet dirichlet series
+$
+  sum_(n=1)^oo (|F({1,...,n})|)/(n!)
+$
+of a species much like the cauchy product interacts with taking power series.
+Baez developed this into a categorified theory of arithmetic: He defined the dirichlet exponentail and the euler product of species, and proved a cotegorified euler product formula, identifying the species of finite semisimple commutative rings with an euler product of species of finite fields.
+
+The original euler product formula is restored by taking dirichlet series, i.e computing component-wise cardinalities. These results are categoriefied in a precise but limited sense. The isomorphism of dirichlet series is faithfull, but as soon as we take cardinalities we forget a lot of the structure.
+
+In this thesis we replace the dirichlet series of a species with a categorified structure: Our main notion is the following. A dirichlet species is a species $F$ together with morphism $Gamma : F ->  "Grp"$ to the species of groups. Inspired by the construction XXX in Baez's Blog XXXX, we define for any dirichlet species, _the dirichlet type_ at $S : "FinSet"$ by
+$
+  D(F, Gamma) (S) :-= sum_(A : "FinSet") sum_(y : F(A)) (S -> B Gamma_A (y)).
+$
+
+It is a species of types in $S$ and decategorifies to a classical dirichlet series by a process of taking compoenent-wise cardinalities.
+
+This is the dirichlet analogue of the categorified generating function F(X) to a species $F$ [Baez-Dolan].
+
+The technical heart of the presented work is a lifting principle that lets us manipute dirichlet types much like dirchlet series, allowing us to prove categorified versions of many identities, without ever taking cardinalities.
+
+We work with a certain class of operations on species that we call _finite polynomial operations_, these are operations that are specified by a species of shapes, a finite set of arguments for each shape, and an equivalence assembeling the arguments into the output. The dirichlet product, dirichlet powers and the dirichlet exponential are all of this form. The Lifting Lemma states that for any such operation $T$
+
+$
+  D(T(F_1, ..., F_r), T(Gamma_1, ..., Gamma_r), S) ~= T^D (D(F_1, Gamma_1, S), ..., D(F_r,Gamma_r, S)),
+$
+where $T^D$ is the total space of T applied to the families $D (F_i, Gamma_i, S)$. Put plainly
+$D(-,S)$ commutes with polynomial operations.
+
+A second part of the principle treats sequential colimits [colimit] paper of species, stating that the dirichlet type commutes with those too.
+
+Using this machinary we lift the relevant identies about dirichlet-series from Baez to isomorphism of dirichlet types, arriving a richer categorification of dirichlet series and arithmetic zeta function.
+
+#embed("00KE")[] // Overview

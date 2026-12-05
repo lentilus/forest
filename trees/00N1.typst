@@ -1,0 +1,20 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Lemma]
+#title[Pulling back group structures]
+
+For $phi : "Hom"(F,F')$, define
+$
+  phi^(**)  : "Hom"(F', "Grp") -> "Hom"(F, "Grp"),
+  phi^(**) (Gamma)_A (x) :-= Gamma_A (phi_A (x)).
+$
+
+If $phi$ is a pointwise equivalence, then $phi^(**)$ is an equivalence.
+
+#proof[
+  Fix $A : "FinSet"$. Precomposition with the equivalence $phi_A : F(A) ~= F'(A)$ gives an equivalence
+  $
+    (F'(A) -> "Grp"(A)) ~= (F(A) ->  "Grp"(A))
+  $
+]

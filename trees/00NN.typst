@@ -1,0 +1,11 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Idea]
+// #title[Title]
+
+In this section we prove an important technical result: the lifting lemma.
+It says that the dirichlet-type construction $D(-, S)$ commutes in a certain way, with finite polynomial operations on speices, Consequently any identity between species that is built using polynomial operations (associativity, commutativity, unitality of the dirichlet product, exponential law, ... etc) is automatically reflected at the level of dirichlet types.
+As a first example of the lifting lemma in action we show that the dirichlet product of dirichlet species categorifies dirichlet convolution of dirichlet series.
+
+The lifting lemma is the tool that we use to categorify dirichlet-series identities without ever passing to cardinalities.

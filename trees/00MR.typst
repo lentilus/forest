@@ -11,24 +11,7 @@ $
 $
 
 #proof[
-  We mainly use to things to show this:
-  1. sequential colimits commute with sums over a constant type. If $X$ is a type and $Y_n : X -> Uu$ a sequence of type families, then
-     $
-       "colim"_n sum_(x : X) Y_n (x) ~= sum_(x : X) "colim"_n Y_n (x)
-     $
-     This is just a species case of theorem 5.1 in the paper.
-
-  2. sequential colimits commute with finite products: For $A : "FinSet"$ and a sequence of types $X_n (i)$ indexed by $i : A$,
-     $
-       "colim"_n product_(i : A) X_n (i) ~= product_(i : A) "colim"_n X_n (i)
-     $
-
-     We can show this by induction on the finite set $A$. This is again a species case of theorem 5.1. In the binary case with a constant family we get
-     $
-       "colim"_n (X_n xx Y_n) ~= ("colim"_n X_n) xx ("colim"_n Y_n).
-     $
-
-
+  Fix $S : "FinSet"$. By 
   Now for finite set $S$ we have
   $
     "exp"_D (F)(S) -= sum_(A : "FinSset") sum_(B : A -> "FinSet") (product_(i : A) B(i) ~= S) xx product_(i : A) F(B (i)).
@@ -38,11 +21,11 @@ $
     "colim"_n "exp"_D (F_n) (S) -= "colim"_n sum_(A : "FinSset") sum_(B : A -> "FinSet") (product_(i : A) B(i) ~= S) xx product_(i : A) F_n(B (i)).
   $
 
-  The $Sigma$-types over $A$ and $B$ are over constant types, so using (1.) we get
+  The $Sigma$-types over $A$ and $B$ are over constant types, so using #local("00NR")[00NR] we get
   $
     "colim"_n "exp"_D (F_n) (S) ~= sum_(A : "FinSet") sum_(B : A ->  "FinSet") (product_(i : A) (B(i) ~= S)) xx "colim"_n product_(i : A) F_n ( B(i))  
   $
-  By (2.), the colimit commutes with the finite product over $A$, so
+  By #local("00NS")[00NS], the colimit commutes with the finite product over $A$, so
   $
     "colim"_n product_(i : A) F_n (B(i)) ~= product_(i : A) "colim"_n F_n (B(i)) -= product_(i : A) F_oo (B (i)).
   $

@@ -2,8 +2,12 @@
 #show: template
 
 // #taxon[Taxon]
-// #title[Title]
-//
+#title[Beaz vs us comparison]
+
+The below table summarizes our results.
+
+TODO: Need more prose explaining how to read this table.
+
 #let t =table(
   columns: 6,
   align: (left, left, left, left + horizon, left + horizon, left),
@@ -11,7 +15,7 @@
   stroke: 0.2pt,
   table.vline(x: 1, stroke: 2pt),
   table.vline(x: 3, stroke: 2pt),
-  table.header([], table.cell(colspan: 2, strong[Baez]), table.cell(colspan: 3, align: top, strong[us])),
+  table.header([], table.cell(colspan: 2, strong[Baez, Baez-Dolan, Maia-Mendez]), table.cell(colspan: 3, align: top, strong[us])),
   emph[classical], emph[species in set theory], emph[dirichlet series], table.cell(align: top, emph[univalent species]), table.cell(align: top, emph[dirichlet species]), emph[dirichlet type],
   [dirichlet convolution], [$F *_D G$], [$hat(F *_D G) = hat(F) hat(G)$], [$F *_D G$], [$(F, Gamma) *_D (G, Delta)$], [$D ((F,Gamma) *_D (G, Delta)) ~ D(F,Gamma) xx D(G,Delta)$],
   [], [$F_D^n$], [$hat(F_D^n) = (hat(F))^n$], [$F_D^I$], [$(F, Gamma)_D^I$], [$D( (F, Gamma)_D^I, S) ~= (I -> D((F,Gamma),S))$],

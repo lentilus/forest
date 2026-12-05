@@ -1,0 +1,12 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Index]
+#title[Species and Cardinality]
+
+#embed("00D9")[]
+#embed("00EN")[]
+#embed("00K6")[]
+#embed("00K7")[]
+#embed("00MU")[]
+

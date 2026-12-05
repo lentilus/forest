@@ -4,6 +4,7 @@
 #taxon[Definition]
 #title[Dirichlet Product of dirichlet species]
 
+
 For dirichlet species $(F, Gamma)$ and $(G, Delta)$, with $Gamma(T, y) -= (G_1, alpha)$ and $Delta(U, z) -= (G_2, beta)$,
 define a morphism $Gamma *_D Delta : F *_D G -> "Grp"$ by
 $

@@ -1,0 +1,17 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Lemma]
+#title[splitting of decompositions]
+
+For a finite set $S$ there is an equivalence
+
+$
+  sum_(A : "FinSet") sum_(B : A -> "FinSet") sum_(K : A -> bb(2)) (product_(i : A) B(i) ~= S ) ~= sum_(A_0, A_1 : "FinSet") sum_(B_0 : A_0 -> "FinSet") sum_(B_1 : A_1 -> "FinSet") ( (product_(j : A_0) B_0 (j) xx product_(j : A_1) B_1 (j) ) ~= S)
+$
+
+and carries species ...
+
+#proof[
+  TODO
+]

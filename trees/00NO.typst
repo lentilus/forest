@@ -1,0 +1,7 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Index]
+#title[Arithmetic Zeta functions]
+
+Here is were the categorification of theorem 5.1 in the Baez-paper will go, when it is done.

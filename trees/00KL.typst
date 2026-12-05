@@ -16,3 +16,10 @@ $
 A coproduct of weak action groupoids, where the action equips $F({1,...,n}) xx X^n$ with a number $n!$-times its original automorphisms, coming from permuting the finite set ${1, ..., n}$ with a $Sigma_n$-action.
 
 Working in Homotopy Type theory simplifies things.
+
+Also add power series treatment here.
+
+Then later in section on dirichlet species and dirichlet types: just like generating type categorifies evaluation of a species power series,
+the dirichlet type categorifies the evaluation of a species dirichlet series.
+
+I should probably define at the end of the section "species of sets", the formal dirichlet series associated to a species (as defined by baez), which then motivates looking at dirichlet types.

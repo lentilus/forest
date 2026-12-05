@@ -1,0 +1,50 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Index]
+#title[Species to series, generating type and dirichlet series.]
+
+TODO: This should be rewritten
+
+The goal of this section is not to give a formal theory of dirichlet series in HoTT, but to at least sketch the objects that we are trying to categorify in the language of HoTT.
+
+Let $R$ be a commutative Ring. The underlying type of the Ring of formal Dirichlet series over $R$ is
+$
+  "carrier"("DirSer"(R)) :-= (NN_(> 0) -> R).
+$
+
+The ring structure is given by
+$
+  (a + b)(n) :-= a(n) + b(n)
+$
+and
+$
+  (a * b)(n) :-= plus_((d,e,p) : "Fact"(n)) a(d) b(e)
+$
+
+where
+$
+  "Fact"(n) :-= sum_(d : NN_(>0)) sum_(e : NN_(>0)) (d * e = n)
+$
+is a finite set.
+
+We may suggestively write a formal dirichlet series as
+$
+  sum_(n=1)^oo a(n) n^(-s) : "DirSer"(R),
+$
+
+however this is just notation! We are not doing any analytic continuation and studying dirichlet series from a purely alebraic perspective. Therefore a perhaps less confusing way to write these is
+$
+  Dd (a) : "DirSer"(R)
+$
+
+A very species dirichlet series is the Riemann zeta function
+$
+  zeta :-= sum_(n=1)^oo n^(-s) : "DirSer"(QQ)
+$
+
+TODO: Euler product is a dirichlet series, euler-product formula
+
+transition to species.
+
+evaluating 

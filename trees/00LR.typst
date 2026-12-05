@@ -8,28 +8,50 @@ $
   D ("colim"_i (F_i, Gamma_i)) (S) ~= "colim"_i ( D ((F_i, Gamma_i),S), f_i)
 $
 
-TODO work out the transition maps $f_i$.
+We describe the transition maps below.
 
 #proof[
-  TODO: Rewrite this proof more clearly.
+  Fix $A : "FinSet"$ and consider the sequence $X_i :-= F_i (A)$ with transition maps
+  $
+    f_(i,A) : F_i (A) -> F_(i +1) (A).
+  $
+  Its colimit is $F_oo (A)$. Leet
+  $
+    P(y) :-= (S -> B Gamma_oo (A,y))
+  $
+   By applying #local("00LQ")[00LQ] to the sequence and $P$, we get
+   $
+    sum_(y : F_oo (A)) P(y) ~= "colim"_i sum_(x_i : F_i (A)) P(iota_(i,A) (x_i)).
+   $
 
-  For $A : "FinSet"$ and $y : F_oo (A)$ define $P_A :-= (S -> B Gamma_oo (A,y))$ 
-  Apply #local("00LQ")[00LQ] to $X_i -= F_i (A)$ and $P := P(A)$, then
-  $
-    sum_(y : F_oo (A)) P_A (y) ~= "colim"_i sum_(y : F_i (A)) P_A ( f_(i,A) (y_i)
-  $
-  and
-  $
-    P_A (f_(i,A) (y_i)) &= (S -> B Gamma_oo (A, f_(i,A) (y_i)))\
-                        &~=_"transport along rho_i" (S -> B Gamma_i (A,y_i))
-  $
-  Now we do the same thing for the other $sum_"FinSet" ...$
-  In summary
-  $
-  D(F_oo, Gamma_oo, S) &-= sum_(A : "FinSet") sum_(y : F_oo (A)) (S -> B Gamma_oo (A,y))\
-                       &~= sum_(A : "FinSet") "colim"_i sum_(y : F_i (A)) (S -> B Gamma_i (A,y_i))\
-                       &~= "colim"_i sum_(A : "FinSet") sum_(y ; F_i (A)) (S ->  B Gamma_i (A, y_i))\
-                       &-= "colim"_i D(F_i, Gamma_i, S)
-  $
-  The transition maps are the ones induced by the $f_(i,A)$ with transport along the $rho_i$ on the $B Gamma$'s
+   By the computation rule of $Gamma_oo$ from #local("00LP")[00LP], 
+   $Gamma_oo (A, iota_(i,A) (x_i)) = Gamma_i (A,x_i)$, hence
+   $
+    P (iota_(i,A) (x_i)) = (S -> B Gamma_i (A,x_i)).
+   $
+   Therefore
+   $
+    sum_(y : F_oo (A)) (S -> B Gamma_oo (A,y)) ~= "colim"_i sum_(x_i : F_i) (S ->  B Gamma_i (A, x_i)) -= "colim"_i D(F_i, Gamma_i,S)(A)
+   $
+
+   Summing over $A : "FinSet"$ and using #local("00NR")[00NR] with the constant index type $"FinSet"$,
+   $
+    D(F_oo, Gamma_oo, S) &-= sum_(A : "FinSet") sum_(y : F_oo (A)) (S -> B Gamma_oo (A,y))\
+    & ~= sum_(A : "FinSet") "colim"_i D(F_i, Gamma_i, S) (A)\
+    & ~= "colim"_i sum_(A : "FinSet") D(F_i, Gamma_i , S) (A)\
+    & -= "colim"_i D(F_i, Gamma_i)(S)
+   $
+
+   The tansition maps are as follows:
+   
+   The map $D(F_i, Gamma_i)(S) -> D(F_(i+1), Gamma_(i+1))(S)$ sends $(A, x_i, phi)$ with $x_i : F_i (A)$ and $phi : S -> B Gamma_i (A, x_i)$ to
+   $
+    (A, f_(i,A)(x_i), phi'),
+   $
+
+   where $phi' : S ->  B Gamma_(i +1) (A, f_(i,A) (x_i))$ is the composite of phi with the equivalence
+   $
+    B Gamma_i (A, x_i) ~= B Gamma_(i + 1) (A, f_(i,A) (x_i)),
+   $
+   that is induced by $"ap"_B (rho_(i,A) (x_i))$. These are precisely the transition maps of the colimit on the right hand side.
 ]

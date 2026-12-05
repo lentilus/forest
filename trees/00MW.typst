@@ -1,0 +1,17 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Definition]
+#title[Morphism of drichlet species]
+
+The type of morphisms of dirichlet species $(F, Gamma), (G, Delta) : "Species"_Uu slash"Grp"$ is
+$
+  "Hom"((F,Gamma),(G, Delta)) :-= sum_(f : "Hom"(F,G)) (Gamma ~ Delta @ f).
+$
+
+In other words, a morphism is a tuple $(f, alpha)$ where $f : "Hom"(F,G)$ and $alpha$ is a homotopy, witnessing for every $A : "FinSet"$ that the following diagram commutes.
+
+ #figure(diagram($
+	F(A) edge("rr",f_A, ->) edge("dr", Gamma_A,->) &  & G(A) edge("dl", Delta_A ,->) \
+        & "Grp"(A) &
+$))

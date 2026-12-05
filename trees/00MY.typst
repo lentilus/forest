@@ -1,0 +1,13 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Definition]
+#title[Isomorphism of dirichlet species]
+
+Define
+$
+  "Iso"((F,Gamma), (G, Delta)) :-=
+  sum_(e : product_(A : "FinSet")
+  (F(A) ~= G(A)) )
+  product_(A : "FinSet") product_(x : F(A)) (Gamma_A (x) = Delta_A (e_A (x)).
+$

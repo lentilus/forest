@@ -1,0 +1,14 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Lemma]
+#title[delooping of finite products]
+
+For groups $G_1, ..., G_n$, there is an equivalence
+$
+  B (product_(j : {1, ..., n}) G_j) ~= product_(j : {1,...,n}) B G_j
+$
+
+#proof[
+  Induction on $n$ from #local("00N2")[delooping of binary products]
+]

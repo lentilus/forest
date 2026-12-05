@@ -1,0 +1,17 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Example]
+#title[Dirichlet Product as polynomial operation]
+
+One central operation on species for categorifying the euler product formula is the dirichlet product, which will be introduced in detail in section XXX.
+
+It is the binary polynomial operation with
+$
+  W(S) :-= "cart-dec"(S), .. J_w :-= {1,2}, v_w (1)=1, v_w (2) =2,
+$
+
+and for $w = (T,U,e)$, $A_(w,1) :-= T$, $A_(w,2) :-= U$, $e_w :-= e$. Then
+$
+  T(F,G)(S) -= sum_((T,U,e) : "cart-dec"(S)) F(T)  xx G(U) = (F *_D G)(S).
+$

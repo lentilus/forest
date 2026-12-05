@@ -53,6 +53,11 @@
 #embed("00L7")[]
 #embed("00L8")[]
 
+Here define the dirichlet product of dirichlet species "manually" via the external product of groups.
+We want to treat this more generally:
+
+
+
 #embed("00L9")[]
 #embed("00GT")[]
 #embed("00LA")[]

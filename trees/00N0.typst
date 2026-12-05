@@ -1,0 +1,15 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Remark]
+// #title[Title]
+I THINK THIS IS FALSE
+
+Equivalently
+$
+  ((F, Gamma) = (G,Delta)) ~= sum_(f : "Hom"(F,G)) product_(A : "FinSet") "is-equiv"(f_A)
+$
+
+#proof[
+  TODO: is this true?
+]
