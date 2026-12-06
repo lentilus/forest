@@ -4,4 +4,6 @@
 #taxon[Example]
 #title[Species of linear orderings]
 
-TODO
+$
+  L(S) :-= sum_(A : "FinSet") (A ~= S)
+$

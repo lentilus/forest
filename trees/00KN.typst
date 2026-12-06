@@ -8,3 +8,5 @@ For a species of sets $F : "FinSet" ->  "Set"$ we define the generating type at 
 $
   "G"_F (X) :-= sum_(A : "FinSet") F(A) xx (A -> X).
 $
+
+[Reference Baez and Dolan : Finite sets and feynmann diagramms]

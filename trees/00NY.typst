@@ -1,0 +1,7 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  // taxon: [Theorem],
+)
+
+Hello world

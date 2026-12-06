@@ -4,7 +4,48 @@
 #taxon[Index]
 #title[Species to series, generating type and dirichlet series.]
 
-TODO: This should be rewritten
+
+Here species to generating function
+Formal power series
+$
+  "carrier"("PowSer"(R)) :-= (NN -> R)
+$
+
+$
+  (a + b)(n) :-= a(n) + b(n)\
+  (a * b)(n) :-= plus_((k,l,p) : "Sum") a(k)b(l)
+$
+
+where
+$
+"Sum"(n) :-= sum_(k : NN) sum_(l : NN) (k + l = n).
+$
+
+
+We write power series as
+$
+sum_(n=0)^oo a(n) x^n
+$
+
+The exponential generating function of a species $F : "FinSet" -> "Set"$, only taking values in finite sets is
+$
+  |F| := sum_(n=0)^oo (|F("Fin"(n))|)/(n!) x^n.
+$
+
+TODO : define evaluation here
+
+#embed("00KN")[]
+
+and the $A$-fiber is...
+
+Generating type decategorifies to evaluation of generating function, since
+$
+  |G(F,X)_n|_"grpd" = |F|(|X|)(n)
+$
+// #embed("00KL")[]
+#embed("00KO")[]
+
+
 
 The goal of this section is not to give a formal theory of dirichlet series in HoTT, but to at least sketch the objects that we are trying to categorify in the language of HoTT.
 
@@ -24,7 +65,7 @@ $
 
 where
 $
-  "Fact"(n) :-= sum_(d : NN_(>0)) sum_(e : NN_(>0)) (d * e = n)
+  "Fact"(n) :-= sum_(d : NN) sum_(e : NN) (d * e = n)
 $
 is a finite set.
 
@@ -38,13 +79,25 @@ $
   Dd (a) : "DirSer"(R)
 $
 
-A very species dirichlet series is the Riemann zeta function
+A very important dirichlet series is the Riemann zeta function
 $
   zeta :-= sum_(n=1)^oo n^(-s) : "DirSer"(QQ)
 $
 
-TODO: Euler product is a dirichlet series, euler-product formula
+We do not want to go into convergence and bla bla bla, ....
+However we may "evaluate" a formal dirichlet series "component-wise"
+For any $s : QQ$, define the evaluation at $s$ by
 
-transition to species.
+$
+ &"ev"(Dd(a),s) : NN -> QQ\
+ &"ev"(Dd (a),s)(n) |-> a(n) * 1/(n^s)
+$
 
-evaluating 
+Now to any species $F$, that only takes values in finite sets, we may assign a dirichlet series $hat(F)$
+$
+  hat(F) = sum_(n=1)^oo (|F("Fin"(n))|)/(n!) n^(-s).
+$
+
+We write $hat(F)(s) -= "ev"(hat(F),s)$ for the evaluation of the dirichlet sereies associated to a species.
+
+In the next section we will see that there is an exciting constroction analogus to the generating type of a species, categorifying the evaluation of a species' dirichlet series.

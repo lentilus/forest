@@ -1,0 +1,22 @@
+#import "/_lib/0.1.1.typ": *
+#show: template
+
+#taxon[Lemma]
+#title[Morphisms of species are natural]
+
+Let $F,G : "FinSet" -> "Set"$ be species, and $f : "Hom"(F,G)$ a morphism of species, then for every $p : A = B$ the following square commutes.
+
+ #figure(diagram($
+	F(A) edge("r",f_A, ->) edge("d", "tr"_F (p),->) & G(A) edge("d", "tr"_G (p) ,->) \
+	F(B) edge("r",f_B, ->)              & G(B)  \
+$))
+
+#proof[
+  By path induction on $p$, we only need to prove the case where $p -= "refl"_A$, and since $"tr"_F ("refl"_A) -= "id"_F(A)$, the square commutes trivially.
+
+  Alternatively, we have a term
+  $
+    "apd"_f (A,B,p) : "tr"_G (p, f_A (a)) =_G(B) f_B ("tr"_F (p,a)).
+  $
+]
+

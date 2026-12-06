@@ -1,0 +1,16 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Title],
+  taxon: [Index],
+)
+
+Hello world
+
+#embed("00NX")
+#embed("00NY")
+#embed("00NY")
+#embed("00NY")
+#embed("00NY")
+#embed("00NX")
+#embed("00NX")
+

@@ -1,29 +1,18 @@
 #import "/_lib/0.1.1.typ": *
 #show: template
 
-#taxon[Remark]
-#title[comparison to species from set theory]
+#taxon[Lemma]
+#title[Species are functorial]
 
-Let $A, B : "FinSet"$. Then any path $p : A = B$ induces an equivalence $tilde(p) : A -->^~ B$ by path induction: In the case of reflexivity the equivalence is given by the idenity.
-The axiom of univalence states that the map $lambda p. tilde(p)$ is an equivalence.
-Therefor paths in $"FinSet"$ correspond exactly to bijections, just like morphisms in the category $"core"("FinSet")$.
-
-Moreover, any species $F : "FinSet" -> "Set"$ acts not just on finite sets, but also paths between them. Using the action on paths we obtain a dependent function
+Species act on paths in $"FinSet"$ The action on paths gives a dependent function
 $
-"ap"_F : product_(A, B : "FinSet")  (A = B) -> (F(A) = F(B))
+"ap"_F : product_(A, B : "FinSet")  (A = B) -> (F(A) = F(B)),
 $
+such that for any paths $p : A = B$ and $q : B = C$,
+1. $"ap"_F ("refl"_A)  = "refl"_F(A)$
+2. $"ap"_F (p * q) = "ap"_F (q) * "ap"_F (p)$
+3. $"ap"_F (p^(-1)) = "ap"_F (p)^(-1) $
 
-In that sense any species is automatically a functorial, but in general it is not the case that $"ap"_F (A, A, "refl"_A) = "refl"_F(A)$. This is slightly different from the usual definition of a functor.
-
-In our setting naturality of morphism of species comes as a theorem and needs not be added as a condition.
-For any $p : A =_"FinSet" B$, the following diagram commutes
-
- #figure(diagram($
-	F(A) edge("r",f_A, ->) edge("d", "tr"_F (p, -),->) & G(A) edge("d", "tr"_G (p, -) ,->) \
-	F(B) edge("r",f_B, ->)              & G(B)  \
-$))
-
-This is, because for every $a : F(A)$ we have a term
-$
-  "apd"_f (A,B,p) : "tr"_G (p, f_A (a)) =_G(B) f_B ("tr"_F (p,a)).
-$
+#proof[
+  1 holds definitionally $"ap"_F$, 2 and 3 by computation rules of $"ap"$. TODO
+]
