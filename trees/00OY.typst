@@ -1,0 +1,7 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Remark],
+  title: [labeled vs unlabeled structures],
+)
+
+If we do not want the factor $1/(n!)$ in our generating function, we must make the labelling part of our structure! Just take the Hadamard product with the species of linear orders.

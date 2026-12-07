@@ -1,0 +1,22 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Remark],
+  title: [generating type categorfies operations on power series],
+)
+
+$
+  G(F *_C G, X) &~= G(F,X) xx G(G, X),\
+  "and" G(F + G, X) &~= G(F, X) + G(G, X)
+$
+
+Also remark here how ther are no finiteness conditions on $F$ and $G$ at all.
+The identities
+$
+  |F *_C G| = |F| * |G|\
+  |F + G| = |F| + |G|
+$
+can be seen as a shadow of this.
+
+#proof[
+  TODO
+]

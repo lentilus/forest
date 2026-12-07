@@ -1,12 +1,12 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Species of sets],
+  taxon: [Definition],
+)
 
-#taxon[Definition]
-#title[Species of sets]
-
-In homotopy type theory a _species_ is a function $F : "FinSet" -> "Set"$,
-where $"FinSet"$ is the #local("00DD")[type of finte sets]. 
-The type of species of sets is
+A _species_ is a map $F : "FinSet" -> "Set"$
+from the #local("00DD")[type of finte sets] to the type of sets. 
+We denote the type of species by
 $
   "Species" :-= ("FinSet" -> "Set").
 $

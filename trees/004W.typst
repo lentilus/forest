@@ -1,5 +1,5 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Solutions of Pythagorean Triples as circle sections]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Solutions of Pythagorean Triples as circle sections],
+  taxon: [Theorem],
+)

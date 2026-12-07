@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Characterization of identity type of dirichlet species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Characterization of identity type of dirichlet species],
+  taxon: [Lemma],
+)
 
 The canonical map 
 $

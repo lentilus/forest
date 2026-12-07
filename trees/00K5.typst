@@ -1,26 +1,30 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Groupoid Cardinality Calculus],
+  taxon: [Theorem],
+)
 
-#taxon[Theorem]
-// #title[Title]
+1. Groupoid cardinality and set-cardinality agree on finite sets. Since there is no abiguity we use the same notation for both.
+2. For groupoid-finite types $A$ and $B$, $A + B$ is groupoid-finite and
+  $
+  |A+B| = |A| + |B|.
+  $
+3. Similarly $A xx B$ is groupoid-finite and
+  $
+    |A xx B| = |A| * |B|.
+  $
+4. For a pointed connected groupoid-finite type $(B,b)$
+  $
+    |B| = 1/(|pi_1 (B,b)|).
+  $
 
-On finite sets groupoid cardinality agrees with set-cardinality. Justifying to use the same notatoin for both.
-
-Let $A$ and $B$ be groupoid-finite types. then
+5. More generally, for a type family $P : B -> Uu$ of groupoid-finite types, over a pointed connected groupoid-finite type
 $
-|A+B| = |A| + |B| .. "and" .. |A xx B| = |A| times |B|
-$
-
-If $(B,b)$ is pointed connected, and homotopy finite then
-$
-  |B| = 1/(|"Aut"(b)|).
+ |sum_(x : B) P(x)| = |P(b)| * |B|.
 $
 
 Let $(B,b)$ be a pointed, connected, homotopy-finite type, and $P$ a type-family $P : B -> Uu$ of homotopy-finite types, then
-$
- |sum_(x : B) P(x)| = |P(b)| * |B|
-$
 
 #proof[
-  We will not give a proof, since all of these are just special cases of theorems about homotopy cardinality and not hard to work out.
+  We will not give a proof here. For the next section, we work with these properties like axioms. The groupoid cardinality calculus is a special case of the homotopy cardinality calculus that we will establish in section XXX.
 ]

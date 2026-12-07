@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Remark]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Remark],
+)
 
 The #local("00GQ")[Type of General Cartesian Decompositions] of the empty type is not a set.
 

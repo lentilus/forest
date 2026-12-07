@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Burnsides Lemma]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Burnsides Lemma],
+  // taxon: [Taxon],
+)
 
 Let $G$ be a finite group and let $X : B G -> "Set"$ be a finite $G$-set.
 Then each $X^g$, the type $sum 

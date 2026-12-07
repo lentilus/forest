@@ -1,6 +1,6 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Proposition]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Proposition],
+)
 #local("00BT")[Affine morphisms] are qcqs.

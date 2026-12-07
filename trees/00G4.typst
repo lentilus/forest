@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Exponential Generating Type]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Exponential Generating Type],
+  taxon: [Definition],
+)
 
 Given a species $F$ define the exponential generating type (at the finite set $X$) as 
 $

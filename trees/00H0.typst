@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Type of Groups]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Type of Groups],
+  taxon: [Definition],
+)
 
 The _type of groups_ is the unary sum (i.e a wrapped copy) of the #local("00GY")[type of pointed connected 1-types] $Uu^(=1)_(**)$.
 

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Groupoid Cardinality]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Groupoid Cardinality],
+  // taxon: [Taxon],
+)
 
 #embed("007M")[]
 #embed("007N")[]

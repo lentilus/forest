@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Dirichlet Product of dirichlet species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet Product of dirichlet species],
+  taxon: [Definition],
+)
 
 
 For dirichlet species $(F, Gamma)$ and $(G, Delta)$, with $Gamma(T, y) -= (G_1, alpha)$ and $Delta(U, z) -= (G_2, beta)$,

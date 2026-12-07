@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Automorphismen]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Automorphismen],
+  taxon: [Index],
+)
 
 Wir moechten im folgenden die Loesungen einer binaeren quadratischen Form $f$ in Beziehung zu den Loesungen einer Pellschen Gleichung setzen. 
 

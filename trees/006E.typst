@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Opposite Category]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Opposite Category],
+  taxon: [Definition],
+)
 For a #local("005K")[category] $C$, the _opposite category_ $C^"op"$ is given by
 the same objects and morhpisms as in $C$, where every morphism $f^"op" : Y -> X$ in $C^"op"$
 is defined to have opposite domain and codomain compared to the corresponding morphism $f : X -> Y$ in $C$.

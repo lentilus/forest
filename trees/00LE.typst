@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Dirichlet Type of symmetrisized dririchlet powers]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet Type of symmetrisized dririchlet powers],
+  taxon: [Lemma],
+)
 
 
 $

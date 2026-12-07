@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[General Decompositions vs non-degenerate decompositions]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [General Decompositions vs non-degenerate decompositions],
+  // taxon: [Taxon],
+)
 
 *Pro general*
 - its the simpler definition

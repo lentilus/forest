@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Classical Species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Classical Species],
+  // taxon: [Taxon],
+)
 
 Groupoid cardinality as motivation
 #embed("007L")[]

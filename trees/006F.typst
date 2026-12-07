@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Remark]
-#title[opposite categories are categories]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [opposite categories are categories],
+  taxon: [Remark],
+)
 
 Note that for every #local("005K")[category]  $C$, its #local("006E")[opposite category] $C^"op"$ fullfills all axioms of a category.
 

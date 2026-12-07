@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Conjugate element]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Conjugate element],
+  taxon: [Definition],
+)
 
 For an element $xi = x + y sqrt(D)$ of $ZZ[sqrt(D)]$ we define its
 conjugate by $overline(xi) := x - y sqrt(D)$.

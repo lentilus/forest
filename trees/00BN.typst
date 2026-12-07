@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Terminology]
-#title[Reasonable class of morphisms]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Reasonable class of morphisms],
+  taxon: [Terminology],
+)
 We say a class of morphisms of schemes is _reasonable_ if it fullfills the following properties.
 0. All _isomorphisms_ are in the class.
 1. The class is closed under composition.

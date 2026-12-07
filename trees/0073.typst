@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Kommutativer Ring]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Kommutativer Ring],
+  taxon: [Definition],
+)
 
 Ein #local("0072")[Ring] $(R, +, *)$ heisst _kommutativ_, wenn $*$ kommutativ ist.

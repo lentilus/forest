@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Diskriminante einer quadratischen Form]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Diskriminante einer quadratischen Form],
+  taxon: [Definition],
+)
 
 Zu einer #local("003I")[binaere quadratische Formen] definieren wir die _Diskrimante_ als
 $

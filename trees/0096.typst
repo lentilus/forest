@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Smooth k-dimensional manifold atlas]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Smooth k-dimensional manifold atlas],
+  taxon: [Definition],
+)
 
 A _smooth k-dimensional manifold atlas_ for a set $X$ is an arbitrary
 collection of bijections ${phi_i : U_i ->  V_i}_(i in I)$ with the following

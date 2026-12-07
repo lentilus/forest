@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Paths in FinSet],
+  taxon: [Remark],
+)
 
-#taxon[Remark]
-#title[Paths in FinSet]
-
-univalence: paths are bijections.
-also remark that FinSet is a 1-type.
+By univalence, a path $p : A = B$ in $FinSet$ corresponds to a bijection $A ~=B$
+The type $FinSet$ is a $1$-type.

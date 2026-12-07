@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Idea]
-#title[Generating Type of Species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Generating Type of Species],
+  taxon: [Idea],
+)
 
 We can categorify the generating functions very similarly:
 

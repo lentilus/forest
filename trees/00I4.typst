@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Univalent Combinatorics]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Univalent Combinatorics],
+  taxon: [Index],
+)
 
 #local("00ID")[TODO] : move things from Species on finset and action types to this tree
 

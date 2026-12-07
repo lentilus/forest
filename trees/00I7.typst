@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Identity Type of Surjective Cartesian Decompositions]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Identity Type of Surjective Cartesian Decompositions],
+  taxon: [Lemma],
+)
 
 Fix a finite set $S$. Let $(A,B,e,!),(A',B',e',!) : "surj-cart-dec"(S)$.
 There is an equivalence

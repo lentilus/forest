@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Multigraph]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Multigraph],
+  taxon: [Definition],
+)
 
 Einen Graphen der auch Schlingen (_loops_) enthalten darf nennen wir Multipgraph. Also Kanten, die eine Ecke mit sich slebst verbinden und ausserdem Mehrfachkanten (_multiple edges_) d.h. mehrere Kanten zwischen denselben Ecken.
 Die Kanten werden als Abbildung

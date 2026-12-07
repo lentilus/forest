@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Example]
-#title[Dirichlet Product as polynomial operation]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet Product as polynomial operation],
+  taxon: [Example],
+)
 
 One central operation on species for categorifying the euler product formula is the dirichlet product, which will be introduced in detail in section XXX.
 

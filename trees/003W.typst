@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Theorem],
+)
 
 Sei $D$ eine #local("003H")[Diskriminante] und kein Quadrat,
 $Pp(D)$ nach #local("003V")[Definition]

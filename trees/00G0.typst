@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Terminology]
-#title[Group]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Group],
+  taxon: [Terminology],
+)
 
 A _group_ is term in the #link("00H0")[type of groups] $"Group"$.

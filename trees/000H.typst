@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Relativized Quantification]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Relativized Quantification],
+  taxon: [Definition],
+)
 
 Let $phi$ be a formula in #local("000I")[ZFC]. We define
 $

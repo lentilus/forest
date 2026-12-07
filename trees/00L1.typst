@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Alternating product of an exact sequence],
+  taxon: [Lemma],
+)
 
 For any finite exact sequence of finite groups
 $

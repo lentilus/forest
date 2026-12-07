@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Aufgabe 1]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Aufgabe 1],
+  // taxon: [Taxon],
+)
 
 Sei $R$ ein Ring und $frak(a), frak(b) subset R$ Ideale.
 Dann ist

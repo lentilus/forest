@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Eulerproduct Formula]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Eulerproduct Formula],
+  taxon: [Theorem],
+)
 
 TODO

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Example]
-#title[Groupoid cardinality of BG]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Groupoid cardinality of BG],
+  taxon: [Example],
+)
 
 Let $G$ be a finite group, then $B G$ is homotopy finite and
 $

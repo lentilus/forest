@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Construction]
-#title[Lifting sequential colimit to dirichlet species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Lifting sequential colimit to dirichlet species],
+  taxon: [Construction],
+)
 
 Given a sequence of dirichlet species
 $

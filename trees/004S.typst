@@ -1,5 +1,5 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Writing a Theorem Prover]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Writing a Theorem Prover],
+  taxon: [Index],
+)

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Sequential Colimit of Species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Sequential Colimit of Species],
+  taxon: [Index],
+)
 
 *Sequential colimits of Species*
   - Motivation: For euler product

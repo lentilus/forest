@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Dirichlet Power of a Species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet Power of a Species],
+  taxon: [Definition],
+)
 
 Let $F$ be a species. We define the the dirichlet powers of $F$ recursively by
 

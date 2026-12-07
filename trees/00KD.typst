@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Dirichlet L-functions]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet L-functions],
+  taxon: [Index],
+)
 
 If time allows it, I would really like to play around with "twisted cardinality" and dirichlet l-functions, I have a few ideas for how this could work :).

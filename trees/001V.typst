@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Divisor]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Divisor],
+  taxon: [Definition],
+)
 
 Let $n$ be an integer. A #local("001J")[natural number] $d$ is called a
 _divisor_  of $n$ if there exists $k in ZZ$ such that $d k = n$

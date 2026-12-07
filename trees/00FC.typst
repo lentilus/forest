@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Cardinality Dirichlet Product]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Cardinality Dirichlet Product],
+  taxon: [Lemma],
+)
 
 $
   |(F *_D G)| = plus.big_(sum (k,l : NN), k*l=n) (n!)/(k!l!) |F([k])|*|F([l])|

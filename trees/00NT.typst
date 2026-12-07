@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Morphisms of species are natural]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Morphisms of species are natural],
+  taxon: [Lemma],
+)
 
 Let $F,G : "FinSet" -> "Set"$ be species, and $f : "Hom"(F,G)$ a morphism of species, then for every $p : A = B$ the following square commutes.
 

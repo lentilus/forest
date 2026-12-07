@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Terminology]
-#title[qcqs]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [qcqs],
+  taxon: [Terminology],
+)
 
 We call morphisms that are quasicompact and quasiseparated _qcqs_.

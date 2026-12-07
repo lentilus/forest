@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Category]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Category],
+  taxon: [Definition],
+)
 
 A _category_ is a #local("005L")[collection] of _objects_ $X,Y,Z,...$
 with a #local("005L")[collection] of _morphisms_ $f,g,h,...$ with the following

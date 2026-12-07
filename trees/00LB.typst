@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Construction]
-#title[Dirichlet Powers lift to dirichlet species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet Powers lift to dirichlet species],
+  taxon: [Construction],
+)
 
 Let $(F, Gamma)$ be a dirichlet species, with $Gamma_A (y) -= (G_(A,y), alpha_(A,y))$
 Define

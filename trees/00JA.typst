@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Higher Cartesian Decomposition]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Higher Cartesian Decomposition],
+  taxon: [Definition],
+)
 
 For a finte set $I, S : "FinSet"$ define the type of higher cartesian decompositions by
 $

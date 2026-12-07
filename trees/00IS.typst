@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Remark]
-#title[Burnsides Lemma]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Burnsides Lemma],
+  taxon: [Remark],
+)
 
 #local("00ID")[TODO]

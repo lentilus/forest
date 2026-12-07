@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Cauchy-Riemannsche Differenzialgleichungen]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Cauchy-Riemannsche Differenzialgleichungen],
+  // taxon: [Taxon],
+)
 
 $
   (del f) / (del overline(z)) = 0.

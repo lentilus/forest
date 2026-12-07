@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Transport in Species of Types]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Transport in Species of Types],
+  // taxon: [Taxon],
+)
 
 Let $F : Uu_1 -> Uu_2$ be a #link("008K")[species of types] and let $X$, $Y$ be types in the universe $Uu_1$. Then for any equivalence of types $e: X ~= Y$, we get obtain a term of type $F(X) -> F(Y)$ as follows.
 

@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Reference]
-#title[Colimits in HoTT]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Colimits in HoTT],
+  taxon: [Reference],
+)
 
 Rijke, Sojakova, van Dorn

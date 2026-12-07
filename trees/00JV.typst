@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Species of Types]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Species of Types],
+  taxon: [Definition],
+)
 
 A species of types is a type family $F : "FinSet" -> Uu$.

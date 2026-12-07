@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Type of Rectangles]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Type of Rectangles],
+  taxon: [Definition],
+)
 
 The authors in #local("00GF")[arXiv:math/0503436v2] define a rectangle on a finite set $S$ to be a pair of equivalence relations $(R_1, R_2)$ such that every equivalence class of $R_1$ intersect every equivalance class of $R_2$ in exactly one element. We realize this definition as
 $

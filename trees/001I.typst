@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[PA can reason about ZFC]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [PA can reason about ZFC],
+  // taxon: [Taxon],
+)
 
 A proof in #local("000I")[ZFC] ist just a finite string of symbols.
 By encoding strings as #local("001J")[natural numbers]

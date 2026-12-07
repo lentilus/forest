@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Person]
-#title[Hugo]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Hugo],
+  taxon: [Person],
+)
 
 Hugo is fictional.

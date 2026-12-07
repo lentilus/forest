@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[exponential Law for dirichlet exponential]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [exponential Law for dirichlet exponential],
+  taxon: [Lemma],
+)
 
 Let $F, G$ be species, then
 

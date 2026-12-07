@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Offene Abbildung]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Offene Abbildung],
+  taxon: [Definition],
+)
 
 Eine Abbildung $f$ heisst _offen_,
 wenn die Bilder #local("0042")[offener Mengen] unter $f$ #local("0042")[offen] sind.

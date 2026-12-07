@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Defintion]
-#title[Gruppenwirkung]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Gruppenwirkung],
+  taxon: [Defintion],
+)
 
 Sei $G$ ein Gruppe, $X$ eine Menge. Eine Gruppenwirkung ist eine Abbildung
 $

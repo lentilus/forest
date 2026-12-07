@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Surjective Cartesian decompositions]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Surjective Cartesian decompositions],
+  taxon: [Index],
+)
 
 // species of rectangles
 #embed("00GL")[]

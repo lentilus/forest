@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Sequential colimit of species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Sequential colimit of species],
+  taxon: [Definition],
+)
 
 Let $F_\- : NN -> "Species"$ be a sequence of species, equipped with morphisms of species $f_\- : product_(n : NN) "Hom"(F_n,F_(n+1))$.
 

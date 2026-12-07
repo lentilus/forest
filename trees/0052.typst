@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Fundamental Theorem of Arithmetic]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Fundamental Theorem of Arithmetic],
+  taxon: [Theorem],
+)
 
 For any natural number $n >= 2$ there exists a unique finite series of
 #local("002T")[primes] $p_1 <= ... <= p_(s)$ such that $n = p_1 dots.c p_(s)$.

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Isomorphism in a Category]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Isomorphism in a Category],
+  taxon: [Definition],
+)
 
 An _isomorphism_ is a morphism $f: X ->  Y$ for which there exists a morphism
 $g: Y -> X$ such that $g f = 1_(X) $ and $f g = 1_(Y)$. In that case we say

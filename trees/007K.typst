@@ -1,12 +1,13 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Univalent Species],
+  // taxon: [],
+)
 
-// #taxon[]
-#title[Univalent Species]
 
-#context if target() != "html" {outline()}
 
-#pagebreak()
+#embed("00OT")[] // table of contents
+// #embed("00OP")[] // Plan
 
 // #local("00IZ")[Thesis Draft]
 #embed("00B9", open: false)[]
@@ -15,14 +16,20 @@
 // #embed("00IB")[] // Homotopy Type Theory
 // #embed("00FX")[] // Univalent Group Theory
 // #embed("00I4")[] // Univalent combinatorics
+
+#pagebreak()
 #embed("00NI")[]
+
+#pagebreak()
 #embed("00NB")[]
+
+#pagebreak()
 #embed("00EA")[]
-#embed("00ND")[]
+
 #embed("00NE")[]
 #embed("00NO")[]
 #embed("00KD")[]
-#embed("00K8")[] // Appendix
+// #embed("00K8")[] // Appendix
 
 /*
 Whenever I tell people about HoTT there are reocurring points of confusion. The

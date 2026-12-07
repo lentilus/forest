@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Appendix]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Appendix],
+  taxon: [Index],
+)
 
 #embed("00K9")[]
 

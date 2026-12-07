@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  // taxon: [Taxon],
+)
 
 Sei $R$ ein kommutativer Ring mit Eins. Sei $Nn(R)$ das Ideal der nilpotenten Elemente. Dann gilt
 $

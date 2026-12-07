@@ -1,0 +1,10 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // taxon: [Taxon],
+  title: [Prerequisites],
+)
+
+- Homotopy groups and truncations
+- long exact sequence of a fibration
+- rational numbers
+- species of types and generating type

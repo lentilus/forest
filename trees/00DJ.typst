@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Total space is action groupoid]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Total space is action groupoid],
+  // taxon: [Taxon],
+)
 
 Given $X : B S_n -> "Set"$ for a fix $n : NN$,
 the total space $Sigma (S : B S_N), X(S)$ is by definition what we call the _action type_ $X([n]) slash.double S_n$.

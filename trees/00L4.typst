@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  // taxon: [Taxon],
+)
 
 We now show that the monoidal structure coming from the dirichlet product lifts to a symmetric monoidal stucture on Dirichlet species.

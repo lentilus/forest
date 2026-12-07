@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[splitting of decompositions]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [splitting of decompositions],
+  taxon: [Lemma],
+)
 
 For a finite set $S$ there is an equivalence
 

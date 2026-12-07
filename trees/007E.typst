@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  // taxon: [Taxon],
+)
 
 Sei im folgenden $R = ZZ[sqrt(-5)]$. Ein paar Ueberlegungen vorab: Fuer $alpha = a + i sqrt(-5)b in R$ definieren wir $N(alpha) = a^2 + 5b^2$. Wir bemerken, dass fuer beliebige $beta in R$ gilt $N(alpha beta) = N(alpha) N(beta)$ mit der Multiplikation aus $ZZ$.
 

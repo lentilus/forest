@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Dirichlet Series]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet Series],
+  // taxon: [Taxon],
+)
 
 For a dirichlet species $F$ define
 $

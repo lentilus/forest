@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Integer solutions for $a x^2 + b y^2 + c z^2 = 0$, where $|a b c|$ square free]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Integer solutions for $a x^2 + b y^2 + c z^2 = 0$, where $|a b c|$ square free],
+  taxon: [Theorem],
+)
 
 Seien $a,b,c in ZZ$ und $|a b c|$ #local("001X")[quadratfrei].
 #set math.equation(numbering: "(1)")

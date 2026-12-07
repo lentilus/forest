@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Species of Types]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Species of Types],
+  // taxon: [Taxon],
+)
 
 This is a small attempt at _deformalizing_ the foundational work on *species*
 that is present in `agda-unimath` with the goal to be more human-readable.

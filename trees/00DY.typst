@@ -1,19 +1,21 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [paths in cartesian decompositions],
+  taxon: [Lemma],
+)
 
-#taxon[Lemma]
-#title[Identity type of Cartesian Decompositions]
-
-Fix a finite set $S$. Let $(A,B,e),(A',B',e') : "cart-dec"(S)$.
-There is an equivalence
+Let $S$ be a finite set. Let $(A,B,e), (A',B',e') : "cart-dec"(S)$.
+Fix a finite set $S$. Let $(A,B,e),(A',B',e') : "cart-dec"(S)$. There is an equivalence
 $
 ((A,B,e) = (A',B',e')) ~= sum_(f: A ~= A') sum_(g : B ~= B') e' @ (f xx g) ~ e,
 $
-where $(f xx g ) : (A xx B) ->  (A' xx B')$ is the induced map from the equivalences $f$ and $g$.
-We denote the rhs of the equivalence with $"Eq-cart-dec"(S)((A,B,e), (A',B',e'))$
 
 #proof[
+  By the identity type of $Sigma$-types, a path $(A,B,e) = (A',B',e')$ is given by paths $p : A = A'$ and $q: B = B'$ together with a path, in the fiber over $(A',B')$, from the transport of $e$ to $e'$. By univalence, $p$ and $q$ correspond to equivalences $f : A ~= A'$ and $g : B ~= B'$. The transport of $e : A xx B ~= S$ along $p$ and $q$ is $e' @ e (f xx g)^(-1)$, which is equivalent to $e' @ (f xx g) ~ e$.
 
+]
+
+/*
   Define $C(A',B',e')$ to be the rhs of the equivalence we want to show.
 
   Notice that
@@ -37,7 +39,8 @@ We denote the rhs of the equivalence with $"Eq-cart-dec"(S)((A,B,e), (A',B',e'))
   $
 
   Applying the #local("00EK")[Fundamental Theorem of Identity Types] completes the proof.
-]
+
+  /*
 
 // An elemary proof
 

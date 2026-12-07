@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Ideal of a Forcing Notion]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Ideal of a Forcing Notion],
+  taxon: [Definition],
+)
 
 An _ideal_ of a #local("002F")[forcing notion] $P$ is a subset $G sub P$ satisfiying
 

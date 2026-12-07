@@ -1,5 +1,5 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Not all Types are decidable]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Not all Types are decidable],
+  // taxon: [Taxon],
+)

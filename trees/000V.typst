@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Holomorph]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Holomorph],
+  taxon: [Definition],
+)
 
 Sei $U sub CC$ offen. $f$ auf $U$ heisst holomorph auf $U$, falls $f$ #local("000T")[komplex differenzierbar] in allen $u in U$.
 

@@ -1,0 +1,15 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Observation],
+  // title: [Title],
+)
+
+Let $F,G$ be homotopy finite species. Then
+$
+  hat(F *_D G) ~ hat(F)*hat(G)
+$
+
+#proof[
+  TODO
+]
+

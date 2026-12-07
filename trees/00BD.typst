@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Proposition]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Proposition],
+)
 
 Let $S : Uu_1 -> Uu_2$ and $T : Uu_1 -> Uu_3$ be #local("008N")[species of types]. The #local("00BC")[cauchy exponential] fullfills the following identity.
 $

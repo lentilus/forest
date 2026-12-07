@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Construction]
-#title[Symmetrisized dirichlet powers of dirichlet species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Symmetrisized dirichlet powers of dirichlet species],
+  taxon: [Construction],
+)
 
 TODO
 

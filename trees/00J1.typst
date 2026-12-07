@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Dirichlet Types]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet Types],
+  taxon: [Index],
+)
 
 *Dirichlet Type*
   - Idea: Baez defines dirichlet series for a species

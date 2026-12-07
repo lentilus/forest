@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[$199x^2-19y^2 =13$ is not satisfiable in $ZZ$ and $QQ$.]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [$199x^2-19y^2 =13$ is not satisfiable in $ZZ$ and $QQ$.],
+  taxon: [Theorem],
+)
 
 #set text(lang: "de")
 

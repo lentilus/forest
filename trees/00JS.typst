@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Remark]
-#title[Functoriality on paths]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Functoriality on paths],
+  taxon: [Remark],
+)
 
 On groupoidness of FinSet and functoriality of species of sets.
 Joyal defines a species to be a functor, ... (TODO)

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Morphism of locally ringed spaces]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Morphism of locally ringed spaces],
+  taxon: [Definition],
+)
 
 A morphism of locally ringed spaces is a #local("00AJ")[morphism of ringed spaces]
 $(pi, pi^(hash))$, such that the induces map on stalks

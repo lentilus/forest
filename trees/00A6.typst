@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Example]
-#title[attracting / repelling critical points]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [attracting / repelling critical points],
+  taxon: [Example],
+)
 
 TODO: Contruct vector fields on $RR^(2)$ with attracting / repelling / mixed critival points.

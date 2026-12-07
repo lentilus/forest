@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Multiplicative groups of units mod p are Fields]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Multiplicative groups of units mod p are Fields],
+  taxon: [Theorem],
+)
 
 $(ZZ \/ p ZZ)$ is a field if and only if $p$ is #local("0034")[prime].
 

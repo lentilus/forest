@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Groupoid Cardinality is additive]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Groupoid Cardinality is additive],
+  taxon: [Lemma],
+)
 
 Let $A : "FinSet"$. Let $B : A -> "1-Type"$ be a family of $pi_0$- and $pi_1$-finite types. Then
 the total space of $B$ is $pi_0$- and $pi_1$ finite and

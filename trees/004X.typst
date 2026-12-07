@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Infinity of Primes]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Infinity of Primes],
+  taxon: [Theorem],
+)
 There are infinitely many #local("0034")[primes]. 
 
 #proof[

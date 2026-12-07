@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Reference]
-#title[Introduction to the Theory of Species of Structures]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Introduction to the Theory of Species of Structures],
+  taxon: [Reference],
+)
 
 ```bibtex
 http://bergeron.math.uqam.ca/wp-content/uploads/2013/11/book.pdf 

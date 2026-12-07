@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Riemann Species is Species of FinSemSimComm-Rings]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Riemann Species is Species of FinSemSimComm-Rings],
+  taxon: [Theorem],
+)
 The Riemann Species is the species of Finite Semisimple commutative rings.
 
 $

@@ -1,12 +1,14 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Type of Cartesian Decompositions],
+  taxon: [Definition],
+)
 
-#taxon[Definition]
-#title[Type of Cartesian Decompositions]
+Let $S$ be a finite set.
+A cartesian decomposition of $S$ is a triple $(A,B,e)$ consisting of finite sets $A,B$ and an equivalence $e : A xx B ~= S$. We denote the type of cartesian decompositions of $S$ by
+$
+  "cart-dec"(S) :-= sum_(A,B : "FinSet")(A xx B  ~= S).
+$
 
-Let $S$ be a finite set. The type of _cartesian decompositions_ on $S$ is defined as
-$
-  "cart-dec"(S) :-= sum_(A,B : "FinSet")(A xx_"FinSet" B  ~= S).
-$
-Where $xx_"FinSet"$ is the #local("00DZ")[cartesian product in FinSet].
+// Where $xx_"FinSet"$ is the #local("00DZ")[cartesian product in FinSet].
 // In #local("00I2")[agda unimath] this type is called `binary-product-Decomposition`.

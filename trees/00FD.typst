@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Euler Product of Species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Euler Product of Species],
+  taxon: [Index],
+)
 
 #embed("00LW")[]
 #embed("00LS")[]

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Root]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Root],
+  taxon: [Index],
+)
 
 You are viewing my personal collection of thoughts and notes.
 I write them for myself so not everything will make sense to you.

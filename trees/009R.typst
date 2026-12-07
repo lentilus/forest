@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Construction]
-#title[Tangent bundle of abstract manifold]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Tangent bundle of abstract manifold],
+  taxon: [Construction],
+)
 
 We want to construct the analogue of the #local("009P")[tangent bundle] just for abstract manifolds this time.
 

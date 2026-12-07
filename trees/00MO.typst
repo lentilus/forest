@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Remark]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Remark],
+)
 
 IMPORTANT: mention all the important things that we did for species of groups that still work for species of types.

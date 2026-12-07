@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Tangent bundle]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Tangent bundle],
+  taxon: [Definition],
+)
 
 Let $M$ be a #local("0092")[smooth manifold embedded into euclidean space]. We define the tangent bundle as
 $

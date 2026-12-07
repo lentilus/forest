@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Connected Components of 1-Types]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Connected Components of 1-Types],
+  taxon: [Definition],
+)
 
 For a 1-type $A$ and a point $a : A$, define the _connected component_ of $a$ as the type
 $

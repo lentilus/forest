@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Pulling back group structures]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Pulling back group structures],
+  taxon: [Lemma],
+)
 
 For $phi : "Hom"(F,F')$, define
 $

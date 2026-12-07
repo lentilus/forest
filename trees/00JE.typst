@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Dirichlet Powers]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet Powers],
+  taxon: [Definition],
+)
 
 For a species $F$ and a finite set $I$, define the $I$-indexed dirichlet power by
 $

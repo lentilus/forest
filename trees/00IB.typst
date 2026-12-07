@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Homotopy Type Theory]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Homotopy Type Theory],
+  // taxon: [Taxon],
+)
 
 - Sigma Types
 - Pi Types

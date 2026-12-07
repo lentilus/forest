@@ -1,0 +1,6 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Remark],
+  // title: [Title],
+)
+The groupoid groupoid cardinality calculus is a special case of this.

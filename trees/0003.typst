@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Formal Theory]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Formal Theory],
+  taxon: [Definition],
+)
 
 A _theory_ refers to an #local("001H")[axiomatic system] and all theorems derived from it.

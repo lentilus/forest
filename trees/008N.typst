@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Species of Types]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Species of Types],
+  taxon: [Definition],
+)
 
 Let $Uu_1$ and $Uu_2$ be universes, then a _species of types_ is simply a map
 $F : Uu_1 -> Uu_2$.

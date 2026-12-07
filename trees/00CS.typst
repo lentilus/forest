@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Observation]
-#title[Boolean algebra as partial order]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Boolean algebra as partial order],
+  taxon: [Observation],
+)
 
 TODO

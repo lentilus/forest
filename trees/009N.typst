@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definiton]
-#title[Tangent space (geometer)]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Tangent space (geometer)],
+  taxon: [Definiton],
+)
 
 TODO: with curves

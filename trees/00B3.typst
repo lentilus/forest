@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Reference]
-#title[Une theorie combinatoire des series formelles]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Une theorie combinatoire des series formelles],
+  taxon: [Reference],
+)
 
 This paper presents a combinatorial theory of formal power series. The
 combinatorial interpretation of formal power series is based on the concept

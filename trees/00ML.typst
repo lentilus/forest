@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Remark]
-#title[Stuff Type of cartesian decompositions]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Stuff Type of cartesian decompositions],
+  taxon: [Remark],
+)
 
 We could model the type of cartesian decompositions by 
 $

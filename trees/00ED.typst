@@ -1,5 +1,5 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Dirichlet Exponential]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet Exponential],
+  // taxon: [Taxon],
+)

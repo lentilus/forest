@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Ringhomomorphismus]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Ringhomomorphismus],
+  taxon: [Definition],
+)
 
 Seien $R$, $S$ #local("0072")[Ringe]. Eine Abbildung $phi : R ->  S$ heisst _Ringhomomorphismus_, wenn fuer alle $x,y in R$ gilt
 $

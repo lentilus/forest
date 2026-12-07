@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Species of Sets]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Species of Sets],
+  taxon: [Index],
+)
 
 WRONG FILE!
 

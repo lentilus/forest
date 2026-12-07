@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Observation]
-#title[Solutions of the Pell equation as units]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Solutions of the Pell equation as units],
+  taxon: [Observation],
+)
 
 We can identify a solution $(x,y)$ of the Pell equation with the pair
 $xi overline(xi)$. In this case $overline(xi)$ is the inverse of $xi$,

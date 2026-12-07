@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Quadratische Reste]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Quadratische Reste],
+  taxon: [Index],
+)
 
 
 // - #local("000C")[]

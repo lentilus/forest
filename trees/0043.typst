@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Reell differenzierbare komplexwertige Funktion]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Reell differenzierbare komplexwertige Funktion],
+  taxon: [Definition],
+)
 
 Eine Funktion $f: U ->  CC$ heisst in $z_0 in U$ _reell differenzbar_,
 wenn es eine in $z_0$ stetige Funktion $Delta$, $E: U -> CC$, sodass

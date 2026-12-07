@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[A nested embedding]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [A nested embedding],
+  // taxon: [Taxon],
+)
 
 This file has title "nested Embedding" and no taxon.

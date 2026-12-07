@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Primzahlen $p>5$ teilen die Summe quadratischer Reste in ${1,...,p-1}$]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Primzahlen $p>5$ teilen die Summe quadratischer Reste in ${1,...,p-1}$],
+  taxon: [Theorem],
+)
 
 Sei $p > 5$ prim und $Q$ die Menge quadratischer Reste in ${1, ..., p-1}$.
 $S := sum_(q in Q) q$. Es gilt $p | S$.

@@ -1,5 +1,5 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Dirichlets Charaktere]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlets Charaktere],
+  taxon: [Index],
+)

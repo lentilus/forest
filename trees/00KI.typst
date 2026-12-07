@@ -1,7 +1,10 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Species of 2-colorings],
+  taxon: [Example],
+)
 
-#taxon[Example]
-#title[Species of 2-colorings]
-
-TODO
+The species of 2-colorings is given by
+$
+  sans("2-col")(S) :-= (S -> Fin(2))
+$

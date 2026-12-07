@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Beaz vs us comparison]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Beaz vs us comparison],
+  // taxon: [Taxon],
+)
 
 The below table summarizes our results.
 

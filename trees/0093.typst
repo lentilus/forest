@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Characterization of k-dimensional smooth submanifolds of cartesian space]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Characterization of k-dimensional smooth submanifolds of cartesian space],
+  taxon: [Theorem],
+)
 
 For a subset $M$ of $RR^n$ the following are equivalent
 

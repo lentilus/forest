@@ -1,0 +1,10 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // taxon: [Taxon],
+  title: [Prerequisits],
+)
+
+Before this section we need to introduce
+- Groups
+- delooping for $B Sigma$
+- optionally: group actions, to explain action groupoid

@@ -1,0 +1,22 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Remark],
+  title: [Generating type categorifies evaluation],
+)
+
+Let $F : "FinSet" -> Uu$ be a homotopy-finite species. Then
+$
+  |G(F,X)_n|_"htpy" = |F|(|X|)(n),
+$
+where
+$
+  G(F,X)_n :-= sum_(A : B Sigma_n) G(F,X)(A).
+$
+
+#proof[
+  $B Sigma_n$ is pointed connected. Since $F$ is homotopy finte, $G(F,X)(A)$ is homotopy finite for all $A : B Sigma_n$. Applying the class-formula, and then multiplicativity, we get
+  $
+    |G(F,X)_n|_"htpy" &= |F("Fin"(n)) xx ("Fin"(n) -> X)|_"htpy" * 1/(n!)\
+    & = (|F("Fin"(n))|)/(n!) * |X|^n.
+  $
+]

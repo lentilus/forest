@@ -1,12 +1,16 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Generating Type of a Species],
+  taxon: [Definition],
+)
 
-#taxon[Definition]
-#title[Generating Type of a Species]
-
-For a species of sets $F : "FinSet" ->  "Set"$ we define the generating type at the finite set $X$ by
+For a species of sets types $F : "FinSet" ->  Uu$ we define the generating type at the finite set $X$ by
 $
-  "G"_F (X) :-= sum_(A : "FinSet") F(A) xx (A -> X).
+  "G"(F,X) :-= sum_(A : "FinSet") F(A) xx (A -> X).
+$
+We denote its fiber in $A$ by
+$
+  G(F,X)(A) :-= F(A) xx (A -> X)
 $
 
 [Reference Baez and Dolan : Finite sets and feynmann diagramms]

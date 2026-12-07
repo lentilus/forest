@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Orbit Stabilizer]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Orbit Stabilizer],
+  taxon: [Theorem],
+)
 
 $(tilde(G)_x)_(h G_x) ~= (G *_X x)$
 

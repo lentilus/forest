@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Dense Subset]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dense Subset],
+  taxon: [Definition],
+)
 
 A subset $D sub P$ is _dense_ if every $p in P$ has an #local("002B")[extension] in $D$.
 

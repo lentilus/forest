@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Reference]
-#title[Dirichlet Species and Arithmetic Zeta Functions]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet Species and Arithmetic Zeta Functions],
+  taxon: [Reference],
+)
 
 ```bibtex
 @misc{baez2025dirichletspeciesarithmeticzeta,

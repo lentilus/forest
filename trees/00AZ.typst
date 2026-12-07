@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Observation]
-#title[Stalks are local rings]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Stalks are local rings],
+  taxon: [Observation],
+)
 
 TODO

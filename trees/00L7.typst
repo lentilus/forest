@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Dirichlet Product of dirichlet species is associative]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet Product of dirichlet species is associative],
+  taxon: [Lemma],
+)
 
 TODO

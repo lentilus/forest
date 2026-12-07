@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-// #title[] 
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [],
+  // taxon: [Taxon],
+)
 
 Sei $R$ ein kommutativer Ring mit Eins.
 Sei $a in R$, dann liegt $a$ genau dann in jedem maximalen Ideal, wenn fuer alle $x in R$  $1 - a x$ invertierbar ist.

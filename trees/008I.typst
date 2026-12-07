@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Zariski Spectrum]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Zariski Spectrum],
+  taxon: [Definition],
+)
 
 We can equip the #local("008H")[spectrum] of a ring with a topology.

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[]
-// #title[]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [],
+  // taxon: [],
+)
 
 Sei $R$ ein kommutativer Ring. Sei $N := { x in R | EE n in NN : x^(n) = 0}$ die Menge der Nilpotenten Elemente.
 $N$ ist ein Ideal in $R$.

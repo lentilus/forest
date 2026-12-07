@@ -1,0 +1,20 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Definition],
+  title: [formal power series in HoTT],
+)
+
+Let $R$ be a ring. The ring of formal power series over $R$ has the underlying type
+$
+  "PowSer"(R) :-= (NN -> R).
+$
+For $f,g : "PowSer"(R)$, the addition and multiplication are given by
+$
+  (f + g)(n) &:-= f(n) + g(n),\
+  (f * g)(n) &:-= plus_((k,l,p) : "Sum"(n)) f(k)g(l),
+$
+
+where $"Sum"(n)$ is the finite set
+$
+  sum_(k : NN) sum_(l : NN) (k + l = n).
+$

@@ -1,0 +1,11 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Remark],
+  // title: [Title],
+)
+
+Put here that we recover everything we had constructed for species of sets,
+exponential generating function,
+dirichlet series, etc
+generating type categorifies exponential generating type.
+

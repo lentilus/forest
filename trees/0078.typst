@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Ideal]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Ideal],
+  taxon: [Definition],
+)
 
 Sei $R$ ein #local("0072")[Ring].
 Ein #local("0079")[Unterring]  $U subset.eq R$ heisst

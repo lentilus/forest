@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Defintion]
-#title[Hamiltons Quaternions]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Hamiltons Quaternions],
+  taxon: [Defintion],
+)
 
 TODO: Why did we talk about these???

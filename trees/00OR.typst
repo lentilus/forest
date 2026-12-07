@@ -1,0 +1,16 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Index],
+  title: [Categorifying Power series],
+)
+
+#embed("00OX")[]
+// #embed("00KL")[]
+TODO: Generating function of a species
+// #embed("00O5")[]
+#embed("00KN")[]
+#embed("00KO")[]
+#embed("00O8")[]
+#embed("00OO")[]
+#embed("00MA")[]
+

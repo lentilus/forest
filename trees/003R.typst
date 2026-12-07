@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Automorphismengruppe]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Automorphismengruppe],
+  taxon: [Definition],
+)
 
 Fuer eine gegebene #local("003I")[quadratischen Form] $f$
 ist die Menge der Automorphismen in der #local("003J")[Modulgruppe] $Gamma$ gegeben durch

@@ -1,0 +1,5 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Corollary],
+  title: [Pointed connected types],
+)

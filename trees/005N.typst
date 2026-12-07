@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Set]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Set],
+  taxon: [Definition],
+)
 
 A _set_ is an object in #local("000I")[ZFC] -- thus subject to the ZFC-Axioms.

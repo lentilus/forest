@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Dirichlet product from an action-type point of view]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet product from an action-type point of view],
+  // taxon: [Taxon],
+)
 
 Not yet sure if this is usefull in any way.
 

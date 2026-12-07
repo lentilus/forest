@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Identity type of Dirichlet Product]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Identity type of Dirichlet Product],
+  taxon: [Lemma],
+)
 
 Let $(T,U,e,a,b)$ and $(T',U',e',a',b')$ be terms in the dirichlet product $(F
 *_D G)(S)$ of #local("00DT")[species] $F$ and $G$.

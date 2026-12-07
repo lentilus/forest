@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[TODO]
-#title[Dirichlet series of dirichlet product of species is dirchlet product of dirichlet series]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet series of dirichlet product of species is dirchlet product of dirichlet series],
+  taxon: [TODO],
+)
 
 $
   hat(F *_D G)_S = hat(F)_S *_D hat(G)_S

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[finite polynomial species operation]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [finite polynomial species operation],
+  taxon: [Definition],
+)
 
 A finite polynomial operation $T$ of arity $r$ consists of the following data:
 - a species of shapes $W : "FinSet" -> Uu$

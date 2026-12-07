@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Species of Rectangles]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Species of Rectangles],
+  // taxon: [Taxon],
+)
 
 #embed("00DZ")[]
 #embed("00E0")[]

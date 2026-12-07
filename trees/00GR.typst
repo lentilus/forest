@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Observation]
-#title[Cartesian decompositions and rectangles agree in non-empty case]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Cartesian decompositions and rectangles agree in non-empty case],
+  taxon: [Observation],
+)
 
 In the case where $S: "FinSet"$ is non-empty the type of general cartesian decompositions on $S$ agrees with the type of non-degenerate cartesian decompositions on $S$.
 

@@ -1,15 +1,14 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Type of finite Sets]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Type of finite Sets],
+  taxon: [Definition],
+)
 
 The type of finite sets is
 $
-  "FinSet" :-= sum_(A:Uu) "isFinSet"(A),
+  "FinSet" :-= sum_(A:Uu) "isFinSet"(A).
 $
-
-and the type of sets with cardinality $n$ is
+The type of sets of cardinality $n$ is
 $
   "FinSet"_n :-= sum_(A: Uu) ||A = "Fin"(n)||_(-1).
 $

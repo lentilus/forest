@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Operator der Cauchy-Riemannschen Differenzialgleichungen]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Operator der Cauchy-Riemannschen Differenzialgleichungen],
+  taxon: [Definition],
+)
 
 Der #local("0045")[Differenzialoperator]
 $

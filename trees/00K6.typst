@@ -1,17 +1,16 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Species of Types]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Species of Types],
+  taxon: [Index],
+)
 
 #embed("00MB")[]
 #embed("00ME")[]
-#embed("00GQ")[]
-#embed("00MF")[]
+// #embed("00GQ")[]
+// #embed("00MF")[]
 
 #embed("00MG")[]
 #embed("00MH")[]
-#embed("00ML")[]
 #embed("00MM")[]
 #embed("00MI")[]
 #embed("00MN")[]

@@ -1,12 +1,17 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Dirichlet Species and Dirichlet Types]
-
-#embed("00NG")[]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Part II : Dirichlet series and Dirichlet species],
+  taxon: [Index],
+)
+#embed("00OQ")[]
+#embed("00DV")[]
 #embed("00NH")[]
+#embed("00NG")[]
+#embed("00NF")[]
+#embed("00KB")[]
 
+
+// #embed("00ND")[]
 // #embed("00F6")[]
 // #embed("00F0")[]
 // #embed("00F4")[]

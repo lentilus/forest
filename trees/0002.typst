@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Idea]
-#title[A formal theory is meaningless without context]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [A formal theory is meaningless without context],
+  taxon: [Idea],
+)
 
 Without contextualizing a formal theory with a model,
 it is purely syntactic and carries no semantics.

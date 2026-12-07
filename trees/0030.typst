@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Pell's Equation]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Pell's Equation],
+  taxon: [Definition],
+)
 
 For an #local("0035")[integer] $D$ we call a
 #local("004H")[diophantine equation] of the form $x^2 -D y^2 = 1$

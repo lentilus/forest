@@ -1,6 +1,6 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Example]
-#title[two-colorings]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [two-colorings],
+  taxon: [Example],
+)
 TODO

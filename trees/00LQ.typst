@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Sequential colimits commute with sigma-types]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Sequential colimits commute with sigma-types],
+  taxon: [Lemma],
+)
 
 Let $(A,a)$ be a sequence, let $B : sum_(n : NN) A(n) -> Uu$ be a fibered sequence with maps $b (n,x) : B(n,x) -> B(n+1, a(n,x))$, and let $B_oo : "colim"(A,a) -> Uu$ be the induced family. Then there is an equivalence
 

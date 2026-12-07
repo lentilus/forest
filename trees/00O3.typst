@@ -1,0 +1,14 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // taxon: [Idea],
+  // title: [Title],
+)
+
+Before we begin the categorification of power series, we must give a precise
+definition of a power series in our foundational system to make sure our categorification is honest.
+
+We are working purely algebraically; For us, the ring of formal power series
+over the ring $R$ is just the type of functions $NN -> R$ equipped with the
+convolution product. We will never evaluate power series in the analytic sense.
+However we do define a summand-wise evaluation taking values in the type $NN ->
+R$.

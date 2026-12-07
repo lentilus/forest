@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Example]
-#title[Locally finite type but not finite type]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Locally finite type but not finite type],
+  taxon: [Example],
+)
 
 every open embedding (finite type only if qc)

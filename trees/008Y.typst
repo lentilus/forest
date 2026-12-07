@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Cauchy Product of Species of Types]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Cauchy Product of Species of Types],
+  taxon: [Definition],
+)
 
 Let $F: Uu_1 -> Uu_2$ and $G : Uu_1 -> Uu_3$ be #local("008K")[species of types]. We define the _cauchy product_ of $F$ and $G$ on $X :Uu$ as
 $

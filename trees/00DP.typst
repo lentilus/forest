@@ -1,10 +1,10 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet Product Species],
+  taxon: [Definition],
+)
 
-#taxon[Definition]
-#title[Dirichlet Product Species]
-
-Given #local("00DT")[species] $F,G$ define the dirichlet product by
+Let $F,G : "FinSet" -> Uu$ be species of types. The Dirichlet product of $F$ and $G$ is the species of types $F *D G$ defined by
 $
-  (F *_D G) (S) :-= sum_((T,U,e,!) : "cart-dec"(S)) F(T) xx G(U),
+  (F *_D G) (S) :-= sum_((A,B,e) : "cart-dec"(S)) F(A) xx G(B),
 $

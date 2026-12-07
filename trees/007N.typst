@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Example]
-#title[finite Sets with bijections]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [finite Sets with bijections],
+  taxon: [Example],
+)
 
 It is easy to see that the category of finite sets with bijections as morphisms
 forms a #local("007M")[groupoid].

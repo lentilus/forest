@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Observation]
-#title[Products of Solutions of the Pell Equation]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Products of Solutions of the Pell Equation],
+  taxon: [Observation],
+)
 
 We obtain new solutions by multiplying solutions we have already found.
 

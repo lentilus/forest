@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Defintion]
-#title[aequivalente Loesungen einer binaeren Quadratischen Gleichung]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [aequivalente Loesungen einer binaeren Quadratischen Gleichung],
+  taxon: [Defintion],
+)
 
 Fuer eine gegebene #local("003I")[bineare quadratische Form] $f$ definieren wir fuer die Gleichung
 $

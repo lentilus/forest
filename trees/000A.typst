@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Idea]
-#title[A strict syntax makes understanding theorems easier.]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [A strict syntax makes understanding theorems easier.],
+  taxon: [Idea],
+)
 
 For example something like the following.
 

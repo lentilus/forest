@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Faktorring]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Faktorring],
+  taxon: [Definition],
+)
 
 Sei $I subset.neq R$ ein #local("0078")[Ideal]. Dann ist $R\/I$ mit
 $

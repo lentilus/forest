@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Symmetries of a pointed Type]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Symmetries of a pointed Type],
+  taxon: [Definition],
+)
 
 Given a pointed type $X -= (A,a)$, we define $Omega X :-= (a =_A a)$. We call
 points in $Omega X$ the symmetries of $a : A$.

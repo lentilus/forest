@@ -1,6 +1,6 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Idea]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Idea],
+)
 The idea with the $pi^(hash)$ is that we want to be able to pull back functions from $X$ to $Y$.

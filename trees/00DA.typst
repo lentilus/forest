@@ -1,15 +1,15 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [isFinSet],
+  taxon: [Definition],
+)
 
-#taxon[Definition]
-#title[isFinSet]
-
-A finite set is a type $A : Uu$ that is merely equal to a standard finite set $n$ for some $n$.
+A type $U : A$ is a fintie ste if it is merly equal to a standard finite set $"Fin"(n)$ for some $n : NN$. We write
 $
-  "isFinSet"(A) :-= EE_(n:NN)(A="Fin"(n)).
+  sans("isFinSet")(A) :-= EE_(n:NN)(A=Fin(n)).
 $
 
-Note that $"isFinSet(A)"$ is a proposition.
+The type $sans(isFinSet)(A)$ is a propostion.
 See #link("00D6")[symmetry book] definition 2.24.1 and lemma 2.24.4
 
 

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Type of Rational Numbers]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Type of Rational Numbers],
+  taxon: [Remark],
+)
 
 We assume a field $QQ$ of rational numbers, that is a set with decidable
 equality and comes with an embedding $NN -> QQ$. For a finite set $I$ and $r :

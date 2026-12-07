@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Die Dirichlet-Faltung besitzt ein neutrales Element]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Die Dirichlet-Faltung besitzt ein neutrales Element],
+  taxon: [Theorem],
+)
 
 Das das neutrale Element bezueglich der #local("0016")[Dirichlet-Faltung] ist
 $eta(n) := cases(

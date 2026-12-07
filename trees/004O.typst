@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Fundamental Solution of the Pell Equation]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Fundamental Solution of the Pell Equation],
+  taxon: [Theorem],
+)
 
 The minimum element of the set
 ${xi in ZZ[sqrt(D)] | xi > 1, xi overline(xi) = 1}$ is well-defined.

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Dirichlet Type of Dirichlet Species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet Type of Dirichlet Species],
+  taxon: [Definition],
+)
 
 
 For dirichlet species $(F, Gamma) : "Species"_Uu slash"Grp"$, we define the _dirichlet type_ of $(F, Gamma)$ at a finite set $S$ by

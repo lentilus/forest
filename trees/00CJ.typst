@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Example]
-#title[Morphism of schemes]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Morphism of schemes],
+  taxon: [Example],
+)
 
 Let $X = PP_k^(1)$, $Y = "Spec" k$
 

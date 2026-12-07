@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Remark]
-#title[Type of Species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Type of Species],
+  taxon: [Remark],
+)
 
 The type of species of sets is
 $

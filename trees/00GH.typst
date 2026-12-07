@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[cartesian decomposition]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [cartesian decomposition],
+  taxon: [Definition],
+)
 
 A cartesian decomposition of a finite set $Omega$ is a collection $Ee$ of partitians $Gamma_1, ..., Gamma_l$ of $Omega$ such that
 $

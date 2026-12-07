@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Unabhaengige Ecken / Kanten]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Unabhaengige Ecken / Kanten],
+  taxon: [Definition],
+)
 
 Eine Teilmenge von $V(G)$ oder $E(G)$ heisst unabhaengig, wenn sie keine zwei #local("002P")[benachbarten Elemente] enthaelt.

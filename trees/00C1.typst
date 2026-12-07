@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Example]
-#title[finite type]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [finite type],
+  taxon: [Example],
+)
 - $PP_k^1 -> "Spec" k$ (from earlier)
 - open embeddings that are qc

@@ -1,0 +1,13 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Definition],
+  title: [Species of "being contractible"],
+)
+
+The species $I_D : FinSet ->  Set$ of "being contractible" is given by
+$
+  I_D :-= "is-contr".
+$
+
+Equivalently $I_D (S) ~= (S ~= bb(1))$.
+

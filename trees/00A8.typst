@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Picard-Lindeloef (improved)]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Picard-Lindeloef (improved)],
+  taxon: [Theorem],
+)
 
 Let $Uu subset RR^(n) $ be open, $c > 0$ and $F(-c,c) xx Uu ->  RR^n$ smooth.
 Assume that $v_0 in Uu$.

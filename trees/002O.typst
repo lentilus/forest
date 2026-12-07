@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[benachbarte Ecken in einem Graphen]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [benachbarte Ecken in einem Graphen],
+  taxon: [Definition],
+)
 
 Zwei #local("002L")[Ecken] $v,w in V(G)$ sind benachbart (_adjacent_), gesschrieben $v ~ w$, wenn ${v,w} in E(G)$.
 

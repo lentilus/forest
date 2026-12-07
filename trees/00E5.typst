@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Cartesian Decomposition of fixed shape]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Cartesian Decomposition of fixed shape],
+  // taxon: [Taxon],
+)
 Recall the definition of the cartesian decomposition
 #embed("00DQ")[]
 

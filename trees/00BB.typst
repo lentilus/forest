@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Notes on existing work]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Notes on existing work],
+  // taxon: [Taxon],
+)
 #embed("00BA", open: false)[]
 #embed("008K", open: false)[]

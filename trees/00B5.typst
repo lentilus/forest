@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Reference]
-#title[combinatorics groupoid cardinality and species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [combinatorics groupoid cardinality and species],
+  taxon: [Reference],
+)
 
 ```bibtex
 https://youtu.be/yLtgs7Fz8aw

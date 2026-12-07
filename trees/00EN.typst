@@ -1,9 +1,10 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Groupoid Cardinality],
+  taxon: [Index],
+)
 
-#taxon[Index]
-#title[Groupoid Cardinality]
-
+#embed("00O1")[]
 #embed("00HL")[]
 
 
@@ -12,11 +13,9 @@
 
 #embed("00ES")[]
 #embed("00HV")[]
-#embed("00ER")[]
 #embed("00M9")[]
+#embed("00ER")[]
 #embed("00K5")[]
-
-#embed("00MA")[]
 
 // #embed("00EQ")[]
 // #embed("00I0")[]

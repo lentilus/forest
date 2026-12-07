@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Remark]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Remark],
+)
 
 In the context of groupoid cardinality, the literature calls spaces with
 finitely many connected components $pi_0$-finite spaces.

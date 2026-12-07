@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Division with Remainder]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Division with Remainder],
+  taxon: [Theorem],
+)
 
 For every $a,b in ZZ$ where $b != 0$ there exists a unique pair of numbers
 $r in NN_(0)$ and $q in ZZ$ such that $a = q b + r$ and $0 <= r < |b|$.

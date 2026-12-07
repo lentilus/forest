@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[S_n acts on dirichlet power]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [S_n acts on dirichlet power],
+  taxon: [Lemma],
+)
 
 The symmetric group acts on dirichlet powers by permuting factors.
 

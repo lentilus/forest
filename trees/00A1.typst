@@ -1,6 +1,6 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Observation]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Observation],
+)
 Notice that a flow consists of many #link("009Z")[integral curves].

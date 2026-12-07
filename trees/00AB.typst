@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Terminology]
-#title[Time-dependent smooth vectorfield]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Time-dependent smooth vectorfield],
+  taxon: [Terminology],
+)
 
 A #link("009S")[smooth vectorfield] $X$ on $M xx RR$ (or a suitable open subset) is called time-dependent if
 $

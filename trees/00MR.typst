@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[dirichlet exponent preserves colimit]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [dirichlet exponent preserves colimit],
+  taxon: [Lemma],
+)
 
 Let $(F_n, f_n)$ be a sequence of species with sequential colimit $F_oo :-= "colim"_n F_n$.
 Then

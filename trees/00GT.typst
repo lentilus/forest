@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Dirichlet Convolution]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet Convolution],
+  taxon: [Lemma],
+)
 
 The dirichlet type of a dirichlet product is the hadamard product of the factors dirichlet types.
 Given dirichlet species $(F, Gamma)$ and $(G, Delta)$ we have that

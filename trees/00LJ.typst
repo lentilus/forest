@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Species of finite semisimple commutative rings]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Species of finite semisimple commutative rings],
+  taxon: [Definition],
+)
 
 $
   "is-FinSSCRing" (R) :-= sum_(I : "FinSet") sum_(F : I -> FF) (R ~= (product_(i : "Fin"(n)) F(i)))

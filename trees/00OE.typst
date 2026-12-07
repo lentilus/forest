@@ -1,0 +1,15 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Lemma],
+  title: [Closure properties],
+)
+
+Let $X,Y : Uu$ be $pi_**$-finite types.
+1. $X + Y$ is $pi_**$-finite
+2. $X xx Y$ is $pi_**$-finite
+3. If $B$ is $pi_**$-finite and $P : B -> Uu$ is a family of $pi_**$-finite types, then $sum_(x: B) P(x)$ is $pi_**$-finite.
+
+#proof[
+  TODO. Does this follow from Anel?
+]
+

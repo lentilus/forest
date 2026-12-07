@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Symmetrisized Higher Cartesian decomposition]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Symmetrisized Higher Cartesian decomposition],
+  taxon: [Definition],
+)
 
 For $n : NN$ and $S : "FinSet"$ define
 $

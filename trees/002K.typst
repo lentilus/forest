@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Graphentheorie]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Graphentheorie],
+  taxon: [Index],
+)
 
 #embed("002L")[]
 #embed("002M")[]

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Landau O-Notation]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Landau O-Notation],
+  taxon: [Definition],
+)
 
 Seien $F: M ->  CC, g: M ->  [0,oo)$ zwei beliebige Funktionen. Wenn eine Konstante $C$ existiert, sodass
 $

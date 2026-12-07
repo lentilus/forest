@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Species (Joyal)]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Species (Joyal)],
+  // taxon: [Taxon],
+)
 
 In set theory, a species is a functor from the groupoid-core of the category of finite sets
 to the category of sets. The $"Species"$ is the functor category

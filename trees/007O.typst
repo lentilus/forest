@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Set]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Set],
+  taxon: [Definition],
+)
 
 We can view a _set_ as the groupoid with the sets elements as objects and
 identity morphism only. Essentially a set is the most boring kind of groupoid

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Eulerproduct of Species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Eulerproduct of Species],
+  // taxon: [Taxon],
+)
 
 We try to get around the colimit by doing the following construction.
 For $p$-local species $A_p$ define the eueler product as the pi-type

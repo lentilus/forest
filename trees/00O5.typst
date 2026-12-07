@@ -1,0 +1,10 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Definition],
+  title: [exponential generating function of species],
+)
+
+The exponential generating function of a species $F : "FinSet" -> "Set"$, only taking values in finite sets is
+$
+  |F| := sum_(n=0)^oo (|F("Fin"(n))|)/(n!) x^n.
+$

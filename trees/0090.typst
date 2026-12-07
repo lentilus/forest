@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[neues Ding]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [neues Ding],
+  taxon: [Definition],
+)
 
 hallo ballo schmallo

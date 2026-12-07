@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Ideas for further research]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Ideas for further research],
+  taxon: [Index],
+)
 
 - dirichlet L-function
 - euler characteristic

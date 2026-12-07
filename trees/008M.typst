@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Reference]
-#title[Introduction to Homotopy Type Theory]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Introduction to Homotopy Type Theory],
+  taxon: [Reference],
+)
 
 by Egbert Rijke.

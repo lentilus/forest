@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[small Category]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [small Category],
+  taxon: [Definition],
+)
 
 We call a #local("005K")[category] _small_ if it's #local("005K")[morphisms] fit in a
 #local("005N")[set].

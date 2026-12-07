@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Thesis Draft]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Thesis Draft],
+  // taxon: [Taxon],
+)
 
 #context if target() != "html" {outline()}
 

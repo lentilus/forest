@@ -1,0 +1,7 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Remark],
+  title: [Well-definedness of homotopy cardinality],
+)
+
+The summand $times.big.circle_(k : {1,...,n}) |pi_k (X,x)|^((-1)^k)$ depend only on the connected component $|x|_0 : ||X||_0$. This is by the same argument as in #local("00M9")[Remark 00M9].

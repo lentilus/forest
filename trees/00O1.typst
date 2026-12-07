@@ -1,0 +1,9 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // taxon: [Taxon],
+  title: [Prerequisits],
+)
+
+Before this section we need to introduce
+- homotopy groups
+- truncation

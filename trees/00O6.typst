@@ -1,0 +1,11 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Definition],
+  title: [evaluation of formal power series],
+)
+
+Let $R$ be a ring. Let $f : "PowSer"(R)$ be a formal power series. Let $x : R$.
+The evalutation $"ev"_f (x) : NN -> R$ is defined by
+$
+  "ev"_f (x) (n) :-= f(n) * x^n
+$

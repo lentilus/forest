@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Remark]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Remark],
+)
 
 Baez defines a _dirichlet species_ to be one for which the the formal dirichlet series is well definied and converges to a real number.
 Our categorified setting can associate a dirichlet-type to a species, precisely when there is a morphism to Grp, which justifies calling these species dirichlet species.

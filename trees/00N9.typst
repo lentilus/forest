@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Example]
-#title[Dirichlet convolution from lifting lemma]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet convolution from lifting lemma],
+  taxon: [Example],
+)
 
 We can apply the #local("00N3")[lifting lemma] to the #local("00N7")[dirichlet product as a polynomial operation]. For families $X,Y$
 $

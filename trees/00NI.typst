@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Introduction]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Introduction],
+  taxon: [Index],
+)
 
 A species of structures in its set theory formulation due to Joyal [Joyal] is a functor from the groupoid core of finite sets to sets. In other words, a species $F$, is a rule that assigns to every finite set $A$ a set $F(A)$ of $F$-structures on $A$, in a way that is functorial in bijections. The exponential generating function
 $

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Subcategory]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Subcategory],
+  taxon: [Definition],
+)
 
 A _subcategory_ $D$ of a a #local("005K")[category]  $C$ is definded by
 restricting to a subcollection of objects and subcollection of morphisms

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Infinite Groups have infinitely many Subgroups]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Infinite Groups have infinitely many Subgroups],
+  // taxon: [Taxon],
+)
 
 + *Lemma*. Zyklische Gruppen $<<g>>$ mit unendlich vielen Elementen haben
   unendlich viele Untergruppen, denn fuer jedes $l in NN$ ist ${g^(l k) | k in ZZ}$ eine andere Untergruppe.

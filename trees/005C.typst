@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Defintion]
-#title[Euler's Totient Function]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Euler's Totient Function],
+  taxon: [Defintion],
+)
 
 Euler's totient function $phi$ is defined by
 $phi(q) := \#(ZZ\/q ZZ) = \#{a : 1 <= a < q, gcd(a,q) =1}$.

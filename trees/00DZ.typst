@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[FinSet is closed under cartesian products]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [FinSet is closed under cartesian products],
+  // taxon: [Taxon],
+)
 
 FinSet is closed under cartesian products.
 #proof[

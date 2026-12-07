@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Remark]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Remark],
+)
 - on finiteness conditions of groupoid cardinality
 - connection to homotopy cardinality / euler characteristic (week 147)
 - our 1-truncated case should agree with higher homotopy cardinality

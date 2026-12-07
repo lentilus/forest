@@ -1,9 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Species are functorial]
-
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Species are functorial],
+  taxon: [Lemma],
+)
 Species act on paths in $"FinSet"$ The action on paths gives a dependent function
 $
 "ap"_F : product_(A, B : "FinSet")  (A = B) -> (F(A) = F(B)),

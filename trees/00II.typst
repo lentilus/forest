@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[higher Rectangles]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [higher Rectangles],
+  taxon: [Definition],
+)
 
 $
   "n-Rectangle"(S) :-= ...

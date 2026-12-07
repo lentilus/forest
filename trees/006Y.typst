@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  // taxon: [Taxon],
+)
 
 Sei $G$ eine endliche Gruppe mit $n$ Elementen. Dann wird $hash "Aut"(G)$ von $(n-1)!$ geteilt.
 

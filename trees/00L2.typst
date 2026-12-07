@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Remark],
+)
 
-#taxon[Remark]
-// #title[Title]
-
-We can think of the type of cartesian decompositions of a set $S$ as the categorification of the set of divisors of the number $|S|$.
+The type $"cart-dec"(S)$ categorifies the set of divisors of the integer $|S|$. TOOD

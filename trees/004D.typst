@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Anteil quadratfreier Zahlen]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Anteil quadratfreier Zahlen],
+  taxon: [Theorem],
+)
 
 $
   lim_(N -> oo) 1/N sum_(n <= N) mu(n)^(2)  =  1/zeta(2) = 6/pi^2.

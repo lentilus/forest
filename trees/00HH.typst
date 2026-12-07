@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Remark]
-#title[Orbit Stabilizer (Cardinalities)]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Orbit Stabilizer (Cardinalities)],
+  taxon: [Remark],
+)
 
 #local("00ID")[TODO].
 Using the orbit stabilizer theorem in its above form, using

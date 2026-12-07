@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-// #title[Notation]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Notation],
+  taxon: [Lemma],
+)
 Let $X$ be a $pi_1$-finite 1-type, let $x:X$ be a point and let $"Aut"_X (x)$ be its finite #link("00H6")[automorphism group]. Then the cardinality of $"Aut"_X (x)$depends only on the #local("00H5")[connected component] $|x|_0$.
 
 #proof[

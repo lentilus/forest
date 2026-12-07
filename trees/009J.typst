@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Tangent space to a point of a manifold]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Tangent space to a point of a manifold],
+  taxon: [Definition],
+)
 
 For a #local("009D")[smooth manifold] $M$ with atlas $A$ we define the _tangent space_ to the point $x$ in $M$ to be the following set of equivalence classes
 

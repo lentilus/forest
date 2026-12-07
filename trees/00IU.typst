@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Class Formula for Homotopy Cardinality]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Class Formula for Homotopy Cardinality],
+  taxon: [Lemma],
+)
 
 #local("00ID")[TODO]

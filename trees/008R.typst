@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Species of Types are extensional]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Species of Types are extensional],
+  // taxon: [Taxon],
+)
 
 The identity type of species is equivalent to the #link("008S")[type of equivalences] between them.
 This is immediate by #link("008T")[function extensionality]

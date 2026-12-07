@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Arithmetische Funktionen]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Arithmetische Funktionen],
+  taxon: [Index],
+)
 
 #embed("0014")[]
 #embed("0015")[]

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Holomorphe Funktionen bilden einen Ring]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Holomorphe Funktionen bilden einen Ring],
+  taxon: [Theorem],
+)
 
 Die Menge der Funktionen, die auf einer offenenen Mengen $U$ #local("000V")[holomorph] sind, bilden einen #local("0072")[Ring]. Wir bezeichnen ihn mit $Oo(U)$
 

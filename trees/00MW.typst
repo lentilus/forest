@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Morphism of drichlet species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Morphism of drichlet species],
+  taxon: [Definition],
+)
 
 The type of morphisms of dirichlet species $(F, Gamma), (G, Delta) : "Species"_Uu slash"Grp"$ is
 $

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Corollary]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Corollary],
+)
 Let $a,b,c in NN$ with the #local("0010")[gcd] of $a$ and $b$ equal to 1, and $a | b c$. Then $a | c$.
 
 #proof[

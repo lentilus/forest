@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Course]
-#title[Surreale Zahlen - Eine Welt der Exoten]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Surreale Zahlen - Eine Welt der Exoten],
+  taxon: [Course],
+)
 
 Surreal numbers thing
 ---------------------

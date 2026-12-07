@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Homotopy Cardinality of Fibration]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Homotopy Cardinality of Fibration],
+  taxon: [Lemma],
+)
 
 #local("00ID")[TODO]

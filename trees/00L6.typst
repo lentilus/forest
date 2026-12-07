@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Dirichlet product of dirichlet species is unital]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet product of dirichlet species is unital],
+  taxon: [Lemma],
+)
 
 The dirichlet product of dirichlet species has a unit.
 

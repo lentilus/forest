@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Observation]
-#title[Rectangles and cartesian decompositions disagree on empty type]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Rectangles and cartesian decompositions disagree on empty type],
+  taxon: [Observation],
+)
 
 The type of rectangles and the type of cartesiand decompositions disagree on the empty type.
 

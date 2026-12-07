@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Hallo test baum]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Hallo test baum],
+  // taxon: [Taxon],
+)
 
 #local("004S")[abc]

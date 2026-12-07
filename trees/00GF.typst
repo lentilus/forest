@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Reference]
-#title[On the arithmetic product of combinatorial species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [On the arithmetic product of combinatorial species],
+  taxon: [Reference],
+)
 
 ```
 arXiv:math/0503436v2

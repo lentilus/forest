@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Coprime]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Coprime],
+  taxon: [Definition],
+)
 
 Two #local("001J")[natural numbers] are called _coprime_ if their
 #local("0010")[greatest common divisor] is 1.

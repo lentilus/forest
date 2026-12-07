@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Harmonische Funktion]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Harmonische Funktion],
+  taxon: [Definition],
+)
 
 Eine Funktion $f$ heist _harmonisch_ falls $f$
 $

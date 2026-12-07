@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Canonical topology on set with atlas]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Canonical topology on set with atlas],
+  taxon: [Definition],
+)
 
 There is a canonical topology on every set with a #local("0096")[manifold atlas] given as follows. The open sets are simply the domains of charts.
 

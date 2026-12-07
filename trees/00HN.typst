@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Testfile]
-#title[Testing new lib]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Testing new lib],
+  taxon: [Testfile],
+)
 
 This file has title "Testing new lib" and taxon "Testfile"
 

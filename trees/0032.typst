@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Dirichlet-Reihe]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet-Reihe],
+  taxon: [Definition],
+)
 
 Sei $f: NN ->  CC$ eine #local("0014")[arithmetische Funktion].
 Wir definieren die _Dirichlet-Reihe_ zu $f$  als

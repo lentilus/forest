@@ -1,0 +1,7 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // taxon: [Taxon],
+  // title: [Title],
+)
+
+Equipped with groupoid cardinality we can not only define the exponential generating function for any homootpy finite species, we can also categorify the evaluation of the generating function itself.

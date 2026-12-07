@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[homotopy finite]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [homotopy finite],
+  taxon: [Definition],
+)
 
 A type $X$ is called $pi_(**)$ finite if it is $n$-truncated for some $n$ and
 all homotopy groups $pi_0 (X), pi_1 (X, x), ...$ are finite.

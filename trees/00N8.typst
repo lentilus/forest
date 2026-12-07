@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[The lift of a polynomial species operation]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [The lift of a polynomial species operation],
+  taxon: [Definition],
+)
 
 Let $(F_1, Gamma_1), ..., (F_r, Gamma_r)$ be dirichlet species. We construct a morphism
 $

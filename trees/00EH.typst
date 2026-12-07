@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Transport ignores constant components]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Transport ignores constant components],
+  taxon: [Lemma],
+)
 
 For path in the identity type of #link("00DQ")[cartesian decompositions] $p -= (r,s,t) : (T,U,e) =_"cart-dec"(S) (T',U',e')$ and any $(a,b) : F(T) xx G(U)$, we have
 $

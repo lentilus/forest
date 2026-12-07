@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Quasiseparated morphisms are reasonable]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Quasiseparated morphisms are reasonable],
+  // taxon: [Taxon],
+)
 
 Is this true?

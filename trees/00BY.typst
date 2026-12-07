@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Example]
-#title[integral but not finite]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [integral but not finite],
+  taxon: [Example],
+)
 
 $
   "Spec"(Q) -> "Spec" (overline(Q))

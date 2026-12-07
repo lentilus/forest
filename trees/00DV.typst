@@ -1,66 +1,31 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Dirichlet Product of Species]
-
-*The Dirichlet Product of species*
-  - Idea Dirichlet Product
-    Should be to dirichlet type what cauchy product is to generating functions,
-    Informal definition dirichlet product
-  - We will first translate the definition that Baez uses, which was originally proposed by maia and mendez, however we will see that a small modification of this definition is better behaved with our notion of dirichlet type
-  - Definition species of rectangles
-  - surjective cartesian decomposition
-  - Thm Rect(S) ~= surj-cart-dec(S)
-  - Definition Cartesian decomposition
-  - Definition Dirichlet Product
-  - Thm is symmetric monoidal
-    - has unit
-    - commutative
-    - associative
-  - Dirichlet Type for F \*D G
-  - Thm "is equivalent to product of dirichlet types"
-  - Remark: This is categorified version of ...., but not expressing this as equality of cardinalities, we did not need tameness not that the species vanish on the empty set.
-
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet Product of Species],
+  taxon: [Index],
+)
 
 #embed("00I3")[]
-
-#embed("00E0")[]
 
 // cartesian decomposition
 #embed("00GQ")[]
 #embed("00L2")[]
+#embed("00ML")[]
 #embed("00DY")[]
 #embed("00I6")[]
 
-
-#embed("00EL")[]
 #embed("00DP")[]
-#embed("00L3")[]
 #embed("00EJ")[]
+#embed("00L3")[]
 
-
+#embed("00OS")[]
 #embed("00E3")[]
-#embed("00E8")[]
 #embed("00E9")[]
-#embed("00EI")[]
+#embed("00E8")[]
 
+#embed("00OU")[]
 
-#embed("00L4")[]
-
-#embed("00L5")[]
-#embed("00L6")[]
-#embed("00L7")[]
-#embed("00L8")[]
-
-Here define the dirichlet product of dirichlet species "manually" via the external product of groups.
-We want to treat this more generally:
-
-
-
-#embed("00L9")[]
-#embed("00GT")[]
-#embed("00LA")[]
+// #embed("00EI")[]
+// #embed("00E0")[]
 // #embed("00FC")[]
 
 /*

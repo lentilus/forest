@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Idea]
-//#title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Idea],
+)
 
 We consider the action groupoid of the symmetric group acting of F(n).
 This should give rise to the generating function of species quite naturally.

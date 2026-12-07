@@ -1,7 +1,10 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Species of Groups],
+  taxon: [Example],
+)
 
-#taxon[Example]
-#title[Species of Groups]
-
-TODO
+The species of groups is defined by
+$
+  sans(Grp)(S) :-= sum_(G : sans("Group")) (U G ~= S)
+$

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Idea]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Idea],
+)
 
 - Species of sets assigns to each finite set a set, but some objects we care about (notably cartesian decompositions) are not sets
 - they carry higher structure (higher automorphisms)

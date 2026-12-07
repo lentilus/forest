@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Groupoid cardinality for some 1-types]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Groupoid cardinality for some 1-types],
+  // taxon: [Taxon],
+)
 
 oo-groupoids are model for types in HoTT. We would like to take the groupoid cardinality of types of the form
 $

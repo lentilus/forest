@@ -1,13 +1,12 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Remark],
+)
 
-#taxon[Remark]
-// #title[Title]
-
-The generating type automatically inherits the correct symmetries from $"FinSet"$ and we get
+Notice that the generating type splits as
 
 $
-  sum_(A : "FinSet") F(A) xx (A -> X) &~= sum_(n : NN) sum_(A : B Sigma_n) F(A) xx (A -> X)\
-  &-= sum_(n : NN) F("Fin"(n)) xx ("Fin"(n) -> X) slash.double Sigma_n
+  G(F,X) -= sum_(A : "FinSet") G(F,X)(A) ~= sum_(n : NN) sum_(A : B Sigma_n )G(F,X)(A)
 $
 

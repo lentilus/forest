@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  // taxon: [Taxon],
+)
 
 + Sei $G$ eine Gruppe mit Untergruppen $H_1, H_2$. Dann ist $H_1 uu H_2$ eine Untergruppe von $G$, genau dann wenn $H_1 subset.eq H_2$, oder $H_2 subset.eq H_1$.
 

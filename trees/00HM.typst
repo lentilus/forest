@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Idea]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Idea],
+)
 
 Dirichlet types categorify the concept of dirichlet series. Baez explains in his blog in week xxxx what we should do in the special case where the species at hand is the #local("00EC")[zeta species] $Z_X$. We extend this idea to any species $F$, where an $F$-structure $y$ on a finite set $A$ carries a group-structure $Gamma (A, y)$ in a natural way. This motivates the definition of a $Gamma$-dirichlet type.
 Taking #local("007P")[groupoid cardinalities] of connected components of the dirichlet type recovers the dirichlet series of a species as defined in #local("00DU")[Dirichlet Species and Arithmetic Zeta Functions]. 

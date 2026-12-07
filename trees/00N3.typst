@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Lifting Lemma]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Lifting Lemma],
+  taxon: [Theorem],
+)
 
 Let $T$ be a finite polynomial operation on species. For dirichlet species
 $(F_1, Gamma_1), ..., (F_r, Gamma_r)$ and $S : "FinSet"$, there is an equivalence

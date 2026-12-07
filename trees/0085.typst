@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Example]
-#title[not so tame species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [not so tame species],
+  taxon: [Example],
+)
 
 For a finite set $n$ define $F(n)$ as the set of all real valued funcitons with domain $n$.

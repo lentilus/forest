@@ -1,12 +1,14 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Part I : Species and generating functions],
+  taxon: [Index],
+)
 
-#taxon[Index]
-#title[Species and Cardinality]
-
-#embed("00D9")[]
-#embed("00EN")[]
-#embed("00K6")[]
-#embed("00K7")[]
+#embed("00OV")[]
 #embed("00MU")[]
+#embed("00D9")[]
+#embed("00K6")[]
+// #embed("00EN")[]
+#embed("00K7")[]
+#embed("00OR")[]
 

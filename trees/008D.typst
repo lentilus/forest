@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Schemes]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Schemes],
+  // taxon: [Taxon],
+)
 
 #embed("008F")[]
 #embed("008H")[]

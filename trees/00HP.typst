@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Test]
-#title[Second Embedding]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Second Embedding],
+  taxon: [Test],
+)
 
 
 This file has title "First Embedding" and taxon "Test".

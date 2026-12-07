@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Observation]
-#title[Groupoid Cardinality agrees with set cardinality]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Groupoid Cardinality agrees with set cardinality],
+  taxon: [Observation],
+)
 
 Let $X : "1-Type"$. If $X$ is a finite set, then its groupoid cardinality is well-defined and agrees with the usual cardinality of finite sets.
 

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Riemannsche Zetafunktion]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Riemannsche Zetafunktion],
+  taxon: [Definition],
+)
 
 Die Riemannsche Zetafunktion ist definiert als
 $

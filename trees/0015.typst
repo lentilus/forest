@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[multiplikative arithmetische Funktion]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [multiplikative arithmetische Funktion],
+  taxon: [Definition],
+)
 Eine #local("0014")[arithmetische Funktion] $f$ heisst multiplikativ, wenn
 $
   f(u v) =  f(u) f(v) .. AA u, v in NN "mit" gcd(u,v) = 1.

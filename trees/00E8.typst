@@ -1,14 +1,20 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Commutativity Dirichlet Product],
+  taxon: [Lemma],
+)
 
-#taxon[Lemma]
-#title[Commutativity Dirichlet Product]
-
-Given #link("00DT")[species on FinSet] $F$ and $G$ we have that
+Let $F,G$ be species of types. Then
 $
-  F *_D G = G *_D F
+  F *_D G ~ G *_D F
 $
 
 #proof[
-  #local("00ID")[TODO] : just rearranging things
+  Let $S : "FinSet"$. Let $beta_(A,B) : B xx A ~= A xx B$ be the symmetry of the cartesian product. Define
+  $
+    sigma_S : (F *_D G)(S) -> (G *_D F) (S),\
+    (A,B,e,x,y) |-> (B,A,e @ beta_(A,B), y,x)
+  $
+
+  Since $beta_(A,B)$ and $beta_(B,A)$ are mutually inerse, $sigma_S$ is an equivalence with the inverse given by the same construction with $beta_(B,A)$
 ]

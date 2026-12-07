@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Thoughts on another definition for the dirichlet type]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Thoughts on another definition for the dirichlet type],
+  // taxon: [Taxon],
+)
 
 Update: The following definition is much closer to what Baez describes in week300
 

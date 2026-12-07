@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Inverse isomorphisms are unique]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Inverse isomorphisms are unique],
+  taxon: [Lemma],
+)
 
 the #local("0066")[left inverse] and #local("0067")[right inverse] to a common
 #local("005K")[morphism] coincide.

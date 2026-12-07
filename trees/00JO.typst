@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  // taxon: [Taxon],
+)
 
 There is another way to think about species, that is sometimes usefull. We will make precise in the following paragraphs, that a species can equivalently be thought of as a type-family of sets each equipped with an action of the symmetric group.
 

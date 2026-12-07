@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Univalent Group Theory]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Univalent Group Theory],
+  taxon: [Index],
+)
 
 #embed("00HJ")[]
 #embed("00GY")[]

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Binaere quadratische Formen]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Binaere quadratische Formen],
+  taxon: [Index],
+)
 
 #embed("003G")[]
 #embed("003H")[Diskriminante]

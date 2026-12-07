@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Remark]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Remark],
+)
 
 Since $"is-surj"$ is a proposition, the identity type of non-degenerate cartesian decompostions is the same as the identity type of the inclusions into general cartesian decomposions.
 

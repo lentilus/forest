@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Symmetric Group]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Symmetric Group],
+  taxon: [Definition],
+)
 Observation that $"Fin"_n$ is pointed connected, then symmetric group
 $
   Sigma_n :-= underline(Omega)("FinSet"_n, [n])

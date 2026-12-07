@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[$RR^(2)\\QQ^(2)$ is Pathconnected]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [$RR^(2)\\QQ^(2)$ is Pathconnected],
+  taxon: [Theorem],
+)
 
 TODO

@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Euklidischer Hilfsatz]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Euklidischer Hilfsatz],
+  taxon: [Theorem],
+)
 
 

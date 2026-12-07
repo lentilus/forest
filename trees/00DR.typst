@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  // taxon: [Taxon],
+)
 For $n: NN$ and $S : B S_n$, the transported Dirichlet product is
 $
   (F *_D G)(n,S) = Sigma (a,b : NN, A: B S_a, B : B S_b, e:A xx B ~= S), F(a,A) xx G(b,B),

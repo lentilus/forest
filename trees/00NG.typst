@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[groups and the species of groups]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [groups and the species of groups],
+  taxon: [Index],
+)
 
 #embed("00N4")[]
 #embed("00N5")[]

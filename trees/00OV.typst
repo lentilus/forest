@@ -1,0 +1,20 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // taxon: [Taxon],
+  // title: [Title],
+)
+
+Part I develops the categorification of ordinary power series using species. We
+begin with a purely algebraic definition of a formal power series in the
+language of HoTT, pinning down the object we are then going to categorify.
+In section XXX, we then introduce species of sets, and their natural
+generalization, species of types.
+To each species of types there is an associated generating type, which
+categorifies the evaluation of formal power series. By computing so-called
+homotopy-cardinalities, introduced in section XXX, we restore the
+evaluation of ordinary power series.
+Though some constructions presented here had not been treated in HoTT before,
+the overall ideas of Part I are well-known. This section should therefore be
+understood as a warmup to the categorification of dirichlet series developed in Part
+II.
+

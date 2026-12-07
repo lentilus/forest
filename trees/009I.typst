@@ -1,6 +1,6 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Product of two manifolds]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Product of two manifolds],
+  taxon: [Definition],
+)
 TODO

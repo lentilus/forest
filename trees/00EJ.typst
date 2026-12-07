@@ -1,9 +1,24 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Identity type of dirichlet product],
+  taxon: [Lemma],
+)
 
-#taxon[Lemma]
-#title[Identity type of dirichlet product with FTIT]
+Let $F,G$ be species of types. Let $S : "FinSet"$ be a finite set.
+Let $(d,x,y), (d',x',y'): (F *_D G)(S)$,
+where $d -= (A,B,e)$ and $d' -= (A',B',e')$.
 
+There is an equivalence
+$
+((d,x,y) = (d',x',y')) ~= sum_((f,g,alpha) : "Eq"(d,d')) (tr_F (tilde(f),x) = x') xx (tr_G (tilde(g), y) = y'),
+$
+where $"Eq"(d,d')$ is the characterization of the identity type of cartesian decompositions, and $tilde(f) : A = A', tilde(g) : B = B'$ are the paths induced by univalence.
+
+#proof[
+  This is the identity type of a $Sigma$-type applied to $(F *_D G)(S) = sum_(d : "cart-dec"(S)) F(A) xx G(B)$, combined with the characterization of the identity type of cartesian decompositions.
+]
+
+/*
 We present an alternative proof of the characterization of the identity type of the dirichlet product using the #local("00EK")[fundamental theorem of identity types].
 
 Let $(T,U,e,a,b)$ and $(T',U',e',a',b')$ be terms in the #local("00DP")[dirichlet product] $(F
@@ -17,3 +32,4 @@ $
 #proof[
   See folder. #local("00ID")[TODO]
 ]
+*/

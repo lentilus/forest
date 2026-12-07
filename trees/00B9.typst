@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[]
-#title[References on Species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [References on Species],
+  // taxon: [],
+)
 - #embed("00DU")[]
 - #embed("00G5")[]
 - #embed("00G8")[]

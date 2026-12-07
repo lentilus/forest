@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Greatest common Divisor]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Greatest common Divisor],
+  taxon: [Definition],
+)
 
 Let $a,b$ be integers.
 If $a$ and $b$ are not both $0$, then the set of common #local("001V")[divisors]

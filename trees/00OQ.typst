@@ -1,0 +1,9 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Index],
+  title: [Formal dirichlet series in HoTT],
+)
+#embed("00O7")[]
+#embed("00O9")[]
+#embed("00OA")[]
+#embed("00OB")[]

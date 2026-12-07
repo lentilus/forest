@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Quotient Rings]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Quotient Rings],
+  taxon: [Index],
+)
 
 #embed("0058")[]
 #embed("0059")[]

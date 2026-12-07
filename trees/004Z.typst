@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Euclid]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Euclid],
+  taxon: [Theorem],
+)
 
 The #local("000Y")[euclidean algorithm] computes the #local("0010")[greatest common divisor].
 

@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Value of a function]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Value of a function],
+  taxon: [Definition],
+)
 
 TODO: value of section s is the residue class of the germ of s in the residue field.

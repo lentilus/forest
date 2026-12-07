@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Jede natuerliche Zahl hat eine gerade Anzahl quadratfreier Teiler.]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Jede natuerliche Zahl hat eine gerade Anzahl quadratfreier Teiler.],
+  taxon: [Theorem],
+)
 
 Jede natuerliche Zahl hat eine gerade Anzahl #local("001X")[quadratfreier] #local("001V")[Teiler].
 

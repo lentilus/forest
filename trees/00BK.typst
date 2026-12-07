@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Hierachy of notions of finiteness]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Hierachy of notions of finiteness],
+  // taxon: [Taxon],
+)
 
 $
   "affine" supset "integral" supset "finite = integral + finite type" subset "finite type" subset "locally finite type"

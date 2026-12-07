@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Construction]
-#title[Eulerproduct of Species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Eulerproduct of Species],
+  taxon: [Construction],
+)
 
 Fix an enumberation of primes $p_\- : NN -> PP$.
 Define $P_n :-= {p_0, ..., p_(n-1)}$.

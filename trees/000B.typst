@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Ideas]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Ideas],
+  taxon: [Index],
+)
 
 #embed("0002")[Idea = A formal theory is meaningless without context]
 

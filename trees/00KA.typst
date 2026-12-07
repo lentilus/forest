@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Dirichlet Exponent]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet Exponent],
+  taxon: [Index],
+)
 
 *Dirichlet Exponentiation*
   - Idea: TODO

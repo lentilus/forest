@@ -1,12 +1,12 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Idea],
+)
 
-#taxon[Idea]
-// #title[Title]
-
+The dirichlet product is the dirichlet series analogue of cauchy product for generating function.
 A cartesian decomposition on a finite set $S$ with cardinality $s$ categorifies the idea of a factoring $s$ as a product of two numbers.
 
 
-There are competing implementations of this idea that disagree on what to do with the empty type
-- general cartesian decomposition
-- non-degenerate = rectangles
+TODO: change example in section on stuff types to chauhcy product. Then say here: rember how cauchy poduct arose as a stuff type from the map (A,B) mapsto A + B.
+Well if we consider (A,B) mapsto A times B, we get a different product, called arithmetic or dirichlet product. Reference to maya-mendez.

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Analysis on Manifolds]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Analysis on Manifolds],
+  // taxon: [Taxon],
+)
 
 // (3) Manifolds
 #embed("0095")[]

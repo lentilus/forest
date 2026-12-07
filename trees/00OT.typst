@@ -1,0 +1,6 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // taxon: [Taxon],
+  // title: [Title],
+)
+#context if target() != "html" {outline()}

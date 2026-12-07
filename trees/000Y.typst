@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Euclidean Algorithm]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Euclidean Algorithm],
+  taxon: [Theorem],
+)
 
 The _euclidean algorithm_ starts with two #local("0035")[integers] $a$ and $b$
 and performs successive #local("004Y")[division with remainder] until it is

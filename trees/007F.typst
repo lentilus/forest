@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[]
-// #title[]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [],
+  // taxon: [],
+)
 
 + Sei $R$ ein kommutativer Ring mit Eins und $f in R[[X]]$.
   Es ist $f in R[[X]]$ eine Einheit genau dann, wenn  $a_0 in R$ eine Einheit ist.

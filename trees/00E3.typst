@@ -1,9 +1,33 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Unit Law Dirichlet Product],
+  taxon: [Lemma],
+)
+Let $F : Uu ->  FinSet$ be a species.
+Let $I_D : "Species"$ be the species of "being contractible". Then
+$
+  F *_D I_D ~ F.
+$
 
-#taxon[Lemma]
-#title[Unit Law Dirichlet Product]
+#proof[
+  For $S : FinSet$ we have
+  $
+    (F *_D I_D)(S) ~= sum_(A,B : "FinSet") sum_(e : A xx B ~= S) F(A) xx (B ~= bb(1)).
+  $
 
+  By univalence, the type $sum_(B : "FinSet") (B ~= bb(1))$ is contractible with center $(bb(1), "id")$. Hence $(F *_D I_D)(S)$ is equivalent to 
+  $
+    sum_(A : FinSet) sum_(e : A xx bb(1) ~= S) F(A).
+  $
+
+  The type $sum_(A : FinSet) (A xx bb(1) ~= S)$ is contractible with center $(S, rho_S)$,
+  where $rho_S : S xx bb(1) ~= S$ is the right unit equivalence. Therefore
+  $
+    sum_(A : FinSet) sum_(e : A xx bb(1) ~= S) F(A) ~= F(S).
+  $
+]
+
+/*
 Define $I : "FinSet" -> "Set"$ by 
 $
   I(S) :-= (S ~= bb(1)_"FinSet")
@@ -111,3 +135,4 @@ and showing it has contractible fibers.
   It only reamains to construct $h$.
   #local("00ID")[TODO] : copy from Notebook II
 ]
+*/

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Contractible means more than connected]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Contractible means more than connected],
+  // taxon: [Taxon],
+)
 
 - Define contractible
 - Define connected

@@ -1,10 +1,10 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Remark],
+  title: [Paths in Species],
+)
 
-#taxon[Paths in Species]
-// #title[Title]
-
-By #local("008T.typst")[function extensionality], a path between species $F, G : "Species"$ is exactly a homotopy between them. In other words
+By #local("008T.typst")[function extensionality], a path $p : F = G$ between species $F, G : "Species"$ is exactly a homotopy between them. In other words,
 $
   (F = G) ~= product_(A : "FinSet") (F(A) = G(A))
 $

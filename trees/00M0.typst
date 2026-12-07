@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Finite fields as sequential colimit]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Finite fields as sequential colimit],
+  taxon: [Lemma],
+)
 
 Let $p_\- : NN -> PP$ be the increasing enumeration of primes.
 Define maps

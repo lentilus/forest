@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Equality and Identity types]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Equality and Identity types],
+  // taxon: [Taxon],
+)
 
 A distinguishing feature of MLTT is the introduction of intentional equality in
 addition to the strict syntactic definitional equality. This way we can use

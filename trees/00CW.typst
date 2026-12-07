@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Models of HoTT]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Models of HoTT],
+  // taxon: [Taxon],
+)
 
 there are *lots* of categorical models of dependent types
 - Categorical models with families: CwF

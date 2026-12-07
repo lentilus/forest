@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Example]
-#title[Affine but not integral]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Affine but not integral],
+  taxon: [Example],
+)
 
 $
   "Spec" (k[t]) -> "Spec" k

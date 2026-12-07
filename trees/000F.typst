@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Jacobi Symbol]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Jacobi Symbol],
+  taxon: [Definition],
+)
 
 Sei $n >= 3$ ungerade, mit Primfaktorzerlegung $n = q_1 * ... * q_(s)$.
 

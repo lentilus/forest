@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Observation]
-#title[Totient of primes]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Totient of primes],
+  taxon: [Observation],
+)
 If $p$ is #local("0034")[prime] then $phi(p) = p-1$.
 
 #proof[

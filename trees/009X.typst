@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Example]
-#title[Trivial Tanent bundles]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Trivial Tanent bundles],
+  taxon: [Example],
+)
 
 TODO: $S^(n)$ for odd n.

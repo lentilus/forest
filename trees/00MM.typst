@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Observation]
-#title[Stuff type of groups]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Stuff type of groups],
+  taxon: [Observation],
+)
 
 Another structure that is quite natural as a stuff type is the stuff type  of groups, which is simply given by
 $

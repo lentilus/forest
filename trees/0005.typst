@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Elementary Number Theory]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Elementary Number Theory],
+  taxon: [Index],
+)
 
 These are my notes on the Göttingen summer 2025 _Elementary Number Theory_
 lecture by _Prof. Dr. Jörg Bruedern_.

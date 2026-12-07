@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Remark]
-#title[Comparison to classical species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Comparison to classical species],
+  taxon: [Remark],
+)
 
 Univalence means $"FinSet"$ has the correct paths, bijections.
 And by univalence the action on paths gives paths in $"Set"$, so equivalences in $"Set"$, just like in classical species.

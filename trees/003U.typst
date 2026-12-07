@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-// #title[$QQ[sqrt(D)]$ - $QQ$ adjungiert $sqrt(D)$]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [$QQ[sqrt(D)]$ - $QQ$ adjungiert $sqrt(D)$],
+  taxon: [Definition],
+)
 
 Fuer eine gegebene #local("003H")[Diskriminante] $D$ notieren wir
 $

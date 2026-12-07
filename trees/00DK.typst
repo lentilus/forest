@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[Identity type of the total space]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Identity type of the total space],
+  // taxon: [Taxon],
+)
 
 As a Sigma-Type, the identity type of the total space is given by
 $

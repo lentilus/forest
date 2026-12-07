@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[$sum_(d|n) mu(d) f(d) = product _(p|n) (1 - f(p))$]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [$sum_(d|n) mu(d) f(d) = product _(p|n) (1 - f(p))$],
+  taxon: [Theorem],
+)
 Sei $mu$ die #local("001O")[Moebius-Funktion].
 
 $

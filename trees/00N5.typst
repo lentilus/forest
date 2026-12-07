@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Identity type of Grp(A)]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Identity type of Grp(A)],
+  taxon: [Lemma],
+)
 
 TODO

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-#title[X([n]) is an S_n-set]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [X([n]) is an S_n-set],
+  // taxon: [Taxon],
+)
 
 Given a path $p: S=T$ in $B S_n$, any type family $X : B S_n -> "Set"$ gives a transport map
 $

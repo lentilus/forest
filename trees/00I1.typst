@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Groupoid Cardinality of Sigma-Types]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Groupoid Cardinality of Sigma-Types],
+  taxon: [Theorem],
+)
 
 Let $A : "1-Type"$ be homotopy finite, let $B : A -> "1-Type"$ be a family of homotopy finite types. Then the total space of $B$ is 1-truncated, homotopy finite and
 $

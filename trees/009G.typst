@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[smooth map between manifolds]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [smooth map between manifolds],
+  taxon: [Definition],
+)
 
 Let $f:M -> N$ be a map between #local("009D")[smooth manifolds] $M$ and $N$.
 We say that $f$ is smooth if for all charts $phi$ of $M$ and $psi$ of $N$

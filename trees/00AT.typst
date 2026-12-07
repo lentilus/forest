@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Proposition]
-#title[Morphisms of locally ringed spaces glue]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Morphisms of locally ringed spaces glue],
+  taxon: [Proposition],
+)
 
 #link("00AO")[morphisms of locally ringed spaces] glue just like #link("00AS")[morphisms of ringed spaces glue]

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Dirichlet type of sequential colimit]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet type of sequential colimit],
+  taxon: [Lemma],
+)
 
 $
   D ("colim"_i (F_i, Gamma_i)) (S) ~= "colim"_i ( D ((F_i, Gamma_i),S), f_i)

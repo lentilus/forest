@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Overview]
-#title[Morphisms of Schemes]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Morphisms of Schemes],
+  taxon: [Overview],
+)
 
 This page collects some notes I took for a small presentation on classes of morphisms of schemes and notions of finiteness. These notes are almost exclusively based on #local("00C4")[this lecture].
 

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Number of cartesian decompositions of fixed shape]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Number of cartesian decompositions of fixed shape],
+  taxon: [Lemma],
+)
 
 $
   |"surj-cart-dec"_(k,l) (S)| = (n!)/(k!l!) -= mat(delim: "{", n ; k).

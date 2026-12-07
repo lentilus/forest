@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Notation]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Notation],
+)
 
 For #link("00DD")[finite sets] $A$ and $B$, we write $A xx_"FinSet" B$ for
 the finite set that is the cartesian product of $A$ and $B$ as constructed

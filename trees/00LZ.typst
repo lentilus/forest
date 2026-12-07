@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Definition],
+)
 
 $
   "FinField"_(< p_n) (S) :-= sum_(k : "Fin"(n)) "FinField"_(p_k) (S)

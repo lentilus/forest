@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-// #taxon[Taxon]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  // taxon: [Taxon],
+)
 
 Define an $F_(X,p)$-structure on a finite set to be a way of making that set into a field $k$ of characteristic $p$ and then choose an element of $X(k)$. 
 $

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Reduzierte Binaere Quadratische Form]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Reduzierte Binaere Quadratische Form],
+  taxon: [Definition],
+)
 
 Eine #local("003I")[binaere quadratische Form] nennen wir _reduziert_, wenn gilt
 $

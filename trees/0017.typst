@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[ZFC+]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [ZFC+],
+  taxon: [Definition],
+)
 
 ZFC+ is obtained from #local("000I")[ZFC] by taking
 - symbols from ZFC, and a new symbol $Mm$

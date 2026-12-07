@@ -1,0 +1,12 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Definition],
+  title: [evaluation of formal dirichlet series],
+)
+
+For any $s : QQ$, define the evaluation at $s$ by
+
+$
+ &"ev"(Dd(a),s) : NN -> QQ\
+ &"ev"(Dd (a),s)(n) |-> a(n) * 1/(n^s)
+$

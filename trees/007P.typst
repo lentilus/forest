@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Groupoid Cardinality]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Groupoid Cardinality],
+  taxon: [Definition],
+)
 
 For the _cardinality_ of a groupoid $X$ we pick a representative for each
 isomorphism class of objects in $X$. Each representative $[x]$ then contributes

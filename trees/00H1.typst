@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Terminology]
-#title[Shape of a Group]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Shape of a Group],
+  taxon: [Terminology],
+)
 
 We will refer to the elements of the #link("00G2")[classifying type] $B G$ of a #local("00G0")[group] $G$, as the _shapes_ of $G$.
 

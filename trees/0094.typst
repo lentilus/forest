@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Example]
-#title[The n-sphere]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [The n-sphere],
+  taxon: [Example],
+)
 
 We can define the _n-dimensional_ sphere as the set of vectors in $RR^(n+1)$ with norm one.
 There are several ways to see that this defines a #link("0092")[manifold].

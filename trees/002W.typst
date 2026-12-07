@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Primitivwurzeln und Potenzreste]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Primitivwurzeln und Potenzreste],
+  taxon: [Index],
+)
 
 TODO

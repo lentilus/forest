@@ -1,0 +1,56 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // taxon: [Taxon],
+  title: [Plan],
+)
+
+- Introduction
+
+- Part I : Species and formal power series
+  - formal power series
+    - define formal power series in HoTT
+    - product etc
+
+  - species of sets and species of types
+    - species of sets
+    - species of types
+    - operations on species (but not yet dirichlet product)
+    - generating type and how it behaves with cauchy product
+
+  - homotopy cardinality
+    - motivation: needed to decategorify species
+
+  - categorifying power series with species
+    - to every species we can assign power series
+    - show how generating type categorifies power series
+    - ...
+
+- Part II : Dirichlet series and Dirichlet species
+  - formal dirichlet series
+    - carrier, convolution, zeta function
+
+  - dirichlet product
+    - to every species we can assign dirichlet series
+    - want a prodcut that behave to dirichlet series like cauhcy product to power series
+    - cartesian decompositions
+    - dirichlet product
+    - show it is symmetric monoidal
+
+  - dirichlet species
+    - do categorification of dirichlet series using dirichlet type of dirichlet species
+    - ...
+    - comparing dirichlet type and generating type
+   
+  - lifting principle
+    - ...
+    - first application: show how dirichlet prodcut lifts to dirichlet species
+    - dirichlet convolution
+
+- Part III: Arithmetic of Dirichlet species
+  - Dirichlet algebra
+    - dirichlet powers, dirichlet exponential, eulerproduct, all lifted
+  - Riemann zeta function
+  - arithmetic zeta function and euler product
+
+- Dirichlet L-functions
+- Appendix

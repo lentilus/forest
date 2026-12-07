@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Motivation]
-#title[Dirichlet Series of the zeta species]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet Series of the zeta species],
+  taxon: [Motivation],
+)
 
 In his blog at week300, Baez suggests a way to categorify the dirichlet series associated to a zeta species $Z_X$.
 

@@ -1,42 +1,36 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Species of sets],
+  taxon: [Index],
+)
 
-#taxon[Index]
-#title[Species of sets]
-
-/*
-what we need before this chapter
-- propostional truncation
-- beeing a set
-- univalence
-- pointed connected types
-- groups
-- path induction
-- transport
-- sets
-*/
-
+#embed("00O0")[]
 #embed("00HK")[]
 
 // #embed("00JP")[]
-#embed("00KF")[]
+// #embed("00KF")[]
 #embed("00DA")[]
 #embed("00DD")[]
 #embed("00NV")[]
 #embed("00DT")[]
+#embed("00O5")[]
 #embed("00M7")[]
 #embed("00KJ")[]
 #embed("00M8")[]
 #embed("00NT")[]
 #embed("00NU")[]
 
-#embed("00JR")[]
 #embed("00KI")[]
 #embed("00KG")[]
+#embed("00JR")[]
+#embed("00OY")[]
 
 #embed("00JO")[]
 #embed("00KK")[]
 
+#embed("00OJ")[]
+#embed("00OK")[]
+#embed("00ON")[]
 
 // #embed("00JO")[]
 // #embed("00JP")[]

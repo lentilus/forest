@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Euclid's Lemma]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Euclid's Lemma],
+  taxon: [Lemma],
+)
 
 Let $a,b in NN$ and $p$ #local("0034")[prime] with $p | a b$ then $p | a$ or $p | b$.
 

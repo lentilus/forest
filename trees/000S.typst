@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Holomorphe Funktionen mit konstanter Norm auf einem Gebiet sind konstant]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Holomorphe Funktionen mit konstanter Norm auf einem Gebiet sind konstant],
+  taxon: [Theorem],
+)
 
 
 Sei $G$ ein #local("000U")[Gebiet], $f: G -> CC$ #local("000V")[holomorph] mit konstanter Norm. Dann ist $f$ konstant.

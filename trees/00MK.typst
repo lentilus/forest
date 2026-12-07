@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Lemma],
+)
 
 Since every map in HoTT is a fibration (HoTT Book, ...) the type of 
 species of types and type of stuff types are equivalent precisely by the above correspondance.

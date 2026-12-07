@@ -1,0 +1,10 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Example],
+  title: [Zeta Function],
+)
+
+A very important dirichlet series is the Riemann zeta function
+$
+  zeta :-= sum_(n=1)^oo n^(-s) : "DirSer"(QQ)
+$

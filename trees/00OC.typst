@@ -1,0 +1,14 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // taxon: [Idea],
+  // title: [Title],
+)
+
+We defined the exponential generating function of a species of sets by taking the cardinality of the species, evaluated at finite sets.
+Moving to species of types, if the species does not happen to take values in finite sets, this does not work.
+We may be tempted to simply set-truncate our type of structures and then take its cardinality, however this forgets all the higher structure that we were so carefull to preserve.
+
+Baez and Dolan came up with a finer cardinality-like invariant, that makes use of the symmetries of a groupoids symmetries. They doubed it homotopy cardinality and it can be thought of as a symmetry-adjusted cardinality for (higher) groupoids.
+Instead of just counting points, like set-cardinality does, homotopy cardinality counts connected components, weighted by the size of their homotopy groups.
+
+The types that we are able to meassure this way are in some sense the higher analogue of finite sets, and are called bounded coherent, or homotopy finite types [Anel]

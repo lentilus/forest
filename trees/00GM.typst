@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Theorem]
-#title[Equivalence of Rectangles and Surjective Cartesian Decompositions]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Equivalence of Rectangles and Surjective Cartesian Decompositions],
+  taxon: [Theorem],
+)
 
 The #local("00GL")[species of rectangles] is equal to the #local("00DQ")[species of non-degenerate cartesian decompositions].
 

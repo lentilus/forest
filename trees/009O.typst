@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[bijection between both tangent space definitions]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [bijection between both tangent space definitions],
+  taxon: [Lemma],
+)
 
 TODO

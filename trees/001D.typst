@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Consistent]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Consistent],
+  taxon: [Definition],
+)
 
 A  #local("001F")[statement] is consitent with a familily of #local("001E")[axioms] if it cannot be disproven based on these axioms.
 

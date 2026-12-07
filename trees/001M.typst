@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Faltungen multiplikativer Funktionen sind multiplikativ]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Faltungen multiplikativer Funktionen sind multiplikativ],
+  taxon: [Lemma],
+)
 
 #proof[
   Seien $f,g$ #local("0015")[multiplikativ]. Seien $n, m in NN$ #local("001N")[teilerfremd] . Es gilt

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Sequential Colimits and their lifting]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Sequential Colimits and their lifting],
+  taxon: [Index],
+)
 
 #embed("00NP")[]
 #embed("00LM")[]

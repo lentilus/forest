@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Proposition]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Proposition],
+)
 
 Let $A$ be a ring, let $X$ be a #link("00BH")[scheme]. Then the morphisms
 $X -> "Spec"(A)$ are in bijection with ring homomorphisms to global sections

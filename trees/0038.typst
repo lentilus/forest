@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Bezout]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Bezout],
+  taxon: [Lemma],
+)
 For any #local("001J")[natural numbers] $a, b$. There exist #local("0035")[integers] $x,y$ such that the #local("0010")[gcd] of $a,b$ can we written as $gcd(a,b) = a x + b y$.
 
 #proof[

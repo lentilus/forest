@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Morphism of species of types]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Morphism of species of types],
+  taxon: [Definition],
+)
 
 Just like for species of sets, the type of morphisms between species $F, G : "Species"_Uu$ is
 $

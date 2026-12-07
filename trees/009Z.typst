@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Interal curve]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Interal curve],
+  taxon: [Definition],
+)
 
 Given a #link("009S")[smooth vector field] $X$ for some #link("009D")[smooth manifold] $M$
 and an initial point $x_0$ in $M$. Then an _integral curve_ through $x_0$ is a #link("009M")[curve]

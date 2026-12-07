@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Dirichlet Exponential]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet Exponential],
+  taxon: [Definition],
+)
 
 $
   "exp"_D (F) (S) :-= sum_(A : "FinSet") F_D^A (S)

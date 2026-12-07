@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Corollary]
-#title[Colimits commute with sums over a constant type]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Colimits commute with sums over a constant type],
+  taxon: [Corollary],
+)
 
 If $X$ is a type and $Y_n : X -> Uu$  is a sequence of type families, then
 $

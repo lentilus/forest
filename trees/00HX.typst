@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Corollary]
-// #title[Title]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // title: [Title],
+  taxon: [Corollary],
+)
 
 Let $A$ and $B$ be $pi_0$- and $pi_1$-finite 1-types. Then $A + B$ is $pi_0$- and $pi_1$-finite and $|A + B| + |A| + |B|$.
 

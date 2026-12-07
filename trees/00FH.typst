@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Dirichlet Type is compatible with dirichlet exponential]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Dirichlet Type is compatible with dirichlet exponential],
+  taxon: [Lemma],
+)
 
 $
   "Dir"(D_("exp"_D (F))(S)) = "exp"("Dir"(D_F (S)))

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Corollary]
-#title[Euler Product Formula]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Euler Product Formula],
+  taxon: [Corollary],
+)
 $
   D( Z, Gamma_Z )(S) &~= product_(p : PP)^D D( "exp"_D ("Field"_p, Gamma_"add"))(S)\
                      &~= product_(p : PP)^D sum_(A : "FinSet") (A -> D("Field"_p, Gamma_"add")(S))\

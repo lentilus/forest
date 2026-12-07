@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Cauchy Series of Species of Types]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Cauchy Series of Species of Types],
+  taxon: [Definition],
+)
 
 Let $F: Uu_1 -> Uu_2$ be a #local("008K")[species of types]. We define the _cauchy series_ of $F$ at $X : Uu$ as the type
 $

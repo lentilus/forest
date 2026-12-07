@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Homotopy Cardinality]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Homotopy Cardinality],
+  taxon: [Index],
+)
 
 *Species of Types and Homotopy Cardinality*
   - Idea: With our notion of dirichlet type, we can work with more general notion of species: "Species of Types", for some of these species, we can still decategorify using a more general notion of cardinality.

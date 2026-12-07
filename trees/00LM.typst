@@ -1,7 +1,7 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Sequence]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Sequence],
+  taxon: [Definition],
+)
  A sequence is a pair $(A,a)$ with $A : NN -> Uu$ and $a : product_(n : NN) (A(n) -> A(n+1) $.
 

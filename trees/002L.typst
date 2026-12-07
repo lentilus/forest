@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Graph]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Graph],
+  taxon: [Definition],
+)
 
 Ein Graph $G$ besteht aus zwei endlichen Mengen $V(G)$, den Ecken und $E(G)$, den Kanten. Jede Kante hat die Form
 $

@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Index]
-#title[Forcing]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Forcing],
+  taxon: [Index],
+)
 
 #embed("006M")[]
 

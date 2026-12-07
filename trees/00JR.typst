@@ -1,9 +1,10 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Species of linear orderings],
+  taxon: [Example],
+)
 
-#taxon[Example]
-#title[Species of linear orderings]
-
+The _species of linear orderings_ $L : Species$ is defined by
 $
-  L(S) :-= sum_(A : "FinSet") (A ~= S)
+  L(S) :-= sum_(n : NN) (Fin(n) ~= S).
 $

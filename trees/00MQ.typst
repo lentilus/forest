@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Species of finite Fields]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Species of finite Fields],
+  taxon: [Definition],
+)
 
 $
   "FinField"(S) :-= sum_(K : "FinField") "carrier"(K) ~= S

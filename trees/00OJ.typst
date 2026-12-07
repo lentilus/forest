@@ -1,0 +1,5 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Definition],
+  title: [Hadamard Product of species],
+)

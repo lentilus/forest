@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Corollary]
-#title[Colimits commute with finite products]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Colimits commute with finite products],
+  taxon: [Corollary],
+)
 
 For $A : "FinSet"$ and a sequence of types $X_n (i)$ indexed by $i  :A$ we have
 $

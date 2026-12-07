@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Reference]
-#title[From Finite Sets to Feynman Diagrams]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [From Finite Sets to Feynman Diagrams],
+  taxon: [Reference],
+)
 
 ```
 arXiv:math/0004133v1

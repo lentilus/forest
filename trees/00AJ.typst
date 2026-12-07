@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Definition]
-#title[Morphism of ringed spaces]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Morphism of ringed spaces],
+  taxon: [Definition],
+)
 
 A _morphism_ of #local("008E")[ringed spaces] $(X,Oo_(X))$ and $(Y, Oo_(Y))$ is
 a continous map $pi : X ->  Y$, together with a #local("00AK")[morphism of

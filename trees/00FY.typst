@@ -1,8 +1,8 @@
-#import "/_lib/0.1.1.typ": *
-#show: template
-
-#taxon[Lemma]
-#title[Class Formula]
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  title: [Class Formula],
+  taxon: [Lemma],
+)
 
 Let $G$ be a finite #local("00DL")[group] with an action $X : B G -> "1-Type"$,
 then the groupoid cardinality of the action type computes to
