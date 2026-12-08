@@ -16,15 +16,11 @@ $
 $
 
 #proof[
-By the first isomorphism theorem if $f : G -> H$ is a group homomorphism
-then
-$
-  |G| = |"ker"(f)| * |"im" (f)|
-$
+  Write $f_i : G_i ->  G_(i-1)$ for the maps, where $f_1 : G_1 -> bb(1)$.
+  By the first isomorphism theorem $|G_i | = | "ker" f_i | * | "im" f_i|$,
+  and by exactness $"ker" f_i = "im" f_(i +1)$. Hence $|G_i| = |"im" f_(i+1)| * |"im" f_i|$, so
 
-therefore
-$
-  times.big.circle_(i : {1,...,k}) |G_i|^(-1)^k = (|G_2| |G_4| ...)/(|G_1| |G_3| ...) =
-  (|"ker"f_2| |"im"f_2| |"ker"f_4| |"im"f_4| ...)/(|"ker"f_1| |"im"f_1| |"ker"f_3| |"im"f_3| ...) =_"exactness" 1.
-$
+  $
+    times.big.circle_i |G_i|^((-1)^i) = times.big.circle_i |"im" f_i|^((-1)^i + (-1)^(i-1)) = times.big.circle_i |"im" f_i|^0 = 1.
+  $
 ]

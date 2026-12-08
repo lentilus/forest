@@ -1,9 +1,22 @@
 #import "/_lib/0.1.2.typ": *
 #show: template.with(
   // title: [Title],
-  taxon: [Idea],
+  // taxon: [Idea],
 )
 
-Dirichlet types categorify the concept of dirichlet series. Baez explains in his blog in week xxxx what we should do in the special case where the species at hand is the #local("00EC")[zeta species] $Z_X$. We extend this idea to any species $F$, where an $F$-structure $y$ on a finite set $A$ carries a group-structure $Gamma (A, y)$ in a natural way. This motivates the definition of a $Gamma$-dirichlet type.
-Taking #local("007P")[groupoid cardinalities] of connected components of the dirichlet type recovers the dirichlet series of a species as defined in #local("00DU")[Dirichlet Species and Arithmetic Zeta Functions]. 
-We will later see that the #local("00DP")[Dirichlet Product of Species] behaves nicely with dirichlet types, allowing us to categorify the concept of dirichlet convolutions.
+In this section we develop the notion of a dirichlet types, this is the
+arithmetic analogue of the generating type of a species.
+
+To arrive a at categorified version of the evaluation of a dirichlet series, we
+need to find a type with homotopy cardinality $n^(-s)$. Baez suggests to this
+with an $S$-tuple of $G$-torsors, where $G$ is a group of order $n$. But what
+group do we choose here? Baez thought about this in the context of the zeta
+species $Z_X$ where part of the $Z_X$-structure on $S$ turns it into a ring,
+already carrying an additive group on $S$.
+
+A highbrow way of saying this is that the zeta species has a morphism to the
+species of groups. This leads us to definining of a dirichlet species as a
+species together with a morphism to the species of groups. To any dirichlet
+species we can assign what we its dirichlet types. By taking
+groupoid-cardinalities, this type decategorifies to the evaluation of the
+species dirichlet series, just like the generating type.

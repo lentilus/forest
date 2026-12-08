@@ -1,13 +1,17 @@
 #import "/_lib/0.1.2.typ": *
 #show: template.with(
-  title: [Dirichlet Product of dirichlet species],
-  taxon: [Definition],
+  title: [lifting the dirichlet product],
+  taxon: [Example],
 )
 
 
+TODO
+
+/*
 For dirichlet species $(F, Gamma)$ and $(G, Delta)$, with $Gamma(T, y) -= (G_1, alpha)$ and $Delta(U, z) -= (G_2, beta)$,
 define a morphism $Gamma *_D Delta : F *_D G -> "Grp"$ by
 $
   (Gamma *_D Delta)(T,U,e,x,z) :-= (Gamma(T,y) xx_"Group" Delta(U,z), e @ (alpha xx beta)).
 $
 Then $(F *_D G, Gamma *_D Delta)$ is a dirichlet species, that we call the dirichlet product of the drichlet species $(F, Gamma)$ and $(G, Delta)$. We denote it by $(F, Gamma) *_D (G, Delta)$.
+*/

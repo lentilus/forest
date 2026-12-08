@@ -4,5 +4,5 @@
   taxon: [Remark],
 )
 
-This is a categorified version of Equation (6) in Baez.
+This is a categorified version of the identity $hat(F_D^n) = (hat(F))^n$ in [Baez].
 

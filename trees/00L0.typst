@@ -4,34 +4,54 @@
   taxon: [Theorem],
 )
 
-Let $B$ be a connected $pi_**$-finite types. Let $P : B -> Uu$ be a familily of $pi_**$-finite types. Then $sum_(x : B) P(x)$ is $pi_**$-finite, and for Ny $b : B$,
+Let $B$ be a connected $pi_**$-finite type, pointed at $b : B$.
+Let $P : B -> Uu$ be a familily of $pi_**$-finite types.
+Then $E :-= sum_(x : B) P(x)$ is $pi_**$-finite, and
 $
-  |sum_(x : B) P(x)| = |P(b)| * |B|.
+  |E| = |P(b)| * |B|.
 $
 
 #proof[
-  We first look at the case in which the total space is connceted.
-  Suppose $E :-= sum_(x : B) P(x)$ is connected, $B$ is connected, and the fiber $F :-= P(b)$ is connected. Then $E$, $B$ and $F$ are all connected $pi_**$-finite types, and $"pr"_1 : E -> B$ is a pointed map with fiber $F$.
+  We first show that $E$ is $pi_(**)$ finite.
+  Since $B$ is connected every fiber $P(x)$ is equivalent to $P(b)$,
+  so all fibers have the same truncation level.
+  If $B$ is $n$-truncated and $P(b)$ is m-truncated,
+  then the long exact sequence of $"pr"_1 : E -> B$ shows that
+  $E$ is $"max" (n,m +1)$-truncated.
+  Moreover, $pi_0 (E)$ is the orbit set of the action of the finite group
+  $pi_1 (B,b)$ on the finite set $pi_0 (P(b))$,
+  hence it is finite.
+  For $k >=1 $ the groups $pi_k (E)$ are finite by the long exact sequence.
+  Therefore $E$ is $pi_(**)$ finite.
 
-  Notice that $pi_0 (E) = pi_0 (B) = pi_0 (F) = bb(1)$. By HoTT Book (Theorem 8.4.6), we obtain an exact sequence of finite groups
+  We decompose $E$ into its connected components
   $
-    ... -> pi_2 (F) ->  pi_2 (E) ->  pi_2 (B) ->  pi_1 (F) ->  pi_1 (E) -> pi_1 (B) -> 1.
+    E ~= sum_(i : pi_0 (E)) E_i.
   $
-  We label the groups from right to left,
-  so that $G_(3k -2) = pi_k (B)$, $G_(3k-1) = pi_k (E)$ and $G_(3k) = pi_k (F)$.
+  Each $E_i$ is connected and $pi_(**)$-finite.
+  We show that the restricted map $"pr"_1 : E_i -> B$ is surjective.
+  Pick $e : E_i$. Let $x : B$,
+  since $B$ is connected there is a path $"pr"_1 (e) = x$.
+  TODO this should give us a path in $E$ from $e$ to some $e'$
+  such that $"pr"_1 (e') = x$.
+  Then $e'$ is in the component $E_i$, so $x$ is in the image.
 
-  By (lemma about alternating product of cardinalities)
+  Let $F_i :-= "fib"_("pr"_1 | E_i) (b)$.
+  We apply the warmup to $E_i -> B$, giving us
   $
-    times.big.circle_(k : {1,...,n}) |pi_k (B)|^((-1)^(3k-2)) |pi_k (E)|^((-1)^(3k-1)) |pi_k (F)|^((-1)^(3k)) = 1
+    | E_i | = |B| * |F_i|.
   $
 
-  TODO...
+  Finally since $F ~= sum_(i : pi_0 (E)) F_i$,
+  by the addivity of homotopy cardinality
+  $
+    |E| = plus.big_(i : pi_0 (E)) |E_i|
+    = plus.big_(i : pi_0 (E)) |B| *|F_i|
+    = |B| * plus.big_(i : pi_0 (E)) |F_i|
+    = |B| * |P(b)|.
+  $
+
+
 ]
-
-
-Let $f : (X,x_0) -> (Y, y_0)$ be a pointed map between pointed spaces.
-Define $F :-= "fib"_f (y_0)$ 
-
-then long exact sequence busyness ...
 
 

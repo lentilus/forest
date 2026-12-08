@@ -1,7 +1,7 @@
 #import "/_lib/0.1.2.typ": *
 #show: template.with(
   // title: [Title],
-  taxon: [Idea],
+  // taxon: [Idea],
 )
 
 In this section we prove an important technical result: the lifting lemma.

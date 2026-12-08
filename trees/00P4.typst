@@ -1,0 +1,12 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // taxon: [Taxon],
+  // title: [Title],
+)
+
+In Part III, we harvest the fruit of our work. Building on the dirichlet
+product, we define dirichlet power, a dirichlet exponent and finally the
+dirichlet product of species, closely following [Baez]. For each of these
+operations we show how it lifts to dirichlet species, and investigate how it
+interacts with the dirichlet type categorifying, arriving at a categorification
+of the identities of dirichlet series presented in [Baez].

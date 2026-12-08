@@ -1,0 +1,9 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Corollary],
+  title: [Commuting with Simga],
+)
+
+$
+  D(sum_(I : I) F_i, sum_(i : I) Gamma_i , S) ~= sum_(i : I) D(F_i, Gamma_i, S)
+$

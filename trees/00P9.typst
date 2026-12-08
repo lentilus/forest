@@ -1,0 +1,9 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Corollary],
+  title: [exponential law applied to dirichlet types],
+)
+
+$
+  D( "exp"_D ((F, Gamma) + (G, Delta))) ~ D( "exp"_D (F, Gamma)) xx D("exp"_D (G, Delta)).
+$

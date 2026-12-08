@@ -1,0 +1,40 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Lemma],
+  title: [class formua warmup],
+)
+
+ Let $p : E -> B$ be a fibration with $B$ and $E$ homotopy finite and connected. Let $b : B$. Set $F -= "fib"_p (b)$, then
+$
+  |E| = |B| * |F|.
+$
+
+#proof[
+  Let $e_0 : E$ with $p(e_0) = b$. Write $c -= (e_0, "refl"_b)$.
+  There is a long exact sequence of $p$
+  $
+    ... -> pi_1 (F,c) -> pi_1 (E, e_0) -> pi_1 (B,b) -> pi_0 (F) -> pi_0 (E).
+  $
+  Since $E$ is connected, $pi_0 (E) ~= bb(1)$, the map $pi_1 (B,b) -> pi_0 (F)$ is surjective.
+  Let $F_0$ be the conected component of $F$ containing $c$. Then $pi_1 (B,b)$ act on $F$ by transport along loops. This action is transitive on $pi_0 (F)$. Each loop acts by an equivalence $F ~= F$, so every compoenen of $F$ is equivalent to $F_0$. Hence
+  $
+  |F| = |pi_0 (F)| *|F_0|.
+  $
+
+  Choose $n$ so that $B,E,F_0$ are $n$-truncated. The long exact sequence simplifies to an exact sequence of finite groups
+  $
+    pi_n (F_0) -> pi_n (E) -> pi_n (B) ->  pi_(n-1) (F_0) -> ...\
+... -> pi_1 (F_0) -> pi_1 (E) -> pi_1 (B) -> pi_0 (F) -> bb(1).
+  $
+
+  With the alternating product from lemma xxx we get
+  $
+    times.big.circle_(k : {1,...,n}) |pi_k (E)|^(-1)^k = |pi_0 (F)| * times.big.circle_(k : {1,...,n}) |pi_k (B)|^(-1)^k * times.big.circle_(k : {1,..,n}) |pi_k (F_0)|^(-1)^k.
+  $
+  The left-hand side is exactly E and the product on the left hand sice is $|B| * |F|$. Therefore
+  $
+    |E| = |B| * |F|.
+  $
+
+  Techncally the last term $pi_0 (F)$ is a finite set and not a group, but the same alternating-product compuation applies, since $pi_1 (B,b) -> pi_0 (F)$ is a transitive action, so all its fibers have the same cardinality.
+]

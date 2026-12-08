@@ -4,48 +4,32 @@
   taxon: [Index],
 )
 
-*Dirichlet Exponentiation*
-  - Idea: TODO
-  - Definition labelled dirichlet power
-  - Definition symmetrizied dirichlet power
-  - Definition dirichlet expoent of species 
-  - Lemmas ....
-  - Construction: Dirichlet type of exp\_D(F)
-  - TLemma: Dirichlet Type of exp is Generating function of ... at ... .
-  - Remark: Compare again with cardinality version
-  - Example species of fields of characterisitc p.
-    TODO: does this example belong here?
 
-Motivation: In classical mathematics any dirichlet series has an exponential that is again a well-defined dirichlet series.
-This led Baez to define the dirichlet exponential of a species such that
-$
-  hat("exp"_D (F)) = "exp"(hat(F))
-$
-
-In this chapter we repeat his translate his construction to our univalent setting and show how it lifts to an exponential of dirichlet species, leading to a categorified version of the equation $hat("exp"_D (F)) = "exp"(hat(F))$.
+#embed("00P5")[]
 
 #embed("00JA")[]
 #embed("00JC")[]
 #embed("00JE")[]
 #embed("00JF")[]
 #embed("00JB")[]
-#embed("00LC")[]
-#embed("00MS")[]
-#embed("00LU")[]
-#embed("00MT")[]
-#embed("00LD")[]
 
-#embed("00MQ")[]
-#embed("00LJ")[]
-#embed("00LK")[]
-#embed("00LL")[]
 
-#embed("00LB")[]
+#embed("00P7")[]
+// #embed("00LB")[] // old dirichlet powers lift
 #embed("00JH")[]
 #embed("00LG")[]
 
-#embed("00JJ")[]
+// #embed("00JJ")[]
 #embed("00LE")[]
+#embed("00P8")[]
+#embed("00LD")[]
+
+#embed("00LC")[]
+#embed("00MS")[]
+#embed("00LU")[]
+#embed("00P9")[]
+#embed("00MT")[]
+
 
 #embed("00LF")[]
 #embed("00JK")[]
@@ -54,12 +38,6 @@ In this chapter we repeat his translate his construction to our univalent settin
 
 #embed("00MR")[]
 
-// Field stuff
-#embed("00MQ")[]
-#embed("00LY")[]
-#embed("00LZ")[]
-#embed("00M0")[]
-#embed("00M1")[]
 
 // #embed("00JM")[]
 

@@ -1,7 +1,7 @@
 #import "/_lib/0.1.2.typ": *
 #show: template.with(
-  title: [Homotopy Cardinality],
-  taxon: [Index],
+  // title: [Homotopy Cardinality],
+  // taxon: [Index],
 )
 
 *Species of Types and Homotopy Cardinality*
@@ -10,3 +10,5 @@
   - Ida: Homotopy Cardinality
   - Definition Homotopy Cardinality
   - Thm Homotopy Cardinality Calculus
+
+

@@ -1,0 +1,12 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // taxon: [Taxon],
+  // title: [Title],
+)
+
+Similar to the correspondence of cauchy product, generating type and product of formal of power series, there is a story to be told about the species of types and dirichlet series.
+To any homotopy finite species we can assign a dirichlet series. There is an arithmetic cousin of the cauchy product on species called the dirichlet product.
+
+For certain species called dirichlet species there is a cousin of the generating type called the dirichlet type of the species. Just like the generating type categorifies the evaluation of a species exponential generating function, the dirichlet type categorifies the evaluation of a species dirichlet series.
+
+In part XXX, we show that a large class of operations on species lift to operations on dirichlet species. Moreover, these operations are well-behaved with the dirichlet type, opening the way to categorifying identities of dirichlet series without ever passing to cardinalities.

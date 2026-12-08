@@ -1,0 +1,12 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // taxon: [Taxon],
+  // title: [Title],
+)
+
+This section establishes some technical facts needed in the next section to
+lift operations on species to operations on dirichlet species. To study the
+interaction between species and dirichlet types, we need to better understand
+the species of groups. We show that the product of groups endows $"Grp"$ with a
+symmetric monoidal structure, that is compatible with deloopings. Lastly we
+show that group structures pull back along morphisms of species.

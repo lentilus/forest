@@ -1,0 +1,10 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Index],
+  title: [Species of fields],
+)
+
+#embed("00MQ")[]
+#embed("00LJ")[]
+#embed("00LK")[]
+#embed("00LL")[]

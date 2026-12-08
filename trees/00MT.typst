@@ -4,6 +4,7 @@
   taxon: [Corollary],
 )
 
+For finite sets $I$
 $
-  "exp"_D (sum_(i : I) F_i) ~= ...
+  "exp"_D (sum_(i : I) F_i) ~= product_(i : I)^D "exp"_D (F_i)
 $

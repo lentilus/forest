@@ -1,6 +1,6 @@
 #import "/_lib/0.1.2.typ": *
 #show: template.with(
-  taxon: [Observation],
+  taxon: [Proposition],
   // title: [Title],
 )
 
@@ -10,6 +10,7 @@ $
 $
 
 #proof[
-  TODO
+  This was shown in the set-theoretic setting by [Maia-Mendez]. Instead of giving a proof now by computing cardinalities, we ask the reader to be patient.
+  In section XXX, we show how this identity is the cardinality-shadow of a richer equivalence of types.
 ]
 

@@ -4,9 +4,8 @@
   title: [evaluation of formal dirichlet series],
 )
 
-For any $s : QQ$, define the evaluation at $s$ by
+Let $f : "DirSer"(QQ)$ be a formal dirichlet series. Let $s : QQ$. The evaluation $"ev"_f (s) : NN_(>0)$ is defined by
 
 $
- &"ev"(Dd(a),s) : NN -> QQ\
- &"ev"(Dd (a),s)(n) |-> a(n) * 1/(n^s)
+ &"ev"_f (s)(n) :-= f(n) * 1/(n^s)
 $

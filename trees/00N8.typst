@@ -4,26 +4,21 @@
   taxon: [Definition],
 )
 
-Let $(F_1, Gamma_1), ..., (F_r, Gamma_r)$ be dirichlet species. We construct a morphism
+Let $(F_1, Gamma_1), ..., (F_r, Gamma_r)$ be dirichlet species. There is a morphism
 $
   T(Gamma_1, ..., Gamma_r) : "Hom"(T(F_1, ..., F_r),"Grp")
 $
 
-as follows. For $S : "FinSet"$, $w : W(S)$ and 
-$x = (x_j)_(j : J_w) : product_(j : J_w) F_(v_w (j)) (A_(w,j))$,
-write
-$
-  Gamma_((v_w (j)), A_(w,j) (x_j) -= (G_j, alpha_j : U G_j ~= A_(w,j)).
-$
+#proof[
+For $S : FinSet$, $w : W(S)$ and $x = (x_j)_(j:J_w) : product_(j:J_w) F_(v_w(j))(A_(w,j))$,
 
-Then set
+write $Gamma_(v_w(j),A_(w,j))(x_j) = (G_j, α_j)$. Then set
 $
-  T (Gamma_1, ..., Gamma_r)_S (w,x) :-= (product_(j : J_w) G_j, e_w @ product_(j : J_w) alpha_j) : "Grp"(S).
+T(Gamma_1, ..., Gamma_r)_S(w, x) :-= ( times.circle_(j:J_w) (G_j, α_j) , e_w @ (times.circle_(j:J_w) α_j) ) : Grp(S),
+$ 
+where $product_(j:J_w)$ is
+the finite product from Lemma XXX. Its underlying set is
 $
-
-Heree $product_(j: J_w ) G_j$ is the product group with underlying set $product_(j : J_w) U G_j$, and
+  product_(j:J_w) A_(w,j), "and " e_w : product_(j:J_w) A_(w,j) ~= S
 $
-  product_(j : J_w) alpha_j : product_(j : J_w) U G_j ~= product_(j : J_w) A_(w,j)
-$
-
-Composing with $e_w$ gives the equivalence to $S$.
+]

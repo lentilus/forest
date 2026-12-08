@@ -1,0 +1,12 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Notation],
+  // title: [Title],
+)
+
+Let $f : N_(>0) -> QQ$. We write
+$
+  f -= sum_(n=1)^oo f(n) n^(-s)
+$
+
+for the formal dirichlet series. Just like with the exponential generating function, this is just notation! We are not concerned with convergence.

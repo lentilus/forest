@@ -13,7 +13,6 @@ $))
 
 #proof[
   By path induction on $p$, we only need to prove the case where $p -= "refl"_A$, and since $"tr"_F ("refl"_A) -= "id"_F(A)$, the square commutes trivially.
-
   Alternatively, we have a term
   $
     "apd"_f (A,B,p) : "tr"_G (p, f_A (a)) =_G(B) f_B ("tr"_F (p,a)).

@@ -1,7 +1,7 @@
 #import "/_lib/0.1.2.typ": *
 #show: template.with(
-  // title: [Title],
+  title: [Remark],
   // taxon: [Taxon],
 )
 
-We now lift this construction to the category of dirichlet species.
+Since exponential can we expressed as sequential colimit it lifts to dirichlet species.

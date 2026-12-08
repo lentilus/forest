@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en-US"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width"><title></title><link rel="stylesheet" href="/main.css">
+<link rel="stylesheet" href="/typst.css"><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap" rel="stylesheet">
+
+<style>
+  body {
+    font-family: "Inria Sans", sans-serif;
+  }
+
+  pre,
+  code {
+    font-family: monospace;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Inria Sans", sans-serif;
+  }
+
+  nav {
+    font-family: "Inria Sans", sans-serif;
+  }
+
+  thead {
+    font-family: "Inria Sans", sans-serif;
+  }
+</style><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/katex.min.css"
+  integrity="sha384-zh0CIslj+VczCZtlzBcjt5ppRcsAmDnRem7ESsYwWwg3m/OaJ2l4x7YBZl9Kxxib" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/katex.min.js"
+  integrity="sha384-Rma6DA2IPUwhNxmrB/7S3Tno0YY7sFu9WSYMCuulLhIqYSGZ2gKCJWIqhBWqMQfh" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/contrib/auto-render.min.js"
+  integrity="sha384-hCXGrW6PitJEwbkoStFjeJxv+fSOOQKOPbJxSfM6G5sWZjAyWhXiTIIAmQqnlLlh" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/contrib/copy-tex.min.js"
+  integrity="sha384-HORx6nWi8j5/mYA+y57/9/CZc5z8HnEw4WUZWy5yOn9ToKBv1l58vJaufFAn9Zzi" crossorigin="anonymous"></script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    renderMathInElement(document.body, {
+      delimiters: [
+        { left: '$$', right: '$$', display: true },
+        { left: '$', right: '$', display: false },
+        { left: '\\(', right: '\\)', display: false },
+        { left: '\\[', right: '\\]', display: true }
+      ],
+      strict: false,
+      throwOnError: false,
+      minRuleThickness: 0.05,
+    });
+  });
+</script></head><body><header class="header"><nav class="nav"><div class="logo"><span onclick="window.location.href='/00NG.html'" title="groups and the species of groups">« groups and the species of groups</span></div></nav></header><div id="grid-wrapper"><article><section class="block" data-taxon=""><details open><summary id="00P2"><header><h1><span class="taxon"></span> <a class="slug" href="/00P2.html">[00P2]</a></h1><div class="metadata"><ul></ul></div></header></summary>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  </head>
+  <body>
+    <p>This section establishes some technical facts needed in the next section to lift operations on species to operations on dirichlet species. To study the interaction between species and dirichlet types, we need to better understand the species of groups. We show that the product of groups endows <span role="math"><svg style="overflow: visible;" class="typst-doc" viewBox="0 0 19.063000000000002 7.513000000000001" width="19.063000000000002pt" height="7.513000000000001pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:h5="http://www.w3.org/1999/xhtml">
+    <g>
+        <g transform="translate(0 7.513000000000001)">
+            <g class="typst-text" transform="scale(1, -1)">
+                <use xlink:href="#g13BB53655628B817731E9C81D8BD7D4E" x="0" fill="#000000" fill-rule="nonzero"/>
+                <use xlink:href="#gB32F44E1295862FE833B5B062E27E557" x="8.635" fill="#000000" fill-rule="nonzero"/>
+                <use xlink:href="#g685D20292EE184A25BBA2756247CE71F" x="12.947" fill="#000000" fill-rule="nonzero"/>
+            </g>
+        </g>
+    </g>
+    <defs id="glyph">
+        <symbol id="g13BB53655628B817731E9C81D8BD7D4E" overflow="visible">
+            <path d="M 7.337 4.873 L 7.337 7.447 C 7.337 7.656 7.282 7.755 7.172 7.755 C 7.095 7.755 7.029 7.7 6.963 7.601 L 6.446 6.842 C 6.248 7.04 6.017 7.2269998 5.764 7.403 C 5.401 7.634 4.961 7.755 4.444 7.755 C 3.366 7.755 2.453 7.37 1.716 6.578 C 0.979 5.786 0.616 4.851 0.616 3.762 C 0.616 2.673 0.99 1.738 1.727 0.946 C 2.464 0.154 3.377 -0.242 4.466 -0.242 C 5.445 -0.242 6.127 0.055 6.501 0.649 C 6.5889997 0.506 7.029 0.011 7.194 0.011 C 7.2929997 0.011 7.337 0.11 7.337 0.297 L 7.337 2.2 C 7.337 2.398 7.37 2.519 7.436 2.563 C 7.502 2.6069999 7.722 2.629 8.085 2.629 L 8.085 3.058 L 6.71 3.025 C 6.017 3.003 5.412 3.014 4.917 3.058 L 4.917 2.629 L 5.313 2.629 C 5.764 2.629 6.039 2.596 6.138 2.541 C 6.237 2.486 6.281 2.354 6.281 2.156 L 6.281 1.452 C 6.281 0.913 6.039 0.55 5.566 0.374 C 5.2139997 0.253 4.906 0.187 4.642 0.187 C 4.213 0.187 3.773 0.297 3.3439999 0.528 C 2.31 1.067 1.826 2.123 1.826 3.762 C 1.826 5.313 2.365 6.479 3.333 6.996 C 3.762 7.216 4.169 7.3259997 4.576 7.3259997 C 5.929 7.3259997 6.721 6.083 6.897 4.785 C 6.919 4.642 6.996 4.565 7.117 4.565 C 7.337 4.565 7.337 4.653 7.337 4.873 Z "/>
+        </symbol>
+        <symbol id="gB32F44E1295862FE833B5B062E27E557" overflow="visible">
+            <path d="M 4.004 4.158 C 4.004 4.587 3.597 4.862 3.168 4.862 C 2.6069999 4.862 2.178 4.532 1.892 3.861 L 1.892 4.862 L 0.308 4.741 L 0.308 4.323 C 0.693 4.323 0.924 4.29 1.012 4.224 C 1.1 4.158 1.144 4.015 1.144 3.762 L 1.144 0.869 C 1.144 0.65999997 1.111 0.528 1.034 0.484 C 0.957 0.44 0.715 0.41799998 0.308 0.41799998 L 0.308 0 L 1.573 0.033 C 2.035 0.044 2.508 0.033 2.981 0 L 2.981 0.41799998 L 2.717 0.41799998 C 2.354 0.41799998 2.123 0.451 2.046 0.506 C 1.969 0.561 1.936 0.693 1.936 0.891 L 1.936 2.552 C 1.936 3.025 2.024 3.454 2.189 3.817 C 2.409 4.29 2.728 4.532 3.157 4.5429997 C 3.047 4.433 2.992 4.301 2.992 4.147 C 2.992 3.806 3.157 3.641 3.498 3.641 C 3.795 3.641 4.004 3.872 4.004 4.158 Z "/>
+        </symbol>
+        <symbol id="g685D20292EE184A25BBA2756247CE71F" overflow="visible">
+            <path d="M 3.2779999 -0.143 C 3.96 -0.143 4.5429997 0.099 5.016 0.594 C 5.489 1.089 5.731 1.6719999 5.731 2.365 C 5.731 3.036 5.511 3.608 5.082 4.092 C 4.631 4.609 4.081 4.862 3.421 4.862 C 2.86 4.862 2.376 4.642 1.958 4.213 L 1.958 4.862 L 0.308 4.741 L 0.308 4.323 C 0.715 4.323 0.957 4.301 1.034 4.246 C 1.111 4.191 1.155 4.048 1.155 3.817 L 1.155 -1.265 C 1.155 -1.474 1.111 -1.606 1.034 -1.65 C 0.957 -1.694 0.715 -1.705 0.308 -1.705 L 0.308 -2.134 L 1.562 -2.101 L 2.827 -2.134 L 2.827 -1.705 C 2.42 -1.705 2.189 -1.694 2.112 -1.65 C 2.035 -1.606 1.9909999 -1.474 1.9909999 -1.265 L 1.9909999 0.484 C 2.233 0.143 2.706 -0.143 3.2779999 -0.143 Z M 3.3439999 4.499 C 3.795 4.499 4.147 4.246 4.422 3.74 C 4.631 3.3109999 4.741 2.86 4.741 2.365 C 4.741 1.848 4.62 1.375 4.378 0.946 C 4.092 0.429 3.707 0.176 3.234 0.176 C 2.772 0.176 2.409 0.396 2.134 0.825 C 2.035 0.968 1.9909999 1.111 1.9909999 1.254 L 1.9909999 3.6629999 C 2.31 4.224 2.761 4.499 3.3439999 4.499 Z "/>
+        </symbol>
+    </defs>
+</svg>
+</span> with a symmetric monoidal structure, that is compatible with deloopings. Lastly we show that group structures pull back along morphisms of species.</p>
+  </body>
+</details></section><footer></footer></article>
+
+</div></body></html>

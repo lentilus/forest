@@ -1,10 +1,9 @@
 #import "/_lib/0.1.2.typ": *
 #show: template.with(
   // title: [Title],
-  taxon: [Idea],
+  // taxon: [Idea],
 )
 
-TODO
-some things in arithmetic, like the euler-product are actually sequential colimits. To categorify we also need a sequential colimit of species.
-
-In the spirit of categorifying dirichlet series, we should also show how these constructions lift to sequential colimits of dirichlet species.
+Some operations of arithmetic importance cannot be categorified using just polynomial operations of species. Examples include the euler product, or the exponential of a dirichlet series.
+These two constructions have in common that they can be expressed as a sequential colimit. In this section we define sequential colimits of species and show
+ how these lift to a sequential colimit of dirichlet species. We show that the sequential colimit commutes with taking dirichlet types, making way for categorifying identities of dirichlet series of species defined by a sequential colimit.

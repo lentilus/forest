@@ -1,0 +1,9 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Lemma],
+  title: [exponential as sequential colimit],
+)
+
+TODO
+
+therefore colimit lifting applies.

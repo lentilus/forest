@@ -4,7 +4,21 @@
 
 #let note-depth = state("note-depth", 0)
 #let note-stack = state("note-stack", ())
-#let thm-stack = state("thm-stack", ())
+// #let thm-stack = state("thm-stack", ())
+
+// One counter for all theorem-like environments.
+#let thm-counter = counter("theorem")
+
+// "‹heading number›.‹theorem number›", e.g. 2.3
+#let thm-number = context {
+  let h = counter(heading).get()
+  let t = thm-counter.get().first()
+  if h.len() == 0 or h.all(x => x == 0) {
+    str(t)
+  } else {
+    h.map(str).join(".") + "." + str(t)
+  }
+}
 
 #let is-html() = target() == "html"
 
@@ -41,20 +55,14 @@
   breakable: true,
   above: 1em,
   below: 1em,
-  [
-    #thm-stack.update(arr => bump-at(arr, depth))
-    #{
-      let head = [
-        #strong([#label #context {
-          let ns = note-stack.get().slice(0, depth + 1)
-          let tn = thm-stack.get().at(depth)
-          ns.map(x => str(x)).join(".") + "." + str(tn)
-        }])
-        #if title != none { [ (#emph(title)).] }
-      ]
-      run-in(head, body, italic: italic)
-    }
-  ],
+  {
+    thm-counter.step()
+    let head = [
+      #strong([#label #thm-number])
+      #if title != none { [ (#emph(title)).] }
+    ]
+    run-in(head, body, italic: italic)
+  },
 )
 
 #let theorem-env(taxon) = {
@@ -143,6 +151,11 @@
   show heading.where(level: 1): set align(center)
   show math.op: set text(font: "New Computer Modern Math")
 
+  show heading: it => {
+    thm-counter.update(0)
+    it
+  }
+
   show: scribe
   show math.equation.where(block: false): it => {
     if is-html() { html.elem("span", attrs: (role: "math"), html.frame(it)) } else { it }
@@ -161,7 +174,7 @@
     let my-lvl = note-depth.get()
 
     note-stack.update(arr => bump-at(arr, my-lvl))
-    thm-stack.update(arr => reset-at(arr, my-lvl))
+    // thm-stack.update(arr => reset-at(arr, my-lvl))
 
     if html {
       if title != none { kodama.meta("title", title) }

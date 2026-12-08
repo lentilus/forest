@@ -3,3 +3,8 @@
   taxon: [Definition],
   title: [Sum of species],
 )
+
+The sum of species $F,G$ is defined by
+$
+  (F + G)(S) :-= F(S) + G(S).
+$

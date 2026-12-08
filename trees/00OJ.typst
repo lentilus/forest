@@ -3,3 +3,9 @@
   taxon: [Definition],
   title: [Hadamard Product of species],
 )
+
+The Hadarmard product of species $F,G$ is defined by
+$
+  (F xx G)(S) :-= F(S) xx G(S). 
+$
+

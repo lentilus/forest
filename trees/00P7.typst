@@ -1,0 +1,20 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  taxon: [Obersevation],
+  title: [Dirichlet powers are polynomial operations],
+)
+
+Let $I : FinSet$. The operation
+$
+  T_I (F)(S) :-= sum_((A,e) : "cart-dec"(I,S) product_(i : I) F (A(i))
+$
+
+is a finite polynomial operation of arity 1.
+Take shapes $W(S) -= "cart-dec"(I,S)$.
+For $w = (A,e)$ set
+$J_w -= I$,
+$v_w (i) -= 1$,
+$A_(w,i) -= A(i)$,
+and $e_w -= e$. So $T_I (F) = F_D^I$.
+
+Therefore the dirichlet power operation lifts to a dirichlet power on dirichlet species, which we denote by $(F, Gamma)_D^I$

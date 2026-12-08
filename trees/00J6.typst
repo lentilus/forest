@@ -1,14 +1,6 @@
 #import "/_lib/0.1.2.typ": *
 #show: template.with(
-  title: [Sequential Colimit of Species],
-  taxon: [Index],
+  // title: [Sequential Colimit of Species],
+  // taxon: [Index],
 )
 
-*Sequential colimits of Species*
-  - Motivation: For euler product
-  - Definition: Sequence
-  - Definition Colim
-  - Definition Colim of family of species
-  - Construction Dirichlet type for colim of species
-  - Corollary: Dirichlet Type of colim is colim of dirichlet types.
-  - Remark: Compare with cardinality versions and all its assumptions

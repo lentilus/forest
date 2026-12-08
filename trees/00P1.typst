@@ -1,0 +1,7 @@
+#import "/_lib/0.1.2.typ": *
+#show: template.with(
+  // taxon: [Taxon],
+  // title: [Title],
+)
+
+Just like we did with the exponential generating function of a species, we begin by defining the type of formal dirichlet series in HoTT. To any homotopy-finite species, we can assign such a dirichlet series. One dirichlet series that will be particularly interesting to us in Part II is the zeta function $zeta$.

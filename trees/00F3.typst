@@ -1,7 +1,7 @@
 #import "/_lib/0.1.2.typ": *
 #show: template.with(
-  title: [Dirichlet Species],
-  taxon: [Definition],
+  // title: [Dirichlet Species],
+  // taxon: [Definition],
 )
 
 #local("00ID")[TODO]

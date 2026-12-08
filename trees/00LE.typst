@@ -4,7 +4,11 @@
   taxon: [Lemma],
 )
 
+Let $n : NN$.
+$
+  D((F, Gamma)_D^n, S)  ~= sum_(I : B Sigma_n) (I -> D(F, Gamma, S)
+$
 
-$
-  D( (F,Gamma)_D^n ) = sum_(I : B S_n) (I ->  D(F, Gamma, S))
-$
+#proof[
+  Since $(F, Gamma)_D^n = sum_(I : B Sigma_n) (F, Gamma)_D^I$, and since $D$ commutes with $Sigma$-types, $D((F, Gamma)_D^n, S) ~= sum_(I : B Sigma_n) S((F, Gamma)_D^I, S)$. Finally by Lemma XXX each summand is $(I -> D(F,Gamma,S))$
+]

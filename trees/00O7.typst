@@ -4,32 +4,16 @@
   title: [Formal dirichlet series HoTT],
 )
 
-Let $R$ be a commutative Ring. The underlying type of the Ring of formal Dirichlet series over $R$ is
+The ring of formal Dirichlet series over $QQ$ has the underlying type
 $
-  "carrier"("DirSer"(R)) :-= (NN_(> 0) -> R).
+  "DirSer"(QQ) :-= (NN_(> 0) -> QQ).
 $
-
-The ring structure is given by
+For $f,g : "DirSer"(QQ)$, the addition and multiplication are given by
 $
-  (a + b)(n) :-= a(n) + b(n)
+  (f + g)(n) &:-= f(n) + g(n),\
+  (g * g)(n) &:-= plus_((d,e,p) : "Fact"(n)) f(d) g(e),
 $
-and
+where $"Fact"(n)$ is the finite set
 $
-  (a * b)(n) :-= plus_((d,e,p) : "Fact"(n)) a(d) b(e)
-$
-
-where
-$
-  "Fact"(n) :-= sum_(d : NN) sum_(e : NN) (d * e = n)
-$
-is a finite set.
-
-We may suggestively write a formal dirichlet series as
-$
-  sum_(n=1)^oo a(n) n^(-s) : "DirSer"(R),
-$
-
-however this is just notation! We are not doing any analytic continuation and studying dirichlet series from a purely alebraic perspective. Therefore a perhaps less confusing way to write these is
-$
-  Dd (a) : "DirSer"(R)
+  "Fact"(n) :-= sum_(d : NN) sum_(e : NN) (d * e = n).
 $

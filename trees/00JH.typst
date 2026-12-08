@@ -4,7 +4,11 @@
   taxon: [Lemma],
 )
 
-TODO
+Let $(F, Gamma)$ be a dirichlet species. Let $S : FinSet$.
 $
-  D( (F, Gamma)_D^I) = (I -> D(F, Gamma))
+  D( (F, Gamma)_D^I, S) ~ (I -> D(F, Gamma, S))
 $
+
+#proof[
+  By observation XXX and thee lifinting lemma + some computation TODO.
+]

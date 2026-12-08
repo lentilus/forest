@@ -3,3 +3,8 @@
   title: [normalized species],
   taxon: [Definition],
 )
+
+Let $F$ be a species. We call $F$ normalized if
+$
+  F(bb(1))  ~= bb(1).
+$

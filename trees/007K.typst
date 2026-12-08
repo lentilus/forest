@@ -5,6 +5,16 @@
 )
 
 
+/*
+#set page(
+  paper: "us-letter",
+  margin: (
+    x : 1.625in,
+    top: 1.5in,
+    bottom: 1.5in,
+  ),
+)
+*/
 
 #embed("00OT")[] // table of contents
 // #embed("00OP")[] // Plan

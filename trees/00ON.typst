@@ -4,4 +4,7 @@
   title: [Cauchy Product],
 )
 
-TODO
+The cauchy product of species $F,G$ is given by
+$
+  (F *_C G)(S) :-= sum_(A : FinSet, B : FinSet) (A + B ~= S) xx F(A) xx F(B).
+$

@@ -1,7 +1,7 @@
 #import "/_lib/0.1.2.typ": *
 #show: template.with(
   // title: [Title],
-  taxon: [Lemma],
+  taxon: [Example],
 )
 
 #local("00M0")[lemma 00M0] lifts to dirichlet species

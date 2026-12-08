@@ -1,26 +1,24 @@
 #import "/_lib/0.1.2.typ": *
 #show: template.with(
-  title: [Cardinality of dirichlet type],
-  taxon: [Remark],
+  title: [Dirichlet Type Categorifies evaluation],
+  taxon: [Theorem],
 )
 
+Let $F$ be a homotopy finite species. Then
 $
-  |D(F,Gamma,S)_n| = (|F([n])|)/n! n^(-|S|).
+  |D(F,Gamma,S)_n| = hat(F)(|S|)(n),
+$
+
+where
+$
+  D(F, Gamma, S)_n :-= sum_(A : B Sigma_n) D(F,Gamma, S)(A)
 $
 
 #proof[
-  Recall that
+  By the class formula, and multiplicativity
   $
-  D(F,Gamma,S)_n ~= sum_(A : B Sigma_n) sum_(y : F(A)) (S -> B Gamma (A,y))\
-  $
-
-  so by the #local("00FY.typst")[class formula]
-  $
-    |sum_(A : B S_n) sum_(y : F(A)) (S -> B Gamma (A,y))| &=
-      1/(n!) |sum_(y : F([n])) (S -> B Gamma (A,y))|\
-    &= 1/(n!) plus.big_(y : F([n])) |S -> B Gamma (A,y)|\
-    &= 1/(n!) plus.big_(y : F([n])) |B Gamma (A,y)|^(|S|)\
-    &= 1/(n!) plus.big_(y : F([n])) n^(-|S|)\
-    &= F([n])/(n!) n^(-|S|)\
+    |D(F,Gamma,S)_n | &= |D(F,Gamma,S)("Fin"(n))| * 1/(n!)\
+    &= |F("Fin"(n))| * n^(-|S|) * 1/(n!)\
+    &= hat(F)(|S|) (n).
   $
 ]
